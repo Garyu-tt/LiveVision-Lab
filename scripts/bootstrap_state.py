@@ -56,7 +56,8 @@ def main():
                                 "Visible-region detector dark: " + json.dumps(null["low_light_face_up_detector"])]})
         added.append(rid)
     spec = load(ROOT / "experiments/iris_pilot_manifest.json")
-    source = ROOT / "data/iris"
+    # fetch_iris.py keeps source metadata above the media directory.
+    source = ROOT / "data/iris/media"
     media_ready = all((source / f["path"]).is_file() for f in spec["files"])
     job = None
     if media_ready:

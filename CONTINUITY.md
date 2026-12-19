@@ -54,7 +54,8 @@ Historical exact source, prompts, model output and contact sheets are retained i
 
 | Commitment | SHA-256 |
 |---|---|
-| Frozen physical protocol | `ebefa90cad2086ef1c5851f320e40d24babde9a5bbeff1d41224e92e591b7948` |
+| Frozen physical protocol file | `061a6f6edcc8ace318f8550bf814104970dfc1652fb73cfa0bfae99f1f9dbab9` |
+| Frozen preprocessing configuration | `ebefa90cad2086ef1c5851f320e40d24babde9a5bbeff1d41224e92e591b7948` |
 | Native ChatGPT predictions | `89676ac4ad3f18f54976479b99c43b034cc979ff25539d475601b19b1a950b35` |
 | SmolVLM failed v1 predictions | `29816fc43747ed307c241392f9d1aae82a032858d46779b3768d31a028b47362` |
 | SmolVLM corrected v2 predictions | `0d698f8527d2a4faed42227435e06874be546aeb475ac01d0fd6cb633765e14f` |
