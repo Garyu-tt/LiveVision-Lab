@@ -74,3 +74,7 @@ IRIS revision: `d880e23bdd462f9f64e09fada43d250ac309cfa2`, CC-BY-NC-4.0 with att
 5. Continue negative controls, nuisance controls, temporal-order interventions, and resolution/FPS/codec stress tests. Prefer information-content and robustness questions over ever larger models on this spent pilot.
 
 Unsuccessful trials and inability to obtain required material are valid recorded outcomes. Keep the distinction between an operational system and a scientifically established capability explicit.
+
+## R02 statistical design checkpoint (2026-12-19)
+
+Independent paired-session power sensitivity ran on existing Windows NumPy: 32 scenarios, 80,000 simulated experiments, exact sign-flip verified against enumeration. See `docs/power_design_r02.md`, `scripts/power_design_r02.py`, and `results/power_design_r02.json`. At an assumed 10 pp advantage, 10 x 20 held-out trials have simulated power 25.36–80.16% depending on discordance and within-session sign dependence; 20 x 10 yields 38.88–84.12%. This is design-only, not physical evidence or a human comparison. Keep protocol unchanged until development/calibration data and a defined H2 endpoint justify a frozen design. New public data candidates reviewed but not qualified as matched physical LV-P01 inputs. Local worker healthy, no incoming new material; no need to replay IRIS. Existing frozen R02 trajectory preflight is a separate contribution; check its current results before touching it.

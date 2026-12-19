@@ -1,0 +1,429 @@
+{
+  "kind": "synthetic_design_sensitivity_only",
+  "physical_evidence": false,
+  "code_sha256": "218ca506bc86e27be35c84f56e700bb3c574e4924b5456af9b8c07b5034f2e3e",
+  "config": {
+    "seed": 2026121903,
+    "replications": 2500,
+    "alpha": 0.05,
+    "designs": [
+      [
+        10,
+        20
+      ],
+      [
+        20,
+        10
+      ]
+    ],
+    "discordance": [
+      0.25,
+      0.5
+    ],
+    "sign_icc": [
+      0.0,
+      0.2
+    ],
+    "delta": [
+      0.0,
+      0.05,
+      0.1,
+      0.15
+    ]
+  },
+  "numpy": "2.4.2",
+  "checks": "50 brute force cases and 3 known cases",
+  "rows": [
+    {
+      "sessions": 10,
+      "trials_per_session": 20,
+      "discordance": 0.25,
+      "conditional_sign_icc": 0.0,
+      "target_difference": 0.0,
+      "rejections": 71,
+      "replications": 2500,
+      "rejection_rate": 0.0284,
+      "mc_standard_error": 0.0033222546561032917,
+      "mean_realized_difference": -0.0005199999999999997
+    },
+    {
+      "sessions": 10,
+      "trials_per_session": 20,
+      "discordance": 0.25,
+      "conditional_sign_icc": 0.0,
+      "target_difference": 0.05,
+      "rejections": 722,
+      "replications": 2500,
+      "rejection_rate": 0.2888,
+      "mc_standard_error": 0.00906409532165235,
+      "mean_realized_difference": 0.04925200000000002
+    },
+    {
+      "sessions": 10,
+      "trials_per_session": 20,
+      "discordance": 0.25,
+      "conditional_sign_icc": 0.0,
+      "target_difference": 0.1,
+      "rejections": 2004,
+      "replications": 2500,
+      "rejection_rate": 0.8016,
+      "mc_standard_error": 0.007975899698466625,
+      "mean_realized_difference": 0.099522
+    },
+    {
+      "sessions": 10,
+      "trials_per_session": 20,
+      "discordance": 0.25,
+      "conditional_sign_icc": 0.0,
+      "target_difference": 0.15,
+      "rejections": 2477,
+      "replications": 2500,
+      "rejection_rate": 0.9908,
+      "mc_standard_error": 0.0019094878894614635,
+      "mean_realized_difference": 0.15065
+    },
+    {
+      "sessions": 10,
+      "trials_per_session": 20,
+      "discordance": 0.25,
+      "conditional_sign_icc": 0.2,
+      "target_difference": 0.0,
+      "rejections": 109,
+      "replications": 2500,
+      "rejection_rate": 0.0436,
+      "mc_standard_error": 0.004084068559659595,
+      "mean_realized_difference": 0.00030800000000000017
+    },
+    {
+      "sessions": 10,
+      "trials_per_session": 20,
+      "discordance": 0.25,
+      "conditional_sign_icc": 0.2,
+      "target_difference": 0.05,
+      "rejections": 487,
+      "replications": 2500,
+      "rejection_rate": 0.1948,
+      "mc_standard_error": 0.007920933278345426,
+      "mean_realized_difference": 0.047848
+    },
+    {
+      "sessions": 10,
+      "trials_per_session": 20,
+      "discordance": 0.25,
+      "conditional_sign_icc": 0.2,
+      "target_difference": 0.1,
+      "rejections": 1408,
+      "replications": 2500,
+      "rejection_rate": 0.5632,
+      "mc_standard_error": 0.009919793546238752,
+      "mean_realized_difference": 0.09974000000000002
+    },
+    {
+      "sessions": 10,
+      "trials_per_session": 20,
+      "discordance": 0.25,
+      "conditional_sign_icc": 0.2,
+      "target_difference": 0.15,
+      "rejections": 2247,
+      "replications": 2500,
+      "rejection_rate": 0.8988,
+      "mc_standard_error": 0.006031867372547244,
+      "mean_realized_difference": 0.150008
+    },
+    {
+      "sessions": 10,
+      "trials_per_session": 20,
+      "discordance": 0.5,
+      "conditional_sign_icc": 0.0,
+      "target_difference": 0.0,
+      "rejections": 98,
+      "replications": 2500,
+      "rejection_rate": 0.0392,
+      "mc_standard_error": 0.003881410053060614,
+      "mean_realized_difference": 0.0014600000000000001
+    },
+    {
+      "sessions": 10,
+      "trials_per_session": 20,
+      "discordance": 0.5,
+      "conditional_sign_icc": 0.0,
+      "target_difference": 0.05,
+      "rejections": 513,
+      "replications": 2500,
+      "rejection_rate": 0.2052,
+      "mc_standard_error": 0.00807695388125994,
+      "mean_realized_difference": 0.05041400000000001
+    },
+    {
+      "sessions": 10,
+      "trials_per_session": 20,
+      "discordance": 0.5,
+      "conditional_sign_icc": 0.0,
+      "target_difference": 0.1,
+      "rejections": 1299,
+      "replications": 2500,
+      "rejection_rate": 0.5196,
+      "mc_standard_error": 0.009992313846151952,
+      "mean_realized_difference": 0.099288
+    },
+    {
+      "sessions": 10,
+      "trials_per_session": 20,
+      "discordance": 0.5,
+      "conditional_sign_icc": 0.0,
+      "target_difference": 0.15,
+      "rejections": 2124,
+      "replications": 2500,
+      "rejection_rate": 0.8496,
+      "mc_standard_error": 0.007149261220573773,
+      "mean_realized_difference": 0.14919200000000002
+    },
+    {
+      "sessions": 10,
+      "trials_per_session": 20,
+      "discordance": 0.5,
+      "conditional_sign_icc": 0.2,
+      "target_difference": 0.0,
+      "rejections": 118,
+      "replications": 2500,
+      "rejection_rate": 0.0472,
+      "mc_standard_error": 0.004241328093887574,
+      "mean_realized_difference": 0.0017439999999999997
+    },
+    {
+      "sessions": 10,
+      "trials_per_session": 20,
+      "discordance": 0.5,
+      "conditional_sign_icc": 0.2,
+      "target_difference": 0.05,
+      "rejections": 275,
+      "replications": 2500,
+      "rejection_rate": 0.11,
+      "mc_standard_error": 0.006257795138864806,
+      "mean_realized_difference": 0.050966000000000004
+    },
+    {
+      "sessions": 10,
+      "trials_per_session": 20,
+      "discordance": 0.5,
+      "conditional_sign_icc": 0.2,
+      "target_difference": 0.1,
+      "rejections": 634,
+      "replications": 2500,
+      "rejection_rate": 0.2536,
+      "mc_standard_error": 0.00870142609001536,
+      "mean_realized_difference": 0.09733200000000002
+    },
+    {
+      "sessions": 10,
+      "trials_per_session": 20,
+      "discordance": 0.5,
+      "conditional_sign_icc": 0.2,
+      "target_difference": 0.15,
+      "rejections": 1194,
+      "replications": 2500,
+      "rejection_rate": 0.4776,
+      "mc_standard_error": 0.009989959759678715,
+      "mean_realized_difference": 0.150206
+    },
+    {
+      "sessions": 20,
+      "trials_per_session": 10,
+      "discordance": 0.25,
+      "conditional_sign_icc": 0.0,
+      "target_difference": 0.0,
+      "rejections": 94,
+      "replications": 2500,
+      "rejection_rate": 0.0376,
+      "mc_standard_error": 0.0038045362398063712,
+      "mean_realized_difference": 9.800000000000006e-05
+    },
+    {
+      "sessions": 20,
+      "trials_per_session": 10,
+      "discordance": 0.25,
+      "conditional_sign_icc": 0.0,
+      "target_difference": 0.05,
+      "rejections": 858,
+      "replications": 2500,
+      "rejection_rate": 0.3432,
+      "mc_standard_error": 0.009495551800711741,
+      "mean_realized_difference": 0.050384
+    },
+    {
+      "sessions": 20,
+      "trials_per_session": 10,
+      "discordance": 0.25,
+      "conditional_sign_icc": 0.0,
+      "target_difference": 0.1,
+      "rejections": 2103,
+      "replications": 2500,
+      "rejection_rate": 0.8412,
+      "mc_standard_error": 0.0073097896002552645,
+      "mean_realized_difference": 0.099408
+    },
+    {
+      "sessions": 20,
+      "trials_per_session": 10,
+      "discordance": 0.25,
+      "conditional_sign_icc": 0.0,
+      "target_difference": 0.15,
+      "rejections": 2483,
+      "replications": 2500,
+      "rejection_rate": 0.9932,
+      "mc_standard_error": 0.001643625261426707,
+      "mean_realized_difference": 0.149528
+    },
+    {
+      "sessions": 20,
+      "trials_per_session": 10,
+      "discordance": 0.25,
+      "conditional_sign_icc": 0.2,
+      "target_difference": 0.0,
+      "rejections": 85,
+      "replications": 2500,
+      "rejection_rate": 0.034,
+      "mc_standard_error": 0.0036245827346054606,
+      "mean_realized_difference": 0.000616
+    },
+    {
+      "sessions": 20,
+      "trials_per_session": 10,
+      "discordance": 0.25,
+      "conditional_sign_icc": 0.2,
+      "target_difference": 0.05,
+      "rejections": 660,
+      "replications": 2500,
+      "rejection_rate": 0.264,
+      "mc_standard_error": 0.008815985480931782,
+      "mean_realized_difference": 0.0496
+    },
+    {
+      "sessions": 20,
+      "trials_per_session": 10,
+      "discordance": 0.25,
+      "conditional_sign_icc": 0.2,
+      "target_difference": 0.1,
+      "rejections": 1763,
+      "replications": 2500,
+      "rejection_rate": 0.7052,
+      "mc_standard_error": 0.009119056091504207,
+      "mean_realized_difference": 0.09893000000000002
+    },
+    {
+      "sessions": 20,
+      "trials_per_session": 10,
+      "discordance": 0.25,
+      "conditional_sign_icc": 0.2,
+      "target_difference": 0.15,
+      "rejections": 2409,
+      "replications": 2500,
+      "rejection_rate": 0.9636,
+      "mc_standard_error": 0.0037456662958677985,
+      "mean_realized_difference": 0.14908200000000005
+    },
+    {
+      "sessions": 20,
+      "trials_per_session": 10,
+      "discordance": 0.5,
+      "conditional_sign_icc": 0.0,
+      "target_difference": 0.0,
+      "rejections": 99,
+      "replications": 2500,
+      "rejection_rate": 0.0396,
+      "mc_standard_error": 0.0039003507534579505,
+      "mean_realized_difference": -0.0007619999999999995
+    },
+    {
+      "sessions": 20,
+      "trials_per_session": 10,
+      "discordance": 0.5,
+      "conditional_sign_icc": 0.0,
+      "target_difference": 0.05,
+      "rejections": 561,
+      "replications": 2500,
+      "rejection_rate": 0.2244,
+      "mc_standard_error": 0.00834373153930542,
+      "mean_realized_difference": 0.050455999999999994
+    },
+    {
+      "sessions": 20,
+      "trials_per_session": 10,
+      "discordance": 0.5,
+      "conditional_sign_icc": 0.0,
+      "target_difference": 0.1,
+      "rejections": 1399,
+      "replications": 2500,
+      "rejection_rate": 0.5596,
+      "mc_standard_error": 0.009928702634282085,
+      "mean_realized_difference": 0.09901400000000002
+    },
+    {
+      "sessions": 20,
+      "trials_per_session": 10,
+      "discordance": 0.5,
+      "conditional_sign_icc": 0.0,
+      "target_difference": 0.15,
+      "rejections": 2223,
+      "replications": 2500,
+      "rejection_rate": 0.8892,
+      "mc_standard_error": 0.006277686197955422,
+      "mean_realized_difference": 0.14984399999999998
+    },
+    {
+      "sessions": 20,
+      "trials_per_session": 10,
+      "discordance": 0.5,
+      "conditional_sign_icc": 0.2,
+      "target_difference": 0.0,
+      "rejections": 111,
+      "replications": 2500,
+      "rejection_rate": 0.0444,
+      "mc_standard_error": 0.004119642702953741,
+      "mean_realized_difference": 0.00012400000000000011
+    },
+    {
+      "sessions": 20,
+      "trials_per_session": 10,
+      "discordance": 0.5,
+      "conditional_sign_icc": 0.2,
+      "target_difference": 0.05,
+      "rejections": 414,
+      "replications": 2500,
+      "rejection_rate": 0.1656,
+      "mc_standard_error": 0.007434423716738238,
+      "mean_realized_difference": 0.05122600000000001
+    },
+    {
+      "sessions": 20,
+      "trials_per_session": 10,
+      "discordance": 0.5,
+      "conditional_sign_icc": 0.2,
+      "target_difference": 0.1,
+      "rejections": 972,
+      "replications": 2500,
+      "rejection_rate": 0.3888,
+      "mc_standard_error": 0.009749555066770995,
+      "mean_realized_difference": 0.100704
+    },
+    {
+      "sessions": 20,
+      "trials_per_session": 10,
+      "discordance": 0.5,
+      "conditional_sign_icc": 0.2,
+      "target_difference": 0.15,
+      "rejections": 1647,
+      "replications": 2500,
+      "rejection_rate": 0.6588,
+      "mc_standard_error": 0.009482247834769982,
+      "mean_realized_difference": 0.14989999999999998
+    }
+  ],
+  "limitations": [
+    "No measured human accuracy, discordance, effect or ICC.",
+    "One fixed paired binary comparator; not mean of five humans.",
+    "Cluster sign-flip validity assumes joint sign symmetry under null; not arbitrary equal means.",
+    "Balanced randomized physical class and nuisance effects are not simulated explicitly.",
+    "Rejection rates are Monte Carlo conditional on chosen model; not guarantees."
+  ]
+}
