@@ -1,0 +1,132 @@
+{
+  "dataset": "rasulkhanbayov/IRIS",
+  "revision": "d880e23bdd462f9f64e09fada43d250ac309cfa2",
+  "license": "CC-BY-NC-4.0",
+  "attribution": "Rasul Khanbayov, Mohamed Rayan Barhdadi, Erchin Serpedin, Hasan Kurban (2026), IRIS, ECCV, doi:10.1007/978-3-032-37324-3_20",
+  "research_use": "Noncommercial controlled physical perception research; source videos are not included in this repository.",
+  "metadata_files": [
+    {
+      "path": "card.md",
+      "source_path": "README.md",
+      "sha256": "6fcb0ae3570d2fae5c3a45106287248a16ab7f3d93e713a06e40c2ba24b0205e",
+      "size": 5950
+    },
+    {
+      "path": "parameters.json",
+      "source_path": "parameters.json",
+      "sha256": "038a6887c38cb19c525331f825e41182bf1c68a62c0dc9754f175a1e6a74c59b",
+      "size": 9525
+    }
+  ],
+  "files": [
+    {
+      "path": "Dropping_ball/drop_50/01.mp4",
+      "size": 17211855,
+      "lfs": {
+        "oid": "0425c045eb689f4bad32f3032b0a904c5b6f88b85b05e6861d96fe33f59fa8e7",
+        "size": 17211855
+      },
+      "role": "development"
+    },
+    {
+      "path": "Dropping_ball/drop_50/02.mp4",
+      "size": 23079937,
+      "lfs": {
+        "oid": "61dd8bcca0fa4834ba9a16fe6063494798327b6cc529a671fcfceca2ac80ef99",
+        "size": 23079937
+      },
+      "role": "development"
+    },
+    {
+      "path": "Dropping_ball/drop_50/03.mp4",
+      "size": 17336548,
+      "lfs": {
+        "oid": "f018f70739766c4828cac4a4a6b855b212ab5ce23efb2eeacb74cb4a171fe280",
+        "size": 17336548
+      },
+      "role": "heldout"
+    },
+    {
+      "path": "Dropping_ball/drop_50/06.mp4",
+      "size": 23831290,
+      "lfs": {
+        "oid": "d0e2eaa3e3f0ed15a9bb7aa5c3dfad605ed8dc2965c03d32983d721345ad0d08",
+        "size": 23831290
+      },
+      "role": "heldout"
+    },
+    {
+      "path": "Dropping_ball/drop_50/08.mp4",
+      "size": 23460785,
+      "lfs": {
+        "oid": "70574df8cbdbf675a18e203ffffdfa7f635e7266ed9362e46fcd52585d126613",
+        "size": 23460785
+      },
+      "role": "heldout"
+    },
+    {
+      "path": "Dropping_ball/drop_50/10.mp4",
+      "size": 21083895,
+      "lfs": {
+        "oid": "39501c37c11f7f345638576696e0500de41a56a0612118cbace0b75ae613209b",
+        "size": 21083895
+      },
+      "role": "heldout"
+    },
+    {
+      "path": "Dropping_ball/drop_150/01.mp4",
+      "size": 16307783,
+      "lfs": {
+        "oid": "fcd7c0b047b51f66047ccf21f184cd3bd6e128fec8a334e79259c8c115299f54",
+        "size": 16307783
+      },
+      "role": "development"
+    },
+    {
+      "path": "Dropping_ball/drop_150/02.mp4",
+      "size": 25149563,
+      "lfs": {
+        "oid": "7c8312835a215df26bb41ce2ef20da9058264d19dfd00984fbe74924f5a45544",
+        "size": 25149563
+      },
+      "role": "development"
+    },
+    {
+      "path": "Dropping_ball/drop_150/03.mp4",
+      "size": 23776893,
+      "lfs": {
+        "oid": "0326a38b9e13e8518e8b4de324f172ada38ad2a4ddd7f86f6fbef1686b083d25",
+        "size": 23776893
+      },
+      "role": "heldout"
+    },
+    {
+      "path": "Dropping_ball/drop_150/06.mp4",
+      "size": 22196645,
+      "lfs": {
+        "oid": "1b65e0656735ab0b668cfa12e40f046b8ef423a7691b5a8f08f5a6934e4e796f",
+        "size": 22196645
+      },
+      "role": "heldout"
+    },
+    {
+      "path": "Dropping_ball/drop_150/08.mp4",
+      "size": 24386623,
+      "lfs": {
+        "oid": "5a8cdbc36c831c4180c1a091d37e862d73852a6bc95fa355f54ed7231512716a",
+        "size": 24386623
+      },
+      "role": "heldout"
+    },
+    {
+      "path": "Dropping_ball/drop_150/10.mp4",
+      "size": 25837344,
+      "lfs": {
+        "oid": "9eaa4c4c3fd3a150d45c523af63af5bed5c800ca9683f890367011ad4b15b78e",
+        "size": 25837344
+      },
+      "role": "heldout"
+    }
+  ],
+  "total_video_bytes": 263659161
+}

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "livevision-lab"
+version = "0.1.0"
+description = "Persistent local research process for controlled physical-observation experiments"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+vision = ["numpy>=1.24", "Pillow>=9"]
+
+[project.scripts]
+livevision = "livevision.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["livevision*"]
+
+[tool.setuptools.package-data]
+livevision = ["static/*.html"]
