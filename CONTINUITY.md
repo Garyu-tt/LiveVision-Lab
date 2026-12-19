@@ -30,6 +30,8 @@ The existing suite passed 38/38 tests after the final Windows file-commit compat
 
 The licensed acquisition helper downloaded and verified all 12 selected IRIS recordings on the owner computer: 263,659,161 bytes. `scripts/bootstrap_state.py --enqueue-media` imports the published evidence idempotently and, when all verified media are present, registers the source manifest and enqueues one bounded local feature replay. Before running it again inspect the job with dedupe key `owner-iris-features-r01`.
 
+That replay completed on 2026-12-19: 12/12 clips extracted, zero failures, 13 checkpoints, one attempt. Repeating bootstrap returned the same job ID. The dashboard contained 13 reports, 3 hypotheses and 1 dataset; the worker was waiting with a fresh heartbeat. A consistent SQLite backup at `state/backups/R01-20261219.sqlite3` passed `PRAGMA quick_check`. Detailed sanitized evidence: `results/windows_deployment.json`.
+
 ## Research findings and strict limits
 
 **IRIS-P01**: 4 development and 8 held-out recordings from two class-confounded capture setups. Real physical data; models received 16-frame measured-radius silhouette sheets, not raw video. Height labels are 0.50 m versus 1.50 m from the source authors. Foreground scale/position/texture normalization does not establish independent-session generalization. Offline preprocessing uses a later reference frame and is not a causal live predictor.
@@ -65,7 +67,7 @@ IRIS revision: `d880e23bdd462f9f64e09fada43d250ac309cfa2`, CC-BY-NC-4.0 with att
 
 ## Next research work
 
-1. Finish/inspect the owner-local feature replay and record actual results. Keep this as deployment qualification; it is not a fresh independent accuracy experiment.
+1. Inspect the completed owner-local feature replay and new incoming material. Do not repeat this finished replay without a concrete new reproducibility question. It is deployment qualification, not a fresh independent accuracy experiment.
 2. Collect new authorized physical sessions using `docs/physical_protocol.md`: randomize hidden pendulum length within each session, match visible equilibrium/scale, retain ground truth separately, and freeze processing before a session-disjoint test. Planned 360 trials in 18 sessions, including 200 held-out trials; these counts are a protocol, not completed data.
 3. Obtain human responses to the same blinded stimuli before making a human-superiority claim. Use paired trials and session-aware uncertainty. Avoid post-hoc selection of only confident/visible cases.
 4. Run the existing small VLM on the verified RTX 3050 only after checking resources and compatibility, in an isolated environment. No inference-speed claim follows from the CPU run. Qwen3-VL-2B is a candidate, not an already qualified result; evaluate against a new frozen test if hypotheses change.

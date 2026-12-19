@@ -30,7 +30,9 @@ There is no independent human comparator and no newly collected physical stand y
 Published results and failure analysis: [IRIS pilot](results/iris_pilot/README.md),
 [identical-pixel negative control](results/cardlab_null.json),
 [Windows restart qualification](results/windows_recovery.json),
-[live-table technical assessment](docs/Live_Table_Assessment.md).
+[Windows physical-media replay](results/windows_deployment.json),
+[live-table technical assessment](docs/Live_Table_Assessment.md),
+[complete R01 report in Russian](docs/R01_Report.md).
 
 Acquire the pinned, licensed pilot data and populate a local dashboard:
 

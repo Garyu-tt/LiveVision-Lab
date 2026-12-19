@@ -1,0 +1,379 @@
+{
+  "qualification": "Owner Windows local deployment R01",
+  "observed_date": "2026-12-19",
+  "observed_timezone": "Europe/Kyiv",
+  "evidence_kind": "engineering_replay_of_licensed_physical_material",
+  "new_independent_accuracy_trials": false,
+  "checkout_head_at_replay": "7f48f301271b6213f51cdec3af9fe1874c3edcd9",
+  "installation": "%USERPROFILE%\\Documents\\LiveVision-Lab",
+  "dashboard": "http://127.0.0.1:8765",
+  "cardlab": "http://127.0.0.1:8765/cardlab",
+  "environment": {
+    "os": "Windows 11",
+    "cpu": "Intel Core i5-11300H",
+    "logical_processors": 8,
+    "ram_gib": 15.7,
+    "gpu": "RTX 3050 Laptop",
+    "gpu_vram_mib": 4096,
+    "gpu_inference_tested": false,
+    "python": "3.14.5",
+    "numpy": "2.4.2",
+    "pillow": "13.0.0",
+    "ffmpeg": "9.0.2-full_build-www.gyan.dev"
+  },
+  "task_verification": {
+    "worker_state": "Running",
+    "dashboard_state": "Running",
+    "principal_run_level": "Limited",
+    "logon_type": "Interactive",
+    "trigger": "user_logon",
+    "execution_time_limit": "PT0S",
+    "restart_count": 3,
+    "real_host_reboot_tested": false
+  },
+  "api_verification": {
+    "health_ok": true,
+    "read_only": true,
+    "bind": "127.0.0.1",
+    "cardlab_http_status": 200
+  },
+  "backup": {
+    "relative_path": "state/backups/R01-20261219.sqlite3",
+    "quick_check": "ok",
+    "reports": 13
+  },
+  "acquired_files": 12,
+  "acquired_bytes": 263659161,
+  "bootstrap": {
+    "reports_added_first": 11,
+    "reports_added_repeat": 0,
+    "dataset_count": 1,
+    "hypothesis_count": 3,
+    "media_job_id_repeated_exactly": true,
+    "media_directory_fix": "data/iris/media"
+  },
+  "counts": {
+    "queued": 0,
+    "running": 0,
+    "completed": 2,
+    "failed": 0,
+    "blocked": 0
+  },
+  "media_job": {
+    "state": "completed",
+    "attempts": 1,
+    "error": null,
+    "result": {
+      "audit": {
+        "exploratory_session_overlap": true,
+        "files_verified": true,
+        "limitations": [
+          "Exact hash and declared lineage audit; altered or unrecorded duplicates may evade detection.",
+          "Source/session identity and usage authorization are supplied by the dataset operator."
+        ],
+        "manifest_sha256": "8784021a4580104eb6c9ffba04e1f02d6b9061bb56c7a88419748e112150c833",
+        "n_sessions": 2,
+        "n_trials": 12,
+        "valid": true,
+        "warnings": [
+          "session overlap across splits: capture-low",
+          "session overlap across splits: capture-high",
+          "Exploratory override enabled: this is not an independent session-held-out evaluation."
+        ]
+      },
+      "extracted": 12,
+      "failed": 0,
+      "n_trials": 12,
+      "trials": [
+        {
+          "error": null,
+          "features": {
+            "mean_abs_frame_difference": 0.00882754847407341,
+            "p95_abs_frame_difference": 0.022222280502319336,
+            "static_luminance": 0.470217764377594
+          },
+          "latency_ms": 25081.01490000263,
+          "metadata": {
+            "codec": "hevc",
+            "duration_s": 3.166667,
+            "fps": 60,
+            "height": 2160,
+            "nb_frames": 190,
+            "sample_fps": 15,
+            "sample_frames": 45,
+            "sample_height": 90,
+            "sample_width": 160,
+            "width": 3840
+          },
+          "session_id": "capture-low",
+          "trial_id": "0425c045eb689f4b"
+        },
+        {
+          "error": null,
+          "features": {
+            "mean_abs_frame_difference": 0.008367692120373249,
+            "p95_abs_frame_difference": 0.02091503143310547,
+            "static_luminance": 0.47386258840560913
+          },
+          "latency_ms": 32702.522699983092,
+          "metadata": {
+            "codec": "hevc",
+            "duration_s": 4.333333,
+            "fps": 60,
+            "height": 2160,
+            "nb_frames": 260,
+            "sample_fps": 15,
+            "sample_frames": 45,
+            "sample_height": 90,
+            "sample_width": 160,
+            "width": 3840
+          },
+          "session_id": "capture-low",
+          "trial_id": "61dd8bcca0fa4834"
+        },
+        {
+          "error": null,
+          "features": {
+            "mean_abs_frame_difference": 0.007566362619400024,
+            "p95_abs_frame_difference": 0.019607841968536377,
+            "static_luminance": 0.472659170627594
+          },
+          "latency_ms": 26469.520499987993,
+          "metadata": {
+            "codec": "hevc",
+            "duration_s": 3.166667,
+            "fps": 60,
+            "height": 2160,
+            "nb_frames": 190,
+            "sample_fps": 15,
+            "sample_frames": 45,
+            "sample_height": 90,
+            "sample_width": 160,
+            "width": 3840
+          },
+          "session_id": "capture-low",
+          "trial_id": "f018f70739766c48"
+        },
+        {
+          "error": null,
+          "features": {
+            "mean_abs_frame_difference": 0.009344508871436119,
+            "p95_abs_frame_difference": 0.026143759489059448,
+            "static_luminance": 0.4722592532634735
+          },
+          "latency_ms": 22997.40229998133,
+          "metadata": {
+            "codec": "hevc",
+            "duration_s": 4.466667,
+            "fps": 60,
+            "height": 2160,
+            "nb_frames": 268,
+            "sample_fps": 15,
+            "sample_frames": 45,
+            "sample_height": 90,
+            "sample_width": 160,
+            "width": 3840
+          },
+          "session_id": "capture-low",
+          "trial_id": "d0e2eaa3e3f0ed15"
+        },
+        {
+          "error": null,
+          "features": {
+            "mean_abs_frame_difference": 0.010145317763090134,
+            "p95_abs_frame_difference": 0.027451008558273315,
+            "static_luminance": 0.4737127125263214
+          },
+          "latency_ms": 26636.760599998524,
+          "metadata": {
+            "codec": "hevc",
+            "duration_s": 4.4,
+            "fps": 60,
+            "height": 2160,
+            "nb_frames": 264,
+            "sample_fps": 15,
+            "sample_frames": 45,
+            "sample_height": 90,
+            "sample_width": 160,
+            "width": 3840
+          },
+          "session_id": "capture-low",
+          "trial_id": "70574df8cbdbf675"
+        },
+        {
+          "error": null,
+          "features": {
+            "mean_abs_frame_difference": 0.009131958708167076,
+            "p95_abs_frame_difference": 0.026143789291381836,
+            "static_luminance": 0.47333285212516785
+          },
+          "latency_ms": 68819.57599997986,
+          "metadata": {
+            "codec": "hevc",
+            "duration_s": 3.933333,
+            "fps": 60,
+            "height": 2160,
+            "nb_frames": 236,
+            "sample_fps": 15,
+            "sample_frames": 45,
+            "sample_height": 90,
+            "sample_width": 160,
+            "width": 3840
+          },
+          "session_id": "capture-low",
+          "trial_id": "39501c37c11f7f34"
+        },
+        {
+          "error": null,
+          "features": {
+            "mean_abs_frame_difference": 0.009651190601289272,
+            "p95_abs_frame_difference": 0.027450978755950928,
+            "static_luminance": 0.42269644141197205
+          },
+          "latency_ms": 36459.965499991085,
+          "metadata": {
+            "codec": "hevc",
+            "duration_s": 2.9,
+            "fps": 60,
+            "height": 2160,
+            "nb_frames": 174,
+            "sample_fps": 15,
+            "sample_frames": 44,
+            "sample_height": 90,
+            "sample_width": 160,
+            "width": 3840
+          },
+          "session_id": "capture-high",
+          "trial_id": "fcd7c0b047b51f66"
+        },
+        {
+          "error": null,
+          "features": {
+            "mean_abs_frame_difference": 0.012095344252884388,
+            "p95_abs_frame_difference": 0.03790849447250366,
+            "static_luminance": 0.40943264961242676
+          },
+          "latency_ms": 38682.04649997642,
+          "metadata": {
+            "codec": "hevc",
+            "duration_s": 4.733333,
+            "fps": 60,
+            "height": 2160,
+            "nb_frames": 284,
+            "sample_fps": 15,
+            "sample_frames": 45,
+            "sample_height": 90,
+            "sample_width": 160,
+            "width": 3840
+          },
+          "session_id": "capture-high",
+          "trial_id": "7c8312835a215df2"
+        },
+        {
+          "error": null,
+          "features": {
+            "mean_abs_frame_difference": 0.010687778703868389,
+            "p95_abs_frame_difference": 0.0313725471496582,
+            "static_luminance": 0.4180927872657776
+          },
+          "latency_ms": 32862.17999999644,
+          "metadata": {
+            "codec": "hevc",
+            "duration_s": 4.466667,
+            "fps": 60,
+            "height": 2160,
+            "nb_frames": 268,
+            "sample_fps": 15,
+            "sample_frames": 45,
+            "sample_height": 90,
+            "sample_width": 160,
+            "width": 3840
+          },
+          "session_id": "capture-high",
+          "trial_id": "0326a38b9e13e851"
+        },
+        {
+          "error": null,
+          "features": {
+            "mean_abs_frame_difference": 0.012356136925518513,
+            "p95_abs_frame_difference": 0.03660130500793457,
+            "static_luminance": 0.4098935127258301
+          },
+          "latency_ms": 30843.830300000263,
+          "metadata": {
+            "codec": "hevc",
+            "duration_s": 4.1,
+            "fps": 60,
+            "height": 2160,
+            "nb_frames": 246,
+            "sample_fps": 15,
+            "sample_frames": 45,
+            "sample_height": 90,
+            "sample_width": 160,
+            "width": 3840
+          },
+          "session_id": "capture-high",
+          "trial_id": "1b65e0656735ab0b"
+        },
+        {
+          "error": null,
+          "features": {
+            "mean_abs_frame_difference": 0.00964326597750187,
+            "p95_abs_frame_difference": 0.028758138418197632,
+            "static_luminance": 0.4072686731815338
+          },
+          "latency_ms": 34445.609399990644,
+          "metadata": {
+            "codec": "hevc",
+            "duration_s": 4.566667,
+            "fps": 60,
+            "height": 2160,
+            "nb_frames": 274,
+            "sample_fps": 15,
+            "sample_frames": 45,
+            "sample_height": 90,
+            "sample_width": 160,
+            "width": 3840
+          },
+          "session_id": "capture-high",
+          "trial_id": "5a8cdbc36c831c41"
+        },
+        {
+          "error": null,
+          "features": {
+            "mean_abs_frame_difference": 0.009276049211621284,
+            "p95_abs_frame_difference": 0.027450978755950928,
+            "static_luminance": 0.4235225319862366
+          },
+          "latency_ms": 30767.11179999984,
+          "metadata": {
+            "codec": "hevc",
+            "duration_s": 4.866667,
+            "fps": 60,
+            "height": 2160,
+            "nb_frames": 292,
+            "sample_fps": 15,
+            "sample_frames": 45,
+            "sample_height": 90,
+            "sample_width": 160,
+            "width": 3840
+          },
+          "session_id": "capture-high",
+          "trial_id": "9eaa4c4c3fd3a150"
+        }
+      ]
+    }
+  },
+  "checkpoints": 13,
+  "reports": 13,
+  "datasets": 1,
+  "hypotheses": 3,
+  "worker_state": "waiting",
+  "stale": false,
+  "audit": {
+    "valid": true,
+    "checked": 30,
+    "last_hash": "d9a3089efa13272728dfe5dda2888546bea6d88aad455cf85357fdc8df1c3817",
+    "scope": "accidental alteration detection; not independently signed or tamper-proof"
+  }
+}
