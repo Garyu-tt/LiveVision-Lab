@@ -10,7 +10,9 @@ import argparse
 from datetime import datetime, timezone
 import hashlib
 import json
+import os
 from pathlib import Path
+import shutil
 import sys
 import time
 import uuid
@@ -131,6 +133,20 @@ def prepare(source, out):
     mapping.sort(key=lambda x: x["trial_id"])
     save(private / "ground_truth.json", mapping)
     (private / "ground_truth.json").chmod(0o600)
+    opaque = private / "opaque_sources"
+    opaque.mkdir(exist_ok=True)
+    opaque_manifest = []
+    for row in mapping:
+        target = opaque / (row["trial_id"] + ".mp4")
+        original = source / "media" / row["source"]
+        if not target.exists():
+            try:
+                os.link(original, target)
+            except OSError:
+                shutil.copy2(original, target)
+        opaque_manifest.append({"trial_id": row["trial_id"], "path": str(target),
+                                "sha256": files[row["source"]]["lfs"]["oid"]})
+    save(private / "opaque_media_manifest.json", opaque_manifest)
     protocol = {"experiment_id": "IRIS-P01", "frozen_at_utc": datetime.now(timezone.utc).isoformat(),
                 "dataset": "rasulkhanbayov/IRIS", "revision": REVISION,
                 "license": "CC-BY-NC-4.0", "config_sha256": sha(out / "model_frozen.json"),

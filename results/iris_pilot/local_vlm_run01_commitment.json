@@ -1,0 +1,13 @@
+{
+  "committed_at": "2026-12-19T15:31:07.457407+00:00",
+  "n_trials": 8,
+  "n_errors": 0,
+  "predictions_json_sha256": "29816fc43747ed307c241392f9d1aae82a032858d46779b3768d31a028b47362",
+  "predictions_jsonl_sha256": "d2230a58451ca6adab48cf19233e440b4a09da32a5b016e7be94fe6f572a4179",
+  "protocol_sha256": "fe271b9057aec5ed42610544443265f18dfafe99c62abdc1f81dd8284e33f1cb",
+  "model_metadata_sha256": "f32fbcd68df4d4c274f7e0d18f6b739e5bbc5f22b023239a84078df0af11192a",
+  "total_runtime_ms": 218403.36170400042,
+  "max_rss_kib": 2726052,
+  "heldout_labels_read": false,
+  "score_semantics": "relative AB token likelihood; not calibrated confidence"
+}

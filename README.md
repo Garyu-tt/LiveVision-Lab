@@ -17,11 +17,31 @@ python -m unittest discover -s tests -v
 
 Open http://127.0.0.1:8765. See `python -m livevision --help`.
 
+The independent local card-observation bench is at http://127.0.0.1:8765/cardlab.
+It also runs by opening `livevision/static/cardlab.html` directly. It renders
+original scenes and exports observations; it does not operate a game website.
+
 ## Evidence
 
 The first exploratory pilot uses twelve licensed IRIS physical recordings: four development clips and eight held-out takes. Camera setup is confounded with class. Measured ball radii are normalized and rendered as silhouette contact sheets. These are visualizations of real measurements, not raw video inputs to the models. All failures and frozen predictions are retained.
 
 There is no independent human comparator and no newly collected physical stand yet. No result in this version establishes superhuman perception. See `docs/dataset_research.md`, `docs/local_vlm_run.md` and the run report for findings and limitations.
+
+Published results and failure analysis: [IRIS pilot](results/iris_pilot/README.md),
+[identical-pixel negative control](results/cardlab_null.json),
+[Windows restart qualification](results/windows_recovery.json),
+[live-table technical assessment](docs/Live_Table_Assessment.md).
+
+Acquire the pinned, licensed pilot data and populate a local dashboard:
+
+```bash
+python scripts/fetch_iris.py --destination data/iris
+python scripts/bootstrap_state.py --enqueue-media
+```
+
+The download is bounded to 264 MB. The bootstrap imports the published reports
+and enqueues one idempotent local feature replay. A replay is not a new held-out
+accuracy experiment. Further model development requires fresh test sessions.
 
 ## Persistence
 

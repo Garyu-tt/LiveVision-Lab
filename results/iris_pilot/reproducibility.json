@@ -1,0 +1,36 @@
+{
+  "normalized_first_frames": {
+    "first_frame_sha256_unique_count": 1,
+    "ready_trials": 8,
+    "interpretation": "Canonical first frames have identical bytes"
+  },
+  "frozen_source_hashes": {
+    "livevision/__init__.py": "cad8dab7204be31d57eda136c17a53d5f26307af023571f1bb55c17a4982db01",
+    "livevision/vision.py": "727219f8db59025b767d47953ebccc7b5b89f207881f02741498c9cc94bb629e",
+    "livevision/statistics.py": "81910f83cb09c542696ad9b5316bc757ce87097d356cfce37f08338e27e783fd",
+    "scripts/prepare_iris.py": "6665d6376be88c4f11fef99dca72fcb45fa2487c263eade5852c5f2a34af9e37",
+    "scripts/recover_iris_artifacts.py": "fbf5e7e9f5addd875ed036a76ed5b68bb21d493f08ac29ce27bbaca7b37a14fa",
+    "scripts/ablate_iris.py": "abb1b874b18ae9e9b81017f8d4bda2a6ff8118bd26edd4ad59620d3fe383ee70",
+    "scripts/score_iris.py": "d774f6a9ee2f2004efbafa8932f8dbce2433cf02e9d51678f5a52d79a899e0ff",
+    "scripts/score_iris_ablations.py": "3e0e705a4adb3a2f5ea9606b16cbf61b9644ba6724fc971af4b64fb9c7397c37"
+  },
+  "post_experiment_hardening": {
+    "change": "Local regular video files only; ffmpeg/ffprobe protocol whitelist file,pipe; scalar input validation. Missing static-artifact directory creation fixed; recovery log preserved.",
+    "prediction_pipeline_retuned": false,
+    "verified_frames": 6,
+    "frames_bit_identical_after_io_hardening": true,
+    "current_vision_sha256": "a8d1291a9a6477c650dbf2577ace4b1bad62159898e2ee65bd099e3288c482bf"
+  },
+  "artifact_recovery": [
+    {
+      "trial_id": "054ee36d2d7e",
+      "failure": "missing_static_output_directory",
+      "canonical_frames_bit_identical": true
+    },
+    {
+      "trial_id": "0d1037c5bff7",
+      "failure": "missing_static_output_directory",
+      "canonical_frames_bit_identical": true
+    }
+  ]
+}

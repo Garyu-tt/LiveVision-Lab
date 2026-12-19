@@ -1,0 +1,26 @@
+{
+  "experiment": "Windows worker restart qualification R01",
+  "observed_date": "2026-12-19",
+  "evidence_kind": "engineering_synthetic_fixture",
+  "host_reboot_tested": false,
+  "power_loss_durability_tested": false,
+  "stop_method": "Stop-ScheduledTask on the project's worker task only",
+  "resume_method": "Start-ScheduledTask; expired lease recovered",
+  "job_id": "66042134f95945d4befe8f35ea1792b7",
+  "state": "completed",
+  "attempts": 2,
+  "checkpoint_count": 401,
+  "trial_count": 400,
+  "reports_for_job": 1,
+  "error": null,
+  "input_commitment": "0ec4fc0439732b05fc9f48741a6347c1b33ff07f7175304499417a74036519f9",
+  "first_trial_checkpoint_unchanged": true,
+  "first_trial_checkpoint": {
+    "latency_ms": 100.19669999019243,
+    "p": 0.5,
+    "session_id": "synthetic-000000",
+    "trial_id": "synthetic-000000",
+    "y_true": 0
+  },
+  "warning": "Artificial 100 ms trial delay; not model latency, a physical experiment, or measured perception."
+}

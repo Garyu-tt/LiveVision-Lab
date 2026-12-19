@@ -161,11 +161,14 @@ def write_exclusive_json(path, value):
             os.fsync(stream.fileno())
         # Hard linking exposes complete bytes and atomically refuses overwrite.
         os.link(temporary, path)
-        directory = os.open(path.parent, os.O_RDONLY)
-        try:
-            os.fsync(directory)
-        finally:
-            os.close(directory)
+        # Windows does not permit opening a directory through os.open. The
+        # file is fsynced and the NTFS hard link is still exclusive/atomic.
+        if os.name != "nt":
+            directory = os.open(path.parent, os.O_RDONLY)
+            try:
+                os.fsync(directory)
+            finally:
+                os.close(directory)
     finally:
         Path(temporary).unlink(missing_ok=True)
     return sha256_file(path)

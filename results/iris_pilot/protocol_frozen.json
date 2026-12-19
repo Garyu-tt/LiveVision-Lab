@@ -1,0 +1,70 @@
+{
+  "experiment_id": "IRIS-P01",
+  "frozen_at_utc": "2026-12-19T15:22:56.097487+00:00",
+  "dataset": "rasulkhanbayov/IRIS",
+  "revision": "d880e23bdd462f9f64e09fada43d250ac309cfa2",
+  "license": "CC-BY-NC-4.0",
+  "config_sha256": "ebefa90cad2086ef1c5851f320e40d24babde9a5bbeff1d41224e92e591b7948",
+  "vision_source_sha256": "727219f8db59025b767d47953ebccc7b5b89f207881f02741498c9cc94bb629e",
+  "preparation_source_sha256": "6665d6376be88c4f11fef99dca72fcb45fa2487c263eade5852c5f2a34af9e37",
+  "truth_commitment_sha256": "0a79f0d71f0e716a835b84300cda960e3cfceb7cba1c07487ba26dd0a41993f4",
+  "heldout_media_decoded_at_freeze": false,
+  "truth_security": "Procedural blinding; same OS user could read private directory",
+  "config": {
+    "feature": "window_initial_contraction_per_s",
+    "class_means": [
+      1.0856487151729848,
+      2.016881555566044
+    ],
+    "threshold": 1.5512651353695144,
+    "positive_above_threshold": true,
+    "probabilities": [
+      0.25,
+      0.75
+    ],
+    "calibrated": false,
+    "raw_static_reference_radius_class_means": [
+      30.383125000000007,
+      12.736250000000002
+    ],
+    "raw_background_class_means": [
+      0.4755487276812571,
+      0.41474132718339163
+    ],
+    "decode_width": 320,
+    "decode_fps": 60,
+    "radius_crossing": 1.15,
+    "visible_frames": 16,
+    "visible_duration_s": 0.25,
+    "first_frame_radius_px": 38,
+    "silhouette_side": 192,
+    "split": {
+      "development_takes": [
+        "01",
+        "02"
+      ],
+      "heldout_takes": [
+        "03",
+        "06",
+        "08",
+        "10"
+      ]
+    },
+    "failure_policy": "Retain every selected trial; failed preprocessing produces p=0.5 and error record",
+    "primary_unit": "source clip, not frame or derivative",
+    "controls": [
+      "raw_static_late_radius",
+      "raw_background_mean",
+      "frozen_motion",
+      "shuffled_motion",
+      "normalized_first_frame"
+    ],
+    "limitations": [
+      "Exploratory retrospective pilot, two class-confounded capture setups",
+      "Late observed radius used offline for normalization",
+      "Silhouette is a measured derived representation, not raw video",
+      "Tiny heldout n=8; no human baseline",
+      "No superhuman or causal hidden-height conclusion"
+    ]
+  }
+}

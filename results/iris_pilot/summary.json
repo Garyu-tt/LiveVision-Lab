@@ -1,0 +1,1065 @@
+{
+  "experiment_id": "IRIS-P01",
+  "observation_kind": "Silhouettes derived from measured radii in real external IRIS videos; not raw-video VLM inputs and not a physical simulation",
+  "development_clips": 4,
+  "heldout_source_clips": 8,
+  "capture_setups": 2,
+  "human_observer_count": 0,
+  "new_physical_apparatus_built": false,
+  "superhuman_claim_supported": false,
+  "causal_hidden_height_claim_supported": false,
+  "independent_session_generalization_supported": false,
+  "inferential_uncertainty": "Not established: two capture setups confounded with class. IID p-values suppressed; a degenerate success-only bootstrap interval is not evidence of certainty.",
+  "headline_limit": "Descriptive pilot scores only. Public dataset contamination is not excluded for the native assistant.",
+  "metrics": {
+    "cv_motion": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 4,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier_score": 0.3125,
+      "log_loss": 0.8369882167858358,
+      "ece": 0.25,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 0,
+        "fn": 4,
+        "tp": 0
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 8,
+        "abstained": 0,
+        "coverage": 1.0,
+        "accuracy": 0.5
+      },
+      "latency_ms": {
+        "observed": 8,
+        "missing": 0,
+        "mean": 12527.512717375203,
+        "p50": 12456.309451499692,
+        "p95": 14377.753675150689,
+        "max": 14665.697951000766
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ]
+    },
+    "raw_static_late_radius": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 8,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "brier_score": 0.0625,
+      "log_loss": 0.2876820724517809,
+      "ece": 0.25,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 0,
+        "fn": 0,
+        "tp": 4
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 8,
+        "abstained": 0,
+        "coverage": 1.0,
+        "accuracy": 1.0
+      },
+      "latency_ms": {
+        "observed": 0,
+        "missing": 8,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ]
+    },
+    "raw_background_mean": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 8,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "brier_score": 0.0625,
+      "log_loss": 0.2876820724517809,
+      "ece": 0.25,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 0,
+        "fn": 0,
+        "tp": 4
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 8,
+        "abstained": 0,
+        "coverage": 1.0,
+        "accuracy": 1.0
+      },
+      "latency_ms": {
+        "observed": 0,
+        "missing": 8,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ]
+    },
+    "frozen_motion": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 4,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier_score": 0.3125,
+      "log_loss": 0.8369882167858358,
+      "ece": 0.25,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 0,
+        "fn": 4,
+        "tp": 0
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 8,
+        "abstained": 0,
+        "coverage": 1.0,
+        "accuracy": 0.5
+      },
+      "latency_ms": {
+        "observed": 0,
+        "missing": 8,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ]
+    },
+    "shuffled_motion": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 4,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier_score": 0.3125,
+      "log_loss": 0.8369882167858358,
+      "ece": 0.25,
+      "confusion_matrix": {
+        "tn": 3,
+        "fp": 1,
+        "fn": 3,
+        "tp": 1
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 8,
+        "abstained": 0,
+        "coverage": 1.0,
+        "accuracy": 0.5
+      },
+      "latency_ms": {
+        "observed": 0,
+        "missing": 8,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ]
+    },
+    "normalized_first_frame": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 4,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier_score": 0.25,
+      "log_loss": 0.6931471805599453,
+      "ece": 0.0,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 4,
+        "fn": 0,
+        "tp": 4
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 8,
+        "abstained": 0,
+        "coverage": 1.0,
+        "accuracy": 0.5
+      },
+      "latency_ms": {
+        "observed": 0,
+        "missing": 8,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ]
+    },
+    "chance_probability": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 4,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier_score": 0.25,
+      "log_loss": 0.6931471805599453,
+      "ece": 0.0,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 4,
+        "fn": 0,
+        "tp": 4
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 8,
+        "abstained": 0,
+        "coverage": 1.0,
+        "accuracy": 0.5
+      },
+      "latency_ms": {
+        "observed": 0,
+        "missing": 8,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ]
+    },
+    "native_chatgpt": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 8,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "brier_score": 0.022500000000000003,
+      "log_loss": 0.16251892949777494,
+      "ece": 0.15000000000000002,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 0,
+        "fn": 0,
+        "tp": 4
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 8,
+        "abstained": 0,
+        "coverage": 1.0,
+        "accuracy": 1.0
+      },
+      "latency_ms": {
+        "observed": 0,
+        "missing": 8,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ]
+    },
+    "smolvlm2_500m_forced_AB_v1": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 6,
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.75,
+      "brier_score": 0.23032676436847244,
+      "log_loss": 0.6536925837785938,
+      "ece": 0.2129829339683056,
+      "confusion_matrix": {
+        "tn": 2,
+        "fp": 2,
+        "fn": 0,
+        "tp": 4
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 8,
+        "abstained": 0,
+        "coverage": 1.0,
+        "accuracy": 0.75
+      },
+      "latency_ms": {
+        "observed": 8,
+        "missing": 0,
+        "mean": 26306.91018137486,
+        "p50": 26441.72520400025,
+        "p95": 29207.736387000205,
+        "max": 29824.659498000983
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ]
+    },
+    "smolvlm2_500m_AB_family_v2": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 4,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier_score": 0.25647213087544773,
+      "log_loss": 0.7038179821597651,
+      "ece": 0.23176443949341774,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 0,
+        "fn": 4,
+        "tp": 0
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 8,
+        "abstained": 0,
+        "coverage": 1.0,
+        "accuracy": 0.5
+      },
+      "latency_ms": {
+        "observed": 8,
+        "missing": 0,
+        "mean": 27884.532390749657,
+        "p50": 28255.07851349994,
+        "p95": 31104.16088254915,
+        "max": 31439.853157999096
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ]
+    }
+  },
+  "trials": {
+    "cv_motion": [
+      {
+        "trial_id": "054ee36d2d7e",
+        "p": 0.25,
+        "latency_ms": 13843.000020000545,
+        "predictor_only_latency_ms": 0.04577899926516693,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "0d1037c5bff7",
+        "p": 0.25,
+        "latency_ms": 11891.836142998727,
+        "predictor_only_latency_ms": 0.0030450009944615886,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "3b0edd535455",
+        "p": 0.25,
+        "latency_ms": 13281.678447001468,
+        "predictor_only_latency_ms": 0.0017430011212127283,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "43ff4fec1a2e",
+        "p": 0.25,
+        "latency_ms": 12351.49033000016,
+        "predictor_only_latency_ms": 0.001712998709990643,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "551bb5553fd7",
+        "p": 0.25,
+        "latency_ms": 10934.447202000229,
+        "predictor_only_latency_ms": 0.001571999746374786,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9805c763928d",
+        "p": 0.25,
+        "latency_ms": 12561.128572999223,
+        "predictor_only_latency_ms": 0.0018829996406566352,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9f31ab07ff19",
+        "p": 0.25,
+        "latency_ms": 14665.697951000766,
+        "predictor_only_latency_ms": 0.0017330003174720332,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "a16251a91f6d",
+        "p": 0.25,
+        "latency_ms": 10690.823073000502,
+        "predictor_only_latency_ms": 0.0015019995771581307,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      }
+    ],
+    "raw_static_late_radius": [
+      {
+        "trial_id": "054ee36d2d7e",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "0d1037c5bff7",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "3b0edd535455",
+        "p": 0.75,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "43ff4fec1a2e",
+        "p": 0.75,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "551bb5553fd7",
+        "p": 0.75,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9805c763928d",
+        "p": 0.75,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9f31ab07ff19",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "a16251a91f6d",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      }
+    ],
+    "raw_background_mean": [
+      {
+        "trial_id": "054ee36d2d7e",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "0d1037c5bff7",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "3b0edd535455",
+        "p": 0.75,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "43ff4fec1a2e",
+        "p": 0.75,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "551bb5553fd7",
+        "p": 0.75,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9805c763928d",
+        "p": 0.75,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9f31ab07ff19",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "a16251a91f6d",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      }
+    ],
+    "frozen_motion": [
+      {
+        "trial_id": "054ee36d2d7e",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "0d1037c5bff7",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "3b0edd535455",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "43ff4fec1a2e",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "551bb5553fd7",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9805c763928d",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9f31ab07ff19",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "a16251a91f6d",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      }
+    ],
+    "shuffled_motion": [
+      {
+        "trial_id": "054ee36d2d7e",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "0d1037c5bff7",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "3b0edd535455",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "43ff4fec1a2e",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "551bb5553fd7",
+        "p": 0.75,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9805c763928d",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9f31ab07ff19",
+        "p": 0.75,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "a16251a91f6d",
+        "p": 0.25,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      }
+    ],
+    "normalized_first_frame": [
+      {
+        "trial_id": "054ee36d2d7e",
+        "p": 0.5,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "0d1037c5bff7",
+        "p": 0.5,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "3b0edd535455",
+        "p": 0.5,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "43ff4fec1a2e",
+        "p": 0.5,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "551bb5553fd7",
+        "p": 0.5,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9805c763928d",
+        "p": 0.5,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9f31ab07ff19",
+        "p": 0.5,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "a16251a91f6d",
+        "p": 0.5,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      }
+    ],
+    "chance_probability": [
+      {
+        "trial_id": "054ee36d2d7e",
+        "p": 0.5,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "0d1037c5bff7",
+        "p": 0.5,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "3b0edd535455",
+        "p": 0.5,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "43ff4fec1a2e",
+        "p": 0.5,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "551bb5553fd7",
+        "p": 0.5,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9805c763928d",
+        "p": 0.5,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9f31ab07ff19",
+        "p": 0.5,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "a16251a91f6d",
+        "p": 0.5,
+        "latency_ms": null,
+        "predictor_only_latency_ms": null,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      }
+    ],
+    "native_chatgpt": [
+      {
+        "abstain": false,
+        "p": 0.15,
+        "trial_id": "054ee36d2d7e",
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "abstain": false,
+        "p": 0.15,
+        "trial_id": "0d1037c5bff7",
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "abstain": false,
+        "p": 0.85,
+        "trial_id": "3b0edd535455",
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "abstain": false,
+        "p": 0.85,
+        "trial_id": "43ff4fec1a2e",
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "abstain": false,
+        "p": 0.85,
+        "trial_id": "551bb5553fd7",
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "abstain": false,
+        "p": 0.85,
+        "trial_id": "9805c763928d",
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "abstain": false,
+        "p": 0.15,
+        "trial_id": "9f31ab07ff19",
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "abstain": false,
+        "p": 0.15,
+        "trial_id": "a16251a91f6d",
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      }
+    ],
+    "smolvlm2_500m_forced_AB_v1": [
+      {
+        "trial_id": "054ee36d2d7e",
+        "session_id": "iris_setup_50",
+        "p": 0.5609722137451172,
+        "latency_ms": 28062.02203799876,
+        "y_true": 0
+      },
+      {
+        "trial_id": "0d1037c5bff7",
+        "session_id": "iris_setup_50",
+        "p": 0.5007596015930176,
+        "latency_ms": 27963.903769999888,
+        "y_true": 0
+      },
+      {
+        "trial_id": "3b0edd535455",
+        "session_id": "iris_setup_150",
+        "p": 0.5647549033164978,
+        "latency_ms": 22594.755918999,
+        "y_true": 1
+      },
+      {
+        "trial_id": "43ff4fec1a2e",
+        "session_id": "iris_setup_150",
+        "p": 0.5222702622413635,
+        "latency_ms": 23415.96188999938,
+        "y_true": 1
+      },
+      {
+        "trial_id": "551bb5553fd7",
+        "session_id": "iris_setup_150",
+        "p": 0.5551831126213074,
+        "latency_ms": 25710.527928000374,
+        "y_true": 1
+      },
+      {
+        "trial_id": "9805c763928d",
+        "session_id": "iris_setup_150",
+        "p": 0.5497539043426514,
+        "latency_ms": 26259.23430900002,
+        "y_true": 1
+      },
+      {
+        "trial_id": "9f31ab07ff19",
+        "session_id": "iris_setup_50",
+        "p": 0.4939172863960266,
+        "latency_ms": 26624.216099000478,
+        "y_true": 0
+      },
+      {
+        "trial_id": "a16251a91f6d",
+        "session_id": "iris_setup_50",
+        "p": 0.4636401832103729,
+        "latency_ms": 29824.659498000983,
+        "y_true": 0
+      }
+    ],
+    "smolvlm2_500m_AB_family_v2": [
+      {
+        "trial_id": "054ee36d2d7e",
+        "session_id": "iris_setup_50",
+        "p": 0.3735923171043396,
+        "latency_ms": 28555.961755999306,
+        "y_true": 0
+      },
+      {
+        "trial_id": "0d1037c5bff7",
+        "session_id": "iris_setup_50",
+        "p": 0.3065379858016968,
+        "latency_ms": 31439.853157999096,
+        "y_true": 0
+      },
+      {
+        "trial_id": "3b0edd535455",
+        "session_id": "iris_setup_150",
+        "p": 0.3789013624191284,
+        "latency_ms": 26305.862080000225,
+        "y_true": 1
+      },
+      {
+        "trial_id": "43ff4fec1a2e",
+        "session_id": "iris_setup_150",
+        "p": 0.32540014386177063,
+        "latency_ms": 25865.41226599911,
+        "y_true": 1
+      },
+      {
+        "trial_id": "551bb5553fd7",
+        "session_id": "iris_setup_150",
+        "p": 0.3703710436820984,
+        "latency_ms": 23918.280468000376,
+        "y_true": 1
+      },
+      {
+        "trial_id": "9805c763928d",
+        "session_id": "iris_setup_150",
+        "p": 0.3515084385871887,
+        "latency_ms": 27999.882441999944,
+        "y_true": 1
+      },
+      {
+        "trial_id": "9f31ab07ff19",
+        "session_id": "iris_setup_50",
+        "p": 0.3023063838481903,
+        "latency_ms": 30480.73237099925,
+        "y_true": 0
+      },
+      {
+        "trial_id": "a16251a91f6d",
+        "session_id": "iris_setup_50",
+        "p": 0.26273319125175476,
+        "latency_ms": 28510.274584999934,
+        "y_true": 0
+      }
+    ]
+  },
+  "external_prediction_sha256": {
+    "native_chatgpt": "89676ac4ad3f18f54976479b99c43b034cc979ff25539d475601b19b1a950b35",
+    "smolvlm2_500m_forced_AB_v1": "29816fc43747ed307c241392f9d1aae82a032858d46779b3768d31a028b47362",
+    "smolvlm2_500m_AB_family_v2": "0d698f8527d2a4faed42227435e06874be546aeb475ac01d0fd6cb633765e14f"
+  },
+  "algorithm_prediction_sha256": "b5726c6a602c277b4d53beb2df56ce4e4f8e5ca7882821bc0228786f48daba52",
+  "protocol_sha256": "061a6f6edcc8ace318f8550bf814104970dfc1652fb73cfa0bfae99f1f9dbab9",
+  "v1_local_adapter_issue": "Bare A/B token score omitted whitespace-prefixed variants and can disagree with generated answer. Original retained as failed scoring-adapter experiment; v2 separately frozen.",
+  "native_probability_semantics": "Subjective predeclared .15/.85 forecasts; not demonstrated calibration",
+  "classical_probability_semantics": "Fixed uncalibrated .25/.75 outputs",
+  "local_model_probability_semantics": "Conditional A/B token-family likelihood, not calibrated posterior"
+}

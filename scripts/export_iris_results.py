@@ -48,6 +48,7 @@ def export(run,source,destination):
         'local_model_probability_semantics':'Conditional A/B token-family likelihood, not calibrated posterior'}
     save(destination/'summary.json',clean)
     save(destination/'protocol_frozen.json',protocol)
+    save(destination/'ablation_protocol.json',load(run/'ablation/protocol.json'))
     save(destination/'ablation_summary.json',{
         'experiment_id':ablation['experiment_id'],'same_source_units_per_condition':8,
         'condition_trial_evaluations':56,'new_independent_trials_created':0,

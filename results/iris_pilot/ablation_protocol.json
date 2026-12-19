@@ -1,0 +1,53 @@
+{
+  "experiment": "IRIS-P01 source video stress test",
+  "frozen_at_utc": "2026-12-19T15:29:35.014782+00:00",
+  "conditions": [
+    {
+      "id": "width320_fps60",
+      "width": 320,
+      "fps": 60
+    },
+    {
+      "id": "width160_fps60",
+      "width": 160,
+      "fps": 60
+    },
+    {
+      "id": "width80_fps60",
+      "width": 80,
+      "fps": 60
+    },
+    {
+      "id": "width320_fps30",
+      "width": 320,
+      "fps": 30
+    },
+    {
+      "id": "width320_fps15",
+      "width": 320,
+      "fps": 15
+    },
+    {
+      "id": "width320_fps60_crf18",
+      "width": 320,
+      "fps": 60,
+      "crf": 18
+    },
+    {
+      "id": "width320_fps60_crf38",
+      "width": 320,
+      "fps": 60,
+      "crf": 38
+    }
+  ],
+  "source_manifest_sha256": "552e19b38b191d637a6bf851ef9d773c7b84983c24f14eb64862679a4fce3a75",
+  "vision_source_sha256": "727219f8db59025b767d47953ebccc7b5b89f207881f02741498c9cc94bb629e",
+  "ablation_source_sha256": "abb1b874b18ae9e9b81017f8d4bda2a6ff8118bd26edd4ad59620d3fe383ee70",
+  "model_sha256": "ebefa90cad2086ef1c5851f320e40d24babde9a5bbeff1d41224e92e591b7948",
+  "fit_window_seconds": 0.05,
+  "rule": "Log-radius slope from samples in first 50 ms; fewer than 2 samples => abstain p=.5. Same frozen development threshold; no retuning.",
+  "scope": "Full-scene real decoded pixels, resized/decimated. Codec adds H264 generation after 320px RGB decode.",
+  "limitation": "15fps failure limits this fixed 50ms estimator, not physical inference generally.",
+  "independent_units": 8,
+  "conditions_are_repeated_measurements": true
+}

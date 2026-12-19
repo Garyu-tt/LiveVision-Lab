@@ -1,0 +1,1059 @@
+{
+  "experiment_id": "IRIS-P01-ablation",
+  "same_source_units_per_condition": 8,
+  "condition_trial_evaluations": 56,
+  "new_independent_trials_created": 0,
+  "full_source_baseline_predictions_repeated_identically": true,
+  "fitting_repeated_on_heldout_data": false,
+  "caveat": "Only two class-confounded capture setups. At 15 fps the fixed 50 ms estimator abstains when fewer than two observations exist; this is not a universal impossibility result.",
+  "predictions_sha256": "bb2e3d1e4b54d79eaaea2958d983f8c1cc1a0f2dddce430029011f66fd36d8cb",
+  "metrics": {
+    "width320_fps60": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 4,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier_score": 0.3125,
+      "log_loss": 0.8369882167858358,
+      "ece": 0.25,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 0,
+        "fn": 4,
+        "tp": 0
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 8,
+        "abstained": 0,
+        "coverage": 1.0,
+        "accuracy": 0.5
+      },
+      "latency_ms": {
+        "observed": 8,
+        "missing": 0,
+        "mean": 12461.806971625492,
+        "p50": 12475.441621001664,
+        "p95": 13717.893224450108,
+        "max": 13875.26616499963
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ],
+      "preprocessing_or_sampling_failures": 0
+    },
+    "width160_fps60": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 5,
+      "accuracy": 0.625,
+      "balanced_accuracy": 0.625,
+      "brier_score": 0.25,
+      "log_loss": 0.699661680702322,
+      "ece": 0.125,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 0,
+        "fn": 3,
+        "tp": 1
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 8,
+        "abstained": 0,
+        "coverage": 1.0,
+        "accuracy": 0.625
+      },
+      "latency_ms": {
+        "observed": 8,
+        "missing": 0,
+        "mean": 12479.948932624893,
+        "p50": 12499.056328501865,
+        "p95": 13674.739287849115,
+        "max": 13787.159045998123
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ],
+      "preprocessing_or_sampling_failures": 0
+    },
+    "width80_fps60": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 4,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier_score": 0.3125,
+      "log_loss": 0.8369882167858358,
+      "ece": 0.25,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 0,
+        "fn": 4,
+        "tp": 0
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 8,
+        "abstained": 0,
+        "coverage": 1.0,
+        "accuracy": 0.5
+      },
+      "latency_ms": {
+        "observed": 8,
+        "missing": 0,
+        "mean": 12391.60220975009,
+        "p50": 12404.604482499963,
+        "p95": 13607.205855999382,
+        "max": 13747.19442499918
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ],
+      "preprocessing_or_sampling_failures": 0
+    },
+    "width320_fps30": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 7,
+      "accuracy": 0.875,
+      "balanced_accuracy": 0.875,
+      "brier_score": 0.125,
+      "log_loss": 0.4250086085352946,
+      "ece": 0.125,
+      "confusion_matrix": {
+        "tn": 3,
+        "fp": 1,
+        "fn": 0,
+        "tp": 4
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 8,
+        "abstained": 0,
+        "coverage": 1.0,
+        "accuracy": 0.875
+      },
+      "latency_ms": {
+        "observed": 8,
+        "missing": 0,
+        "mean": 12359.5346206248,
+        "p50": 12398.071411500496,
+        "p95": 13578.396297298605,
+        "max": 13722.516021998672
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ],
+      "preprocessing_or_sampling_failures": 0
+    },
+    "width320_fps15": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 4,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier_score": 0.25,
+      "log_loss": 0.6931471805599453,
+      "ece": 0.0,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 4,
+        "fn": 0,
+        "tp": 4
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 0,
+        "abstained": 8,
+        "coverage": 0.0,
+        "accuracy": null
+      },
+      "latency_ms": {
+        "observed": 8,
+        "missing": 0,
+        "mean": 12305.814734374735,
+        "p50": 12329.084699500527,
+        "p95": 13507.442883398835,
+        "max": 13646.623720998832
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ],
+      "preprocessing_or_sampling_failures": 8
+    },
+    "width320_fps60_crf18": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 7,
+      "accuracy": 0.875,
+      "balanced_accuracy": 0.875,
+      "brier_score": 0.125,
+      "log_loss": 0.4250086085352946,
+      "ece": 0.125,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 0,
+        "fn": 1,
+        "tp": 3
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 8,
+        "abstained": 0,
+        "coverage": 1.0,
+        "accuracy": 0.875
+      },
+      "latency_ms": {
+        "observed": 8,
+        "missing": 0,
+        "mean": 13431.363265500067,
+        "p50": 13582.95103600085,
+        "p95": 14650.33682914891,
+        "max": 14806.78560099841
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ],
+      "preprocessing_or_sampling_failures": 0
+    },
+    "width320_fps60_crf38": {
+      "n_trials": 8,
+      "n_sessions": 2,
+      "label_counts": {
+        "0": 4,
+        "1": 4
+      },
+      "n_correct": 6,
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.75,
+      "brier_score": 0.1875,
+      "log_loss": 0.5623351446188083,
+      "ece": 0.0,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 0,
+        "fn": 2,
+        "tp": 2
+      },
+      "selective": {
+        "supplementary_only": true,
+        "confidence_cutoff": null,
+        "accepted": 8,
+        "abstained": 0,
+        "coverage": 1.0,
+        "accuracy": 0.75
+      },
+      "latency_ms": {
+        "observed": 8,
+        "missing": 0,
+        "mean": 13178.06416549979,
+        "p50": 13312.342059000912,
+        "p95": 14359.182731199326,
+        "max": 14516.903849998926
+      },
+      "warnings": [
+        "IID independence was not asserted: binomial p-value and Wilson interval are suppressed.",
+        "Fewer than 10 independent session clusters: cluster uncertainty estimates are exploratory and may be unstable."
+      ],
+      "preprocessing_or_sampling_failures": 0
+    }
+  },
+  "trials": {
+    "width320_fps60": [
+      {
+        "trial_id": "054ee36d2d7e",
+        "condition": "width320_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 13608.722061999288,
+        "fit_samples": 4,
+        "feature": 1.0952893279356473,
+        "condition_processing_ms": 266.54410300034215,
+        "latency_ms": 13875.26616499963,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "0d1037c5bff7",
+        "condition": "width320_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 11142.248214000574,
+        "fit_samples": 4,
+        "feature": 1.4487313881255313,
+        "condition_processing_ms": 157.89256499920157,
+        "latency_ms": 11300.140778999776,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "3b0edd535455",
+        "condition": "width320_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 13196.114951000709,
+        "fit_samples": 4,
+        "feature": 1.2759814118687793,
+        "condition_processing_ms": 229.51424100028817,
+        "latency_ms": 13425.629192000997,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "43ff4fec1a2e",
+        "condition": "width320_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 12278.563732001203,
+        "fit_samples": 4,
+        "feature": 1.2394867852046803,
+        "condition_processing_ms": 199.5045330004359,
+        "latency_ms": 12478.068265001639,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "551bb5553fd7",
+        "condition": "width320_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 12277.907546000279,
+        "fit_samples": 4,
+        "feature": 1.2508812439982042,
+        "condition_processing_ms": 194.90743100141117,
+        "latency_ms": 12472.81497700169,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9805c763928d",
+        "condition": "width320_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 13206.61894299883,
+        "fit_samples": 4,
+        "feature": 1.0958223326446321,
+        "condition_processing_ms": 204.30112600115535,
+        "latency_ms": 13410.920068999985,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9f31ab07ff19",
+        "condition": "width320_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 12170.931631999338,
+        "fit_samples": 4,
+        "feature": 1.1527632231495213,
+        "condition_processing_ms": 149.16588800042518,
+        "latency_ms": 12320.097519999763,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "a16251a91f6d",
+        "condition": "width320_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 10222.506075999263,
+        "fit_samples": 4,
+        "feature": 1.1918879686739638,
+        "condition_processing_ms": 189.01273000119545,
+        "latency_ms": 10411.518806000458,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      }
+    ],
+    "width160_fps60": [
+      {
+        "trial_id": "054ee36d2d7e",
+        "condition": "width160_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 13608.722061999288,
+        "fit_samples": 4,
+        "feature": 1.0207367062840407,
+        "condition_processing_ms": 178.43698399883579,
+        "latency_ms": 13787.159045998123,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "0d1037c5bff7",
+        "condition": "width160_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 11142.248214000574,
+        "fit_samples": 4,
+        "feature": 1.1118810452680883,
+        "condition_processing_ms": 169.20791799930157,
+        "latency_ms": 11311.456131999876,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "3b0edd535455",
+        "condition": "width160_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 13196.114951000709,
+        "fit_samples": 4,
+        "feature": 1.1754520895601435,
+        "condition_processing_ms": 269.84478600024886,
+        "latency_ms": 13465.959737000958,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "43ff4fec1a2e",
+        "condition": "width160_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 12278.563732001203,
+        "fit_samples": 4,
+        "feature": 1.4943189650258655,
+        "condition_processing_ms": 221.08191600091232,
+        "latency_ms": 12499.645648002115,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "551bb5553fd7",
+        "condition": "width160_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 12277.907546000279,
+        "fit_samples": 4,
+        "feature": 0.39227378189368034,
+        "condition_processing_ms": 220.55946300133655,
+        "latency_ms": 12498.467009001615,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9805c763928d",
+        "condition": "width160_fps60",
+        "p": 0.75,
+        "abstain": false,
+        "source_decode_ms": 13206.61894299883,
+        "fit_samples": 4,
+        "feature": 2.329486980309536,
+        "condition_processing_ms": 239.4219609996071,
+        "latency_ms": 13446.040903998437,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9f31ab07ff19",
+        "condition": "width160_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 12170.931631999338,
+        "fit_samples": 4,
+        "feature": 1.3602385983377916,
+        "condition_processing_ms": 167.18413099988538,
+        "latency_ms": 12338.115762999223,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "a16251a91f6d",
+        "condition": "width160_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 10222.506075999263,
+        "fit_samples": 4,
+        "feature": 1.209756002468439,
+        "condition_processing_ms": 270.24114599953464,
+        "latency_ms": 10492.747221998798,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      }
+    ],
+    "width80_fps60": [
+      {
+        "trial_id": "054ee36d2d7e",
+        "condition": "width80_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 13608.722061999288,
+        "fit_samples": 4,
+        "feature": 0.6528776443464284,
+        "condition_processing_ms": 138.47236299989163,
+        "latency_ms": 13747.19442499918,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "0d1037c5bff7",
+        "condition": "width80_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 11142.248214000574,
+        "fit_samples": 4,
+        "feature": 1.0543172974376778,
+        "condition_processing_ms": 115.10700500002713,
+        "latency_ms": 11257.355219000601,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "3b0edd535455",
+        "condition": "width80_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 13196.114951000709,
+        "fit_samples": 4,
+        "feature": -1.7124770981638038,
+        "condition_processing_ms": 144.95754600102373,
+        "latency_ms": 13341.072497001733,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "43ff4fec1a2e",
+        "condition": "width80_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 12278.563732001203,
+        "fit_samples": 4,
+        "feature": 0.1673112209372139,
+        "condition_processing_ms": 116.24227599895676,
+        "latency_ms": 12394.80600800016,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "551bb5553fd7",
+        "condition": "width80_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 12277.907546000279,
+        "fit_samples": 4,
+        "feature": 0.7097477584906495,
+        "condition_processing_ms": 136.49541099948692,
+        "latency_ms": 12414.402956999766,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9805c763928d",
+        "condition": "width80_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 13206.61894299883,
+        "fit_samples": 4,
+        "feature": 0.4711117374724216,
+        "condition_processing_ms": 140.60814200092864,
+        "latency_ms": 13347.227084999759,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9f31ab07ff19",
+        "condition": "width80_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 12170.931631999338,
+        "fit_samples": 4,
+        "feature": 1.4359436746555905,
+        "condition_processing_ms": 112.21896900133288,
+        "latency_ms": 12283.15060100067,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "a16251a91f6d",
+        "condition": "width80_fps60",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 10222.506075999263,
+        "fit_samples": 4,
+        "feature": 1.2325838014277286,
+        "condition_processing_ms": 125.10280999958923,
+        "latency_ms": 10347.608885998852,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      }
+    ],
+    "width320_fps30": [
+      {
+        "trial_id": "054ee36d2d7e",
+        "condition": "width320_fps30",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 13608.722061999288,
+        "fit_samples": 2,
+        "feature": 1.1322098394854154,
+        "condition_processing_ms": 113.79395999938424,
+        "latency_ms": 13722.516021998672,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "0d1037c5bff7",
+        "condition": "width320_fps30",
+        "p": 0.75,
+        "abstain": false,
+        "source_decode_ms": 11142.248214000574,
+        "fit_samples": 2,
+        "feature": 1.622016638108272,
+        "condition_processing_ms": 91.57432100073493,
+        "latency_ms": 11233.822535001309,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "3b0edd535455",
+        "condition": "width320_fps30",
+        "p": 0.75,
+        "abstain": false,
+        "source_decode_ms": 13196.114951000709,
+        "fit_samples": 2,
+        "feature": 1.748067243719273,
+        "condition_processing_ms": 84.7885880011745,
+        "latency_ms": 13280.903539001883,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "43ff4fec1a2e",
+        "condition": "width320_fps30",
+        "p": 0.75,
+        "abstain": false,
+        "source_decode_ms": 12278.563732001203,
+        "fit_samples": 2,
+        "feature": 2.308831234083846,
+        "condition_processing_ms": 151.59959499942488,
+        "latency_ms": 12430.163327000628,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "551bb5553fd7",
+        "condition": "width320_fps30",
+        "p": 0.75,
+        "abstain": false,
+        "source_decode_ms": 12277.907546000279,
+        "fit_samples": 2,
+        "feature": 1.865338809710805,
+        "condition_processing_ms": 88.07195000008505,
+        "latency_ms": 12365.979496000364,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9805c763928d",
+        "condition": "width320_fps30",
+        "p": 0.75,
+        "abstain": false,
+        "source_decode_ms": 13206.61894299883,
+        "fit_samples": 2,
+        "feature": 1.9176997738095973,
+        "condition_processing_ms": 104.12643699964974,
+        "latency_ms": 13310.74537999848,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9f31ab07ff19",
+        "condition": "width320_fps30",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 12170.931631999338,
+        "fit_samples": 2,
+        "feature": 1.3351571980965498,
+        "condition_processing_ms": 74.96662099947571,
+        "latency_ms": 12245.898252998813,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "a16251a91f6d",
+        "condition": "width320_fps30",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 10222.506075999263,
+        "fit_samples": 2,
+        "feature": 0.9303071022768058,
+        "condition_processing_ms": 63.74233699898468,
+        "latency_ms": 10286.248412998248,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      }
+    ],
+    "width320_fps15": [
+      {
+        "trial_id": "054ee36d2d7e",
+        "condition": "width320_fps15",
+        "p": 0.5,
+        "abstain": true,
+        "source_decode_ms": 13608.722061999288,
+        "fit_samples": 1,
+        "error": "insufficient_samples_in_frozen50ms_window",
+        "condition_processing_ms": 37.90165899954445,
+        "latency_ms": 13646.623720998832,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "0d1037c5bff7",
+        "condition": "width320_fps15",
+        "p": 0.5,
+        "abstain": true,
+        "source_decode_ms": 11142.248214000574,
+        "fit_samples": 1,
+        "error": "insufficient_samples_in_frozen50ms_window",
+        "condition_processing_ms": 37.352302999352105,
+        "latency_ms": 11179.600516999926,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "3b0edd535455",
+        "condition": "width320_fps15",
+        "p": 0.5,
+        "abstain": true,
+        "source_decode_ms": 13196.114951000709,
+        "fit_samples": 1,
+        "error": "insufficient_samples_in_frozen50ms_window",
+        "condition_processing_ms": 44.11183000047458,
+        "latency_ms": 13240.226781001184,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "43ff4fec1a2e",
+        "condition": "width320_fps15",
+        "p": 0.5,
+        "abstain": true,
+        "source_decode_ms": 12278.563732001203,
+        "fit_samples": 1,
+        "error": "insufficient_samples_in_frozen50ms_window",
+        "condition_processing_ms": 57.776658999500796,
+        "latency_ms": 12336.340391000704,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "551bb5553fd7",
+        "condition": "width320_fps15",
+        "p": 0.5,
+        "abstain": true,
+        "source_decode_ms": 12277.907546000279,
+        "fit_samples": 1,
+        "error": "insufficient_samples_in_frozen50ms_window",
+        "condition_processing_ms": 43.92146200007119,
+        "latency_ms": 12321.82900800035,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9805c763928d",
+        "condition": "width320_fps15",
+        "p": 0.5,
+        "abstain": true,
+        "source_decode_ms": 13206.61894299883,
+        "fit_samples": 1,
+        "error": "insufficient_samples_in_frozen50ms_window",
+        "condition_processing_ms": 42.34524200001033,
+        "latency_ms": 13248.96418499884,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9f31ab07ff19",
+        "condition": "width320_fps15",
+        "p": 0.5,
+        "abstain": true,
+        "source_decode_ms": 12170.931631999338,
+        "fit_samples": 1,
+        "error": "insufficient_samples_in_frozen50ms_window",
+        "condition_processing_ms": 37.34507700028189,
+        "latency_ms": 12208.27670899962,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "a16251a91f6d",
+        "condition": "width320_fps15",
+        "p": 0.5,
+        "abstain": true,
+        "source_decode_ms": 10222.506075999263,
+        "fit_samples": 1,
+        "error": "insufficient_samples_in_frozen50ms_window",
+        "condition_processing_ms": 42.15048699916224,
+        "latency_ms": 10264.656562998425,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      }
+    ],
+    "width320_fps60_crf18": [
+      {
+        "trial_id": "054ee36d2d7e",
+        "condition": "width320_fps60_crf18",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 13608.722061999288,
+        "encoded_bytes": 221613,
+        "fit_samples": 4,
+        "feature": 1.3542412463166946,
+        "condition_processing_ms": 1198.063538999122,
+        "latency_ms": 14806.78560099841,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "0d1037c5bff7",
+        "condition": "width320_fps60_crf18",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 11142.248214000574,
+        "encoded_bytes": 193112,
+        "fit_samples": 4,
+        "feature": 1.1716987022274745,
+        "condition_processing_ms": 1069.3145250006637,
+        "latency_ms": 12211.562739001238,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "3b0edd535455",
+        "condition": "width320_fps60_crf18",
+        "p": 0.75,
+        "abstain": false,
+        "source_decode_ms": 13196.114951000709,
+        "encoded_bytes": 169167,
+        "fit_samples": 4,
+        "feature": 2.5139265203537384,
+        "condition_processing_ms": 1027.6618509997206,
+        "latency_ms": 14223.77680200043,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "43ff4fec1a2e",
+        "condition": "width320_fps60_crf18",
+        "p": 0.75,
+        "abstain": false,
+        "source_decode_ms": 12278.563732001203,
+        "encoded_bytes": 161544,
+        "fit_samples": 4,
+        "feature": 1.7465185638700629,
+        "condition_processing_ms": 1254.7819480005273,
+        "latency_ms": 13533.34568000173,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "551bb5553fd7",
+        "condition": "width320_fps60_crf18",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 12277.907546000279,
+        "encoded_bytes": 152422,
+        "fit_samples": 4,
+        "feature": 0.8517865918968521,
+        "condition_processing_ms": 1354.6488459996908,
+        "latency_ms": 13632.55639199997,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9805c763928d",
+        "condition": "width320_fps60_crf18",
+        "p": 0.75,
+        "abstain": false,
+        "source_decode_ms": 13206.61894299883,
+        "encoded_bytes": 173912,
+        "fit_samples": 4,
+        "feature": 2.3225648034447435,
+        "condition_processing_ms": 1153.170167001008,
+        "latency_ms": 14359.789109999838,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9f31ab07ff19",
+        "condition": "width320_fps60_crf18",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 12170.931631999338,
+        "encoded_bytes": 233659,
+        "fit_samples": 4,
+        "feature": 1.0259050299198018,
+        "condition_processing_ms": 1327.355188999718,
+        "latency_ms": 13498.286820999056,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "a16251a91f6d",
+        "condition": "width320_fps60_crf18",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 10222.506075999263,
+        "encoded_bytes": 146039,
+        "fit_samples": 4,
+        "feature": 1.2791670635326045,
+        "condition_processing_ms": 962.2969030006061,
+        "latency_ms": 11184.802978999869,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      }
+    ],
+    "width320_fps60_crf38": [
+      {
+        "trial_id": "054ee36d2d7e",
+        "condition": "width320_fps60_crf38",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 13608.722061999288,
+        "encoded_bytes": 18220,
+        "fit_samples": 4,
+        "feature": 0.8896856275750605,
+        "condition_processing_ms": 908.1817879996379,
+        "latency_ms": 14516.903849998926,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "0d1037c5bff7",
+        "condition": "width320_fps60_crf38",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 11142.248214000574,
+        "encoded_bytes": 15750,
+        "fit_samples": 4,
+        "feature": 1.2089465495870235,
+        "condition_processing_ms": 945.0824959985766,
+        "latency_ms": 12087.33070999915,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "3b0edd535455",
+        "condition": "width320_fps60_crf38",
+        "p": 0.75,
+        "abstain": false,
+        "source_decode_ms": 13196.114951000709,
+        "encoded_bytes": 18669,
+        "fit_samples": 4,
+        "feature": 2.044069421116726,
+        "condition_processing_ms": 870.1571309993597,
+        "latency_ms": 14066.272082000069,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "43ff4fec1a2e",
+        "condition": "width320_fps60_crf38",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 12278.563732001203,
+        "encoded_bytes": 17239,
+        "fit_samples": 4,
+        "feature": -0.12694930126983298,
+        "condition_processing_ms": 1027.6379320002889,
+        "latency_ms": 13306.201664001492,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "551bb5553fd7",
+        "condition": "width320_fps60_crf38",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 12277.907546000279,
+        "encoded_bytes": 17563,
+        "fit_samples": 4,
+        "feature": 1.259261203103996,
+        "condition_processing_ms": 1040.5749080000533,
+        "latency_ms": 13318.482454000332,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9805c763928d",
+        "condition": "width320_fps60_crf38",
+        "p": 0.75,
+        "abstain": false,
+        "source_decode_ms": 13206.61894299883,
+        "encoded_bytes": 18275,
+        "fit_samples": 4,
+        "feature": 1.8044829459103342,
+        "condition_processing_ms": 824.6039400000882,
+        "latency_ms": 14031.222882998918,
+        "y_true": 1,
+        "session_id": "iris_setup_150"
+      },
+      {
+        "trial_id": "9f31ab07ff19",
+        "condition": "width320_fps60_crf38",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 12170.931631999338,
+        "encoded_bytes": 19310,
+        "fit_samples": 4,
+        "feature": 1.1823634851055915,
+        "condition_processing_ms": 881.6295169999648,
+        "latency_ms": 13052.561148999303,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      },
+      {
+        "trial_id": "a16251a91f6d",
+        "condition": "width320_fps60_crf38",
+        "p": 0.25,
+        "abstain": false,
+        "source_decode_ms": 10222.506075999263,
+        "encoded_bytes": 12259,
+        "fit_samples": 4,
+        "feature": 1.1000171854628193,
+        "condition_processing_ms": 823.0324560008739,
+        "latency_ms": 11045.538532000137,
+        "y_true": 0,
+        "session_id": "iris_setup_50"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+# LiveVision Lab — continuation checkpoint
+
+Updated: 2026-12-19, Europe/Kyiv. Repository: https://github.com/Garyu-tt/LiveVision-Lab.
+
+## Objective and authority
+
+The owner requested an autonomous, persistent research system for inference of hidden physical state from authorized observations. Continue implementation and controlled experiments, publish source and sanitized evidence, retain failed experiments, and use local computation first. The total budget is US$300; spent US$0. Every paid expense requires separate approval. No external LLM API is needed or configured. Never automate the ChatGPT website or bypass service limits.
+
+There must be no bets, gaming decisions, deposits, casino automation, or interference in third-party games. Read-only inspection of a VBET screen was authorized and is documented in `docs/Live_Table_Assessment.md`. That inspection does not authorize collecting or publishing a casino video dataset. The local project does not ingest that stream.
+
+## Start here
+
+1. Read this file, `results/iris_pilot/README.md`, `docs/local_vlm_run.md`, and `docs/operations.md`.
+2. Inspect the existing installation at `%USERPROFILE%\Documents\LiveVision-Lab`. Use its `.venv\Scripts\python.exe` from the repository directory. Do not reinstall the system or overwrite local changes.
+3. Check `git status --short`, scheduled tasks `LiveVisionLab-worker` and `LiveVisionLab-dashboard`, and `state/livevision.sqlite3`. The loopback dashboard is http://127.0.0.1:8765 and the independent observation simulator is http://127.0.0.1:8765/cardlab.
+4. Check heartbeat age, job states, changed input hashes, checkpoints, and logs before restarting or submitting work. Never duplicate a job whose outcome is uncertain.
+5. Use the `backup` CLI for a live SQLite backup. Do not copy a live WAL database as a single file.
+
+The owner computer can be busy with other projects. Prefer background terminal/file operations and do not seize the active browser or click stale coordinates. GPU-server inventory was incomplete because authorized endpoints timed out; do not infer availability from old notes.
+
+## Implemented
+
+Local vision (FFmpeg/NumPy/Pillow), optional local VLM adapter, SQLite experiment queue with leases and fencing, trial checkpoints, immutable hypothesis specifications, dataset manifests and blind packets, descriptive/calibration/cluster statistics, read-only dashboard, and a standalone card-observation simulator are present. The worker accepts only four registered job kinds and has no arbitrary shell executor or external model endpoint.
+
+The Windows tasks run with the current user's limited interactive token and start at logon. No SYSTEM task, firewall modification, or power-policy modification was made. A sleeping/offline/logged-out host is not promised to compute. ChatGPT itself is not a resident process. A separate supported ChatGPT research-review task was created for approximately every six hours, at 03:12, 09:12, 15:12 and 21:12 Europe/Kyiv. Review scheduling is distinct from the continuously waiting local worker; inspect its actual outcome on a subsequent run.
+
+## Confirmed engineering qualification
+
+The existing suite passed 38/38 tests after the final Windows file-commit compatibility change. A native Windows worker was stopped during a 400-trial synthetic fixture, restarted, and resumed after lease expiry. It completed with attempts=2, 401 checkpoints (400 trials plus input commitment), exactly one result, and the original first-trial checkpoint unchanged. This tests queue recovery, not scientific perception. The deliberately injected 100 ms delay is not model latency. A real computer reboot and power-loss/NTFS durability test were not performed.
+
+The licensed acquisition helper downloaded and verified all 12 selected IRIS recordings on the owner computer: 263,659,161 bytes. `scripts/bootstrap_state.py --enqueue-media` imports the published evidence idempotently and, when all verified media are present, registers the source manifest and enqueues one bounded local feature replay. Before running it again inspect the job with dedupe key `owner-iris-features-r01`.
+
+## Research findings and strict limits
+
+**IRIS-P01**: 4 development and 8 held-out recordings from two class-confounded capture setups. Real physical data; models received 16-frame measured-radius silhouette sheets, not raw video. Height labels are 0.50 m versus 1.50 m from the source authors. Foreground scale/position/texture normalization does not establish independent-session generalization. Offline preprocessing uses a later reference frame and is not a causal live predictor.
+
+- Native ChatGPT: 8/8, Brier 0.02250; subjective probabilities, committed before truth.
+- SmolVLM2-500M corrected token-family adapter v2: 4/8, Brier 0.25647; real local CPU inference, uncalibrated conditional scores.
+- Frozen initial-contraction estimator: 4/8, Brier 0.31250.
+- Uniform p=0.5 baseline: 4/8, Brier 0.25000.
+- Raw static size/background controls: 8/8 each; evidence of capture shortcuts.
+- The first SmolVLM scoring adapter produced 6/8 but omitted whitespace-prefixed answer tokens. Preserve it as a failed adapter experiment, never promote it as the qualified local-model score. v2 was a separately committed exploratory correction, not replacement of v1.
+- Seven video conditions yielded 56 evaluations of the same eight source clips. At 15 fps the frozen 50 ms estimator abstained on all eight. Other results were nonmonotonic; they do not prove compression helps in general.
+
+There is no human-observer result, no newly assembled physical apparatus, no defensible IID p-value, and no verified superhuman result. The public dataset may also have been seen during training. **The eight published holdout trials are spent.** Do not reuse them as fresh confirmation after changing prompts, thresholds, or models.
+
+**CARD-NULL-P01**: 128 pairs / 256 synthetic PNG observations. Each pair has different hidden color but identical PNG bytes and decoded pixels; metadata is empty. This establishes a constructed identifiability control, not a measured model score. A clean visible-region detector found 3/3 cards and failed at brightness 0.35 (0/3). The browser Canvas and Python Pillow renderers are separate implementations. The simulator does not implement a blackjack decision engine or advise play.
+
+## Frozen evidence
+
+Public sanitized results: `results/iris_pilot/` and `results/cardlab_null.json`.
+Pinned source manifest: `experiments/iris_pilot_manifest.json`.
+Historical exact source, prompts, model output and contact sheets are retained in the Library source/evidence archive. Do not rewrite original commitments.
+
+| Commitment | SHA-256 |
+|---|---|
+| Frozen physical protocol | `ebefa90cad2086ef1c5851f320e40d24babde9a5bbeff1d41224e92e591b7948` |
+| Native ChatGPT predictions | `89676ac4ad3f18f54976479b99c43b034cc979ff25539d475601b19b1a950b35` |
+| SmolVLM failed v1 predictions | `29816fc43747ed307c241392f9d1aae82a032858d46779b3768d31a028b47362` |
+| SmolVLM corrected v2 predictions | `0d698f8527d2a4faed42227435e06874be546aeb475ac01d0fd6cb633765e14f` |
+| Video ablation predictions | `bb2e3d1e4b54d79eaaea2958d983f8c1cc1a0f2dddce430029011f66fd36d8cb` |
+
+IRIS revision: `d880e23bdd462f9f64e09fada43d250ac309cfa2`, CC-BY-NC-4.0 with attribution. Source code is MIT. Keep external data/model licenses separate. No casino recording/account screenshot belongs in the public repository or evidence archive.
+
+## Next research work
+
+1. Finish/inspect the owner-local feature replay and record actual results. Keep this as deployment qualification; it is not a fresh independent accuracy experiment.
+2. Collect new authorized physical sessions using `docs/physical_protocol.md`: randomize hidden pendulum length within each session, match visible equilibrium/scale, retain ground truth separately, and freeze processing before a session-disjoint test. Planned 360 trials in 18 sessions, including 200 held-out trials; these counts are a protocol, not completed data.
+3. Obtain human responses to the same blinded stimuli before making a human-superiority claim. Use paired trials and session-aware uncertainty. Avoid post-hoc selection of only confident/visible cases.
+4. Run the existing small VLM on the verified RTX 3050 only after checking resources and compatibility, in an isolated environment. No inference-speed claim follows from the CPU run. Qwen3-VL-2B is a candidate, not an already qualified result; evaluate against a new frozen test if hypotheses change.
+5. Continue negative controls, nuisance controls, temporal-order interventions, and resolution/FPS/codec stress tests. Prefer information-content and robustness questions over ever larger models on this spent pilot.
+
+Unsuccessful trials and inability to obtain required material are valid recorded outcomes. Keep the distinction between an operational system and a scientifically established capability explicit.
