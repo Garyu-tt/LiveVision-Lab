@@ -19,3 +19,7 @@ https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct . Weights reta
 ## Live card-table review
 
 No live casino video, account screenshot, website art, sound or dealer likeness enters this dataset. The limited owner-requested visual review is recorded only as technical findings. Local card laboratory artwork is original. Dataset ingestion from the reviewed site is not implemented.
+
+## Morpheus real-world (R03)
+
+Source: https://huggingface.co/datasets/physics-from-video/morpheus-real-world ; revision 3100bb28926231bd7127d0df8d569329675d44c8. Dataset card indicates MIT. Tragoudaras et al., Evaluating Newtonian Mechanics in Video Generative Models with Real Physical Systems (ICML 2026), https://openreview.net/forum?id=f4xAzcMug6. Only derived tracking coordinates and approximate annotations published; no source media redistributed. See docs/morpheus_pixel_r03.md.
