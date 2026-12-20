@@ -1,0 +1,33 @@
+{
+  "prediction_digest": "94f997108855f45e21e4d3fa68afcdf7c3991dc022afd33b048e88ba6df9cd2e",
+  "source_archive_sha256": "625fc0f3fc863b9ec0aa02dc8dfc629c3d5a72b0ed638bb99ab41427c40ae9c2",
+  "reference_type": "external Tracker PointMass image-coordinate annotations; not instrumented independent truth",
+  "seed_excluded": true,
+  "tracks": {
+    "masa A": {
+      "reference_frames_excluding_seed": 1391,
+      "accepted_with_reference": 899,
+      "abstained_with_reference": 492,
+      "accepted_without_reference": 9,
+      "within_10_native_px": 856,
+      "within_10_native_px_all_annotated_fraction": 0.6153846153846154,
+      "median_error_accepted_native_px": 4.667824068944283,
+      "p95_error_accepted_native_px": 9.924897781237407
+    },
+    "masa B": {
+      "reference_frames_excluding_seed": 1391,
+      "accepted_with_reference": 1068,
+      "abstained_with_reference": 323,
+      "accepted_without_reference": 10,
+      "within_10_native_px": 930,
+      "within_10_native_px_all_annotated_fraction": 0.6685837526959022,
+      "median_error_accepted_native_px": 5.823556798549871,
+      "p95_error_accepted_native_px": 12.349425048030657
+    }
+  },
+  "limitations": [
+    "One video and two correlated points, not independent samples.",
+    "Reference may include tracking errors; alignment uses the archive frame indices.",
+    "No hidden lengths or human comparison."
+  ]
+}
