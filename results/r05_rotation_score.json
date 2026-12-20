@@ -1,0 +1,36 @@
+{
+  "scope": "development replay only; no independent confirmation",
+  "prediction_digest": "be7f92a8bb6c7a5560e50ced8b6579d0bc129b0c887079ad2dfede17fa40cba8",
+  "tracks": {
+    "masa A": {
+      "n": 1391,
+      "within_tolerance": 411,
+      "accepted_outside_tolerance": 236,
+      "abstain": 744,
+      "accepted_without_reference": 6,
+      "median_error": 6.561626974099304,
+      "p95_error": 410.30672259962466,
+      "accepted_in_expanded_search": 77,
+      "within_tolerance_in_expanded_search": 31,
+      "prior_within_tolerance": 856
+    },
+    "masa B": {
+      "n": 1391,
+      "within_tolerance": 804,
+      "accepted_outside_tolerance": 480,
+      "abstain": 107,
+      "accepted_without_reference": 10,
+      "median_error": 8.203019992756687,
+      "p95_error": 17.9214497358182,
+      "accepted_in_expanded_search": 21,
+      "within_tolerance_in_expanded_search": 6,
+      "prior_within_tolerance": 930
+    }
+  },
+  "limitations": [
+    "R04 references and aggregate scores already revealed; one physical video.",
+    "Rotation, circular support and expanded search changed jointly: no causal attribution.",
+    "First-frame reference seeds; no automated initialization or hidden-state inference.",
+    "Reference image annotations are not instrumented truth; no human baseline."
+  ]
+}

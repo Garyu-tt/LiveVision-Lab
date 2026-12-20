@@ -1,0 +1,22 @@
+{
+  "scope": "post-reveal descriptive diagnostic, not independent evidence",
+  "prediction_digest": "be7f92a8bb6c7a5560e50ced8b6579d0bc129b0c887079ad2dfede17fa40cba8",
+  "tracks": {
+    "masa A": {
+      "wrong": 236,
+      "wrong_other_reference_available": 235,
+      "wrong_within_10_px_of_other": 57,
+      "errors_over_100_px": 197,
+      "first_error_over_100_px_frame": 26,
+      "longest_consecutive_error_over_100_px": 30
+    },
+    "masa B": {
+      "wrong": 480,
+      "wrong_other_reference_available": 479,
+      "wrong_within_10_px_of_other": 0,
+      "errors_over_100_px": 5,
+      "first_error_over_100_px_frame": 31,
+      "longest_consecutive_error_over_100_px": 2
+    }
+  }
+}
