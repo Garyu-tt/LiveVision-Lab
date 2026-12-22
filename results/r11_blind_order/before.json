@@ -1,0 +1,415 @@
+{
+  "correct": 2000,
+  "fixed_order_prediction": "00000000001111111111",
+  "max_correct": 20,
+  "mean_accuracy": 1.0,
+  "min_correct": 20,
+  "opportunities": 2000,
+  "records": [
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    },
+    {
+      "correct": 20,
+      "truth_order": "00000000001111111111"
+    }
+  ],
+  "records_sha256": "e392b9b9268a1cbbfb7ea2dbe31766d961e2bdf1aee3bba30243047f4402dfb9",
+  "repeats": 100,
+  "scope": "synthetic class-order leakage engineering fixture only",
+  "trials_per_packet": 20,
+  "unique_orders": 1
+}
