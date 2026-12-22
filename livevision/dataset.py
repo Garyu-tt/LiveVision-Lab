@@ -10,6 +10,7 @@ import hashlib
 import json
 import math
 import os
+import secrets
 import shutil
 import tempfile
 import uuid
@@ -217,6 +218,9 @@ def blind_packet(manifest_path, destination, *, split="test", exploratory_sessio
     selected = [row for row in rows if row["split"] == split]
     if not selected:
         raise ValueError("no trials for selected split")
+    # Opaque filenames do not hide a class-sorted or session-sorted input order.
+    # Shuffle before copying so both manifest order and file creation order change.
+    secrets.SystemRandom().shuffle(selected)
     destination = Path(destination).resolve()
     destination.mkdir(parents=True, exist_ok=False)
     assets = destination / "assets"
