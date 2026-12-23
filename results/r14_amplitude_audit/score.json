@@ -1,0 +1,419 @@
+{
+  "predictions_sha256": "dcb1b260b45cdc60b4f4785b6534b1e39c1dbac0cfd5146af6e36f849767cc9c",
+  "summary": {
+    "n": 44,
+    "accepted": 44,
+    "linear": {
+      "median_signed_mm": 24.173486801912503,
+      "median_absolute_mm": 24.173486801912503,
+      "positive": 44
+    },
+    "corrected": {
+      "median_signed_mm": 6.9591450708651195,
+      "median_absolute_mm": 6.9591450708651195,
+      "positive": 44
+    },
+    "improved": 44
+  },
+  "by_damping": {
+    "1": {
+      "n": 14,
+      "accepted": 14,
+      "linear": {
+        "median_signed_mm": 28.142705670594932,
+        "median_absolute_mm": 28.142705670594932,
+        "positive": 14
+      },
+      "corrected": {
+        "median_signed_mm": 6.167095963848402,
+        "median_absolute_mm": 6.167095963848402,
+        "positive": 14
+      },
+      "improved": 14
+    },
+    "2": {
+      "n": 15,
+      "accepted": 15,
+      "linear": {
+        "median_signed_mm": 24.16544347564592,
+        "median_absolute_mm": 24.16544347564592,
+        "positive": 15
+      },
+      "corrected": {
+        "median_signed_mm": 6.7486534501016715,
+        "median_absolute_mm": 6.7486534501016715,
+        "positive": 15
+      },
+      "improved": 15
+    },
+    "3": {
+      "n": 15,
+      "accepted": 15,
+      "linear": {
+        "median_signed_mm": 22.68115960541317,
+        "median_absolute_mm": 22.68115960541317,
+        "positive": 15
+      },
+      "corrected": {
+        "median_signed_mm": 7.835862043795938,
+        "median_absolute_mm": 7.835862043795938,
+        "positive": 15
+      },
+      "improved": 15
+    }
+  },
+  "records": [
+    {
+      "trial_id": "ce6612143dd47cacdb55908bc9161651",
+      "length_m": 0.518,
+      "damping": 3,
+      "reason": "accepted",
+      "linear_error_m": 0.02434761310852418,
+      "corrected_error_m": 0.008336340122479413
+    },
+    {
+      "trial_id": "668c6ab031fa6b153bcfcd33af826b4f",
+      "length_m": 0.426,
+      "damping": 2,
+      "reason": "accepted",
+      "linear_error_m": 0.02819244624707723,
+      "corrected_error_m": 0.006534582042063142
+    },
+    {
+      "trial_id": "ee466390f2b7c48152d72d5b32f0bdaa",
+      "length_m": 0.607,
+      "damping": 2,
+      "reason": "accepted",
+      "linear_error_m": 0.018926036439529392,
+      "corrected_error_m": 0.006043512689526742
+    },
+    {
+      "trial_id": "96e03aa51d4519724499c7790e790f6f",
+      "length_m": 0.607,
+      "damping": 3,
+      "reason": "accepted",
+      "linear_error_m": 0.02248005379924556,
+      "corrected_error_m": 0.006579085530081574
+    },
+    {
+      "trial_id": "363eb4250a485dd1f55a99059337bad3",
+      "length_m": 0.607,
+      "damping": 2,
+      "reason": "accepted",
+      "linear_error_m": 0.02768076245591433,
+      "corrected_error_m": 0.005756366480419106
+    },
+    {
+      "trial_id": "9bc82107f5d6ad7281b0c237bb2e3d9e",
+      "length_m": 0.607,
+      "damping": 2,
+      "reason": "accepted",
+      "linear_error_m": 0.03529979674515604,
+      "corrected_error_m": 0.0067486534501016715
+    },
+    {
+      "trial_id": "36373c3ef7ab28b4068e82591e9762dc",
+      "length_m": 0.33,
+      "damping": 2,
+      "reason": "accepted",
+      "linear_error_m": 0.02416544347564592,
+      "corrected_error_m": 0.009034241538848353
+    },
+    {
+      "trial_id": "2e43421f6d42df67dbb7823a04cbb60d",
+      "length_m": 0.607,
+      "damping": 3,
+      "reason": "accepted",
+      "linear_error_m": 0.021958508692606404,
+      "corrected_error_m": 0.0042915407395900385
+    },
+    {
+      "trial_id": "bbe62ba6e1fb3112fe20a046fdec9a41",
+      "length_m": 0.33,
+      "damping": 1,
+      "reason": "accepted",
+      "linear_error_m": 0.013420185244542082,
+      "corrected_error_m": 0.007689929462530332
+    },
+    {
+      "trial_id": "c22f7b866b051b0046c4aeeb16a6cb91",
+      "length_m": 0.426,
+      "damping": 1,
+      "reason": "accepted",
+      "linear_error_m": 0.02414816354315885,
+      "corrected_error_m": 0.004661665782653923
+    },
+    {
+      "trial_id": "aefda2226068d813a05c13ccf931335d",
+      "length_m": 0.518,
+      "damping": 1,
+      "reason": "accepted",
+      "linear_error_m": 0.035434582410551974,
+      "corrected_error_m": 0.005338523330812417
+    },
+    {
+      "trial_id": "4b3e204376ace630862814f3b86180b0",
+      "length_m": 0.236,
+      "damping": 2,
+      "reason": "accepted",
+      "linear_error_m": 0.020374725665856575,
+      "corrected_error_m": 0.01012255146620808
+    },
+    {
+      "trial_id": "77438894b52858be94ddcb1b1d835c2c",
+      "length_m": 0.236,
+      "damping": 1,
+      "reason": "accepted",
+      "linear_error_m": 0.04104350550419428,
+      "corrected_error_m": 0.01020332408733865
+    },
+    {
+      "trial_id": "3f49c603e423c3b49623fa8a61767805",
+      "length_m": 0.518,
+      "damping": 2,
+      "reason": "accepted",
+      "linear_error_m": 0.022015296171519205,
+      "corrected_error_m": 0.008320048058936713
+    },
+    {
+      "trial_id": "954f4ba9e8b6ac4be57f594d0bbb9410",
+      "length_m": 0.236,
+      "damping": 1,
+      "reason": "accepted",
+      "linear_error_m": 0.03939352198745533,
+      "corrected_error_m": 0.01022927630492243
+    },
+    {
+      "trial_id": "f0978c59ff3e3291718b09adb272e6d4",
+      "length_m": 0.426,
+      "damping": 3,
+      "reason": "accepted",
+      "linear_error_m": 0.024181530128179085,
+      "corrected_error_m": 0.007528560812096796
+    },
+    {
+      "trial_id": "fc51c349eb74e01875d41a850ddcd437",
+      "length_m": 0.426,
+      "damping": 2,
+      "reason": "accepted",
+      "linear_error_m": 0.014935184104447441,
+      "corrected_error_m": 0.004515243701535776
+    },
+    {
+      "trial_id": "8608ad6fd5f6ec0ac95e6a4ec3f45ec0",
+      "length_m": 0.236,
+      "damping": 3,
+      "reason": "accepted",
+      "linear_error_m": 0.024616531717020496,
+      "corrected_error_m": 0.01087668534501196
+    },
+    {
+      "trial_id": "94b9ec0b797b7695aa8dffdae3b7072f",
+      "length_m": 0.518,
+      "damping": 1,
+      "reason": "accepted",
+      "linear_error_m": 0.04360305835595679,
+      "corrected_error_m": 0.006599410611058842
+    },
+    {
+      "trial_id": "8040bec2b7b9ddcc869f6cdb1fcdf1e0",
+      "length_m": 0.33,
+      "damping": 3,
+      "reason": "accepted",
+      "linear_error_m": 0.016345934585961452,
+      "corrected_error_m": 0.010322464250919927
+    },
+    {
+      "trial_id": "528011f7bbcfd656b36e7ac349c93c44",
+      "length_m": 0.236,
+      "damping": 3,
+      "reason": "accepted",
+      "linear_error_m": 0.024248466143517833,
+      "corrected_error_m": 0.010880606632595907
+    },
+    {
+      "trial_id": "4e8a0c5f067982e30d964f1d6c31de01",
+      "length_m": 0.33,
+      "damping": 2,
+      "reason": "accepted",
+      "linear_error_m": 0.02845951626373583,
+      "corrected_error_m": 0.008642757904733456
+    },
+    {
+      "trial_id": "ab0487f0422c9be7c35f96061c49d63a",
+      "length_m": 0.236,
+      "damping": 2,
+      "reason": "accepted",
+      "linear_error_m": 0.01994246208863265,
+      "corrected_error_m": 0.010237620892459776
+    },
+    {
+      "trial_id": "81568f9f0233e22bb72214a684a2ead2",
+      "length_m": 0.33,
+      "damping": 1,
+      "reason": "accepted",
+      "linear_error_m": 0.010939440655655386,
+      "corrected_error_m": 0.007428147254996631
+    },
+    {
+      "trial_id": "90078f9b87153322b548de18bf2e6552",
+      "length_m": 0.607,
+      "damping": 1,
+      "reason": "accepted",
+      "linear_error_m": 0.07479219878851529,
+      "corrected_error_m": 0.0058703753702571415
+    },
+    {
+      "trial_id": "ef3f9a351ffd9932b49109f9652bcd95",
+      "length_m": 0.33,
+      "damping": 1,
+      "reason": "accepted",
+      "linear_error_m": 0.015210576605046267,
+      "corrected_error_m": 0.00813483505940421
+    },
+    {
+      "trial_id": "6930e520929b69c2298a012036bd4a99",
+      "length_m": 0.426,
+      "damping": 3,
+      "reason": "accepted",
+      "linear_error_m": 0.019688694423708075,
+      "corrected_error_m": 0.007169636691628567
+    },
+    {
+      "trial_id": "2ba6845ede3d3c7ecaa1df900577ebb9",
+      "length_m": 0.607,
+      "damping": 1,
+      "reason": "accepted",
+      "linear_error_m": 0.02733897476654734,
+      "corrected_error_m": 0.0038710406687113563
+    },
+    {
+      "trial_id": "101f4642774f12af5ac245c3f175c022",
+      "length_m": 0.236,
+      "damping": 3,
+      "reason": "accepted",
+      "linear_error_m": 0.01773810786835306,
+      "corrected_error_m": 0.010977326843845059
+    },
+    {
+      "trial_id": "65862901c79b12586877564aa3fb0951",
+      "length_m": 0.518,
+      "damping": 3,
+      "reason": "accepted",
+      "linear_error_m": 0.02268115960541317,
+      "corrected_error_m": 0.005671528465192255
+    },
+    {
+      "trial_id": "517b5d406da48b0ef348827add8561bb",
+      "length_m": 0.426,
+      "damping": 3,
+      "reason": "accepted",
+      "linear_error_m": 0.03185624076675325,
+      "corrected_error_m": 0.007835862043795938
+    },
+    {
+      "trial_id": "c23d3b1164b37d133aa61017531d2d79",
+      "length_m": 0.518,
+      "damping": 3,
+      "reason": "accepted",
+      "linear_error_m": 0.01720877538501131,
+      "corrected_error_m": 0.0050021882987089095
+    },
+    {
+      "trial_id": "63b2993245b32a9aa06b3e8005e96cb7",
+      "length_m": 0.426,
+      "damping": 2,
+      "reason": "accepted",
+      "linear_error_m": 0.029051597139901797,
+      "corrected_error_m": 0.005814174575633713
+    },
+    {
+      "trial_id": "d7a186dc2de1d5ad74bdfa82a97642a2",
+      "length_m": 0.33,
+      "damping": 3,
+      "reason": "accepted",
+      "linear_error_m": 0.02708615114429397,
+      "corrected_error_m": 0.010642475317728828
+    },
+    {
+      "trial_id": "49af6a61f48843d54003fc26cc0dcfec",
+      "length_m": 0.33,
+      "damping": 2,
+      "reason": "accepted",
+      "linear_error_m": 0.021199393887782136,
+      "corrected_error_m": 0.009797394074576693
+    },
+    {
+      "trial_id": "645fcc038de93478c8dcfd94db021ba2",
+      "length_m": 0.518,
+      "damping": 1,
+      "reason": "accepted",
+      "linear_error_m": 0.04422800498206181,
+      "corrected_error_m": 0.006463816557439661
+    },
+    {
+      "trial_id": "b8d283f333a593ddcac25ec4e03ad2b1",
+      "length_m": 0.607,
+      "damping": 1,
+      "reason": "accepted",
+      "linear_error_m": 0.01735038939553235,
+      "corrected_error_m": 0.005364239987594055
+    },
+    {
+      "trial_id": "876c978228c81a7df648ba28a9b09f75",
+      "length_m": 0.426,
+      "damping": 1,
+      "reason": "accepted",
+      "linear_error_m": 0.02894643657464252,
+      "corrected_error_m": 0.004782359420337334
+    },
+    {
+      "trial_id": "c8dcbdc2d020197f89bc58065a32a360",
+      "length_m": 0.426,
+      "damping": 1,
+      "reason": "accepted",
+      "linear_error_m": 0.014191538696043893,
+      "corrected_error_m": 0.004501807344281961
+    },
+    {
+      "trial_id": "c2e753e4452731a823fcbe3383579bb5",
+      "length_m": 0.236,
+      "damping": 2,
+      "reason": "accepted",
+      "linear_error_m": 0.028493495717510087,
+      "corrected_error_m": 0.010391647121702458
+    },
+    {
+      "trial_id": "7d00cd1b4b79a782fad7057bf53f2f3c",
+      "length_m": 0.33,
+      "damping": 3,
+      "reason": "accepted",
+      "linear_error_m": 0.017209222318733453,
+      "corrected_error_m": 0.009946473137224687
+    },
+    {
+      "trial_id": "21ad8b61a7c3e8b19a3a3f094d7948a1",
+      "length_m": 0.607,
+      "damping": 3,
+      "reason": "accepted",
+      "linear_error_m": 0.027881732441579654,
+      "corrected_error_m": 0.0036172050356919616
+    },
+    {
+      "trial_id": "6c5c0870104c2b51153244e25032ae7d",
+      "length_m": 0.518,
+      "damping": 2,
+      "reason": "accepted",
+      "linear_error_m": 0.022681159605413836,
+      "corrected_error_m": 0.005234144066336266
+    },
+    {
+      "trial_id": "ce0394798bd13773694d3b7555057d86",
+      "length_m": 0.518,
+      "damping": 2,
+      "reason": "accepted",
+      "linear_error_m": 0.029509806233324554,
+      "corrected_error_m": 0.006182688576888307
+    }
+  ]
+}
