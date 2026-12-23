@@ -201,11 +201,18 @@ class EngineTests(unittest.TestCase):
         self.assertIn("input changed", row["error"])
         self.assertEqual(self.store.snapshot()["results"], [])
 
+    @unittest.skipIf(sys.platform == "win32", "Windows TerminateProcess is not POSIX SIGTERM")
     def test_actual_worker_terminates_and_resumes_saved_trials(self):
+        self._actual_worker_interruption(graceful=True)
+
+    def test_actual_worker_crash_recovers_after_lease_expiry(self):
+        self._actual_worker_interruption(graceful=False)
+
+    def _actual_worker_interruption(self, *, graceful):
         jid = self.store.enqueue("synthetic_smoke", {"n": 45, "seed": 31, "trial_delay_ms": 30})
         repo = Path(__file__).resolve().parents[1]
         command = [sys.executable, "-m", "livevision", "--state", str(self.path),
-                   "worker", "--once", "--lease", "0.4"]
+                   "worker", "--once", "--lease", "2"]
         process = subprocess.Popen(command, cwd=repo, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
         try:
             deadline = time.monotonic() + 8
@@ -218,19 +225,37 @@ class EngineTests(unittest.TestCase):
                 time.sleep(0.02)
             else:
                 self.fail("worker did not produce checkpoints")
-            process.send_signal(signal.SIGTERM)
+            if graceful:
+                process.send_signal(signal.SIGTERM)
+            else:
+                process.kill()
             out, err = process.communicate(timeout=8)
-            self.assertEqual(process.returncode, 0, (out, err))
-            self.assertEqual(self.store.db.execute("SELECT state FROM jobs WHERE id=?", (jid,)).fetchone()[0], "queued")
+            interrupted = self.store.db.execute(
+                "SELECT state,lease_until,attempts FROM jobs WHERE id=?", (jid,)).fetchone()
+            self.assertEqual(interrupted["attempts"], 1)
+            if graceful:
+                self.assertEqual(process.returncode, 0, (out, err))
+                self.assertEqual(interrupted["state"], "queued")
+            else:
+                self.assertNotEqual(process.returncode, 0, (out, err))
+                self.assertEqual(interrupted["state"], "running")
+                self.assertIsNotNone(interrupted["lease_until"])
             committed = self.store.checkpoints(jid)
             first = committed["trial:synthetic-000000"]
+            if not graceful:
+                # The killed process cannot release its lease. Do not edit the DB
+                # or reclaim while the lease is valid; wait for normal expiry.
+                time.sleep(max(0, interrupted["lease_until"] - time.time()) + 0.1)
             rerun = subprocess.run(command, cwd=repo, capture_output=True, text=True, timeout=10)
             self.assertEqual(rerun.returncode, 0, rerun.stderr)
             row = self.store.db.execute("SELECT state,attempts,result FROM jobs WHERE id=?", (jid,)).fetchone()
             self.assertEqual(row["state"], "completed")
             self.assertEqual(row["attempts"], 2)
             self.assertEqual(json.loads(row["result"])["n"], 45)
-            self.assertEqual(self.store.checkpoints(jid)["trial:synthetic-000000"], first)
+            after = self.store.checkpoints(jid)
+            self.assertEqual(after["trial:synthetic-000000"], first)
+            for key, value in committed.items():
+                self.assertEqual(after[key], value, key)
             self.assertEqual(sum(k.startswith("trial:") for k in self.store.checkpoints(jid)), 45)
             self.assertEqual(len(self.store.snapshot()["results"]), 1)
         finally:

@@ -1,0 +1,303 @@
+{
+    "doi":  "10.17632/zn5mpn79v3.1",
+    "license":  "CC BY 4.0",
+    "api":  "https://data.mendeley.com/public-api/datasets/zn5mpn79v3",
+    "retrieved_utc":  "2026-12-23T07:19:20.9661986Z",
+    "files":  [
+                  {
+                      "filename":  "Data_1992.csv",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  1076905,
+                      "sha256":  "08b6fb2c92aba54fc47c8530a5356a086583cf8b28ef6228e947a0087cf0d523",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/8e5808db-3708-45b0-b37f-1e3b587fe633/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_1993.csv",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  1160688,
+                      "sha256":  "8797b1b5015cdb403f2419e45490c419966f11ab9b1eb35da6b2dcadec3e8b50",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/80cce948-50ce-49f1-8e5c-4217e9f6c0a4/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_1994.csv",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  1224231,
+                      "sha256":  "237226701ef96e06ec7f6dd04315f31451e609c83108551809d16b9595339563",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/3279c519-f18d-4836-98b0-cf298036eb79/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_1995.csv",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  1195772,
+                      "sha256":  "7eb0e7b4f8e8ab7393b5b916fd58f05d4460fff1225318716de217288e6269bf",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/d8069aed-7f7c-4aa9-9b71-1bc229919b34/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_1996.csv",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  1309575,
+                      "sha256":  "1661beace2607bdded86dcb5ba56c69b67f6fcc11e1a1a35d5fca7aeb3f06f98",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/1f0764f7-3924-419b-ae02-db5406482a97/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_1997.csv",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  1174095,
+                      "sha256":  "dbaa5a0112e1cf081db4e76ad7550059502e518679127b07d56870c11400af08",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/f72a0228-c53a-473a-b42b-b6a78852d7be/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_1998.csv",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  1245269,
+                      "sha256":  "1b50dd6386f47f4f124c7e8c69ae5f4086e43683b0c11f9679b12574ec9e6048",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/acf0450a-ffee-47f5-8356-342544f5b2f4/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_1999.csv",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  1291710,
+                      "sha256":  "f51fd38c79382b4a83533f679f7c3fac763fb3f44bca772b2b3ddb7e5975520f",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/b40cc714-f427-43d6-b9af-bb550675cd22/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_2000.csv",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  1257139,
+                      "sha256":  "83c40b3bac368b23a7e643799cd8318e9d684273dc3078a9606c92bbcf9da8fc",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/de414981-7b3a-4aaa-93c6-2027e4a5ce8b/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_2001.csv",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  1325791,
+                      "sha256":  "ebd98259256aba1732d12624e57802480907b2dffee99bd72ba29ef51a08eda9",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/bb2aa02e-3314-4ae1-af48-40c4b7a88b73/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_2002.csv",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  2507784,
+                      "sha256":  "63c31c97af3196826dff3d98e59a448722893012864baf1044ea269d9842c213",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/badd8d5a-a148-4667-9fe5-1ee477e346ab/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_2003.csv",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  2551098,
+                      "sha256":  "1b4095fef31b748401c714ce83c856398357691b403204a71ce82295ef2f2872",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/a370a187-c4ac-4bd2-b874-030ad5f3f0ef/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_2004.csv",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  2166019,
+                      "sha256":  "8194730e85e85bcb79931ad135559af5928df1ea2ca8d5533d9f10c935ab948f",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/af4cf34a-5876-42f9-87f3-6f3c985220aa/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_2005.csv",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  2436982,
+                      "sha256":  "d86599eddc1263f3d7fdca615239c26108038e516513ce4ab193e4a3e820ed3f",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/a129496b-8f6c-4388-81f7-45b290247a3f/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_2006.csv",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  2432034,
+                      "sha256":  "39532ff78d16a0d63615ab414c12fba64227adc6193f5d2c586daee1af40ef7d",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/bd669a0e-bbbf-4816-a169-a60252cbf366/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_2007.csv",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  2405552,
+                      "sha256":  "053d9105fae1e8b48dfd12e6020213cde7a1cdf947db7e3ef0ea299b4841ce48",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/15474ca0-c7ed-4165-ae54-7655503f8ca6/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_2008.csv",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  2736612,
+                      "sha256":  "b1f1633eecdb39bdfd308b9f007085e194f1f87792f62029d178aa6dd737021d",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/8955eceb-8bb9-4899-8c5f-14e4a8d04741/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_2009.csv",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  2472901,
+                      "sha256":  "db2af3d43d0f9aa8483d9366915c4e0fbb0327ea87af586fcad936cdd87982ab",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/7c1476e3-baf8-4ada-8e52-a16c81b2fad7/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_2010.csv",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  2537614,
+                      "sha256":  "671cc9a97c519135a62a76fcce56565d31669b7afd7ad9addd12ce38c1c59cf5",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/1340d265-e12e-4d2a-88fa-c876b5b04ecc/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_2011.csv",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  2515114,
+                      "sha256":  "f6b70b26d459e65d9b6a5f60d536fa4a9537e69cc84361142890918290d9e015",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/b66e8e3e-77b9-4d9b-b2b5-192c55053a1d/file_downloaded"
+                  },
+                  {
+                      "filename":  "Data_2012.csv",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  2528693,
+                      "sha256":  "96798f8cd0c55c346c6e315251243451657690f8d9ee24c361f9a75e36187b7d",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/ddec3bd6-8706-46d0-8cb6-3b7c392a4725/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_1992_R.mp4",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  31065351,
+                      "sha256":  "9670284b0752508a776479aed899e6d627d2d5bc276a61c42f5365728bba0772",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/5f7d323a-4947-4073-bf3f-f4683eb10b42/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_1993_R.mp4",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  35409054,
+                      "sha256":  "50ad7545fd32843dc10fb94b28fd249dfa1089c374664021b5958e84fd677a6d",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/82cb58f1-246f-417a-ad7d-84e428ab304c/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_1994_R.mp4",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  35017511,
+                      "sha256":  "668bfa235ecbe26e94e0468a8500133df6ed792d4f17c6929b04676acbd911f6",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/fd3b183e-0b80-41a3-8e68-55a4f2963fcc/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_1995_R.mp4",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  34928590,
+                      "sha256":  "ee2e6513408c0898ed4895399aaa91a9b9d37f87e3021e2a4c1fed9a825fa512",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/e792a6ed-1028-4756-96da-803ce19896e7/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_1996_R.mp4",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  38777646,
+                      "sha256":  "e10ae2a9c111d83d2cd37ed3fc78719fc8cf9c3fa7e7e75029e656b909f5db9a",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/73ea93c0-8385-4086-a0e5-176ab805a37a/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_1997_R.mp4",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  34540064,
+                      "sha256":  "b082a11ed5b79ccdaa7fac0fe047588a0e580f56624b124e27fe7d5a7fcfb10b",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/6b49a785-351d-41e1-b127-c8f755dd4522/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_1998_R.mp4",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  36594087,
+                      "sha256":  "640da6d30b26640d6f729efac50cc01abdb5f7818af3660292a7870e6f74ee4f",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/c75299a0-811f-42c0-9717-b1e70d106ac0/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_1999_R.mp4",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  37688614,
+                      "sha256":  "51aec85884863274b2577fb32d0ca66a4299c38d2c1c692f5be4e247934796d4",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/c8d7e44b-9cc6-474a-9e5a-24e2f70ac26d/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_2000_R.mp4",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  36974294,
+                      "sha256":  "1685674fe91f24c3ce35cb461d27258f8f867c82b6561da82f639040e50f98bf",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/53054eb1-b20c-4a93-bb73-fee79a50ffb0/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_2001_R.mp4",
+                      "folder_id":  "76bc93fb-1f09-4744-8481-67caa8561fa2",
+                      "size":  39030799,
+                      "sha256":  "561bfe5ce2003b3823fa3aeef909bd786cd41ac0ee33e98acef7551438722c2d",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/b82f285d-cf26-4d87-b3a1-a366271c7bcc/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_2002_R.mp4",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  37912861,
+                      "sha256":  "fa2120ed0b88ef3417612752bc850efbcb3fe3646a14b596d7c2b8a5cba59dd8",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/31225c15-1f13-452a-bbe9-b50afba45083/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_2003_R.mp4",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  37747832,
+                      "sha256":  "4cd2e70b416181c0e8d3d3049ba9ffa083a823b22c2d8d6a54c200db1c3463c3",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/880405fa-d2d7-485b-b084-91e4025fd863/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_2004_R.mp4",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  35627830,
+                      "sha256":  "c8626ccca42b2465df9fd7ca3a796c98e8a3bf46f9ab339ea58f47674312b960",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/063e6ae2-77db-4776-92d1-42368c10305e/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_2005_R.mp4",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  38934714,
+                      "sha256":  "2632df1ac0240010161f257a4efcff3d03e62d3051e728d33db591e0fd0fb215",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/26116ffa-4b98-4bd0-8191-ca330534a265/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_2006_R.mp4",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  35799441,
+                      "sha256":  "383bec2ce2e370b1e5649385c5db2933151534bec0a14f7dbd9219752691df8d",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/967c2768-4e22-4d02-b5a8-ccf931a07bbf/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_2007_R.mp4",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  35830564,
+                      "sha256":  "fb610ce6f43d362a89c1e8836137a5eb95ae3634a3d31413bae4817dc6d53e96",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/28467d1e-ce3b-4850-850a-64dfc25b08b5/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_2008_R.mp4",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  40302785,
+                      "sha256":  "6cda8c6b5b10abf45b659bb18c0979de69fafa5ac2c3e5f91faa1982fe8109fc",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/ae3dbf78-3cb8-490d-af73-eced6f93a9c1/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_2009_R.mp4",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  36714940,
+                      "sha256":  "4df4948aeddfd29fa71d30e5e07e65d9af231a44284538f06ea7f997917f938c",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/1fb7c1f8-2ff7-4766-84e9-8c770e06eda7/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_2010_R.mp4",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  37996527,
+                      "sha256":  "3273c19036c2f2e846b2548f2977b4117cda89991d7d34d0af3c8366d515791d",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/405e55ec-322c-462a-b3c2-baa01919d7fa/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_2011_R.mp4",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  37016672,
+                      "sha256":  "22f2cb337360364d254bc108f649d99707e39edf511ef315a580f509e1931ab1",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/d7e76404-642a-4372-ae1b-164bdca8ac86/file_downloaded"
+                  },
+                  {
+                      "filename":  "DSC_2012_R.mp4",
+                      "folder_id":  "a95f458a-f0b4-47a9-b9d8-35c156e21a2f",
+                      "size":  36813233,
+                      "sha256":  "508f5ce82ec75d6e288c4a0c042e0e82d892333608dc8faa77ca0a321dc9bd5e",
+                      "download_url":  "https://data.mendeley.com/public-files/datasets/zn5mpn79v3/files/b06d1cd1-4cdd-47fa-9052-4e8d3703a7f3/file_downloaded"
+                  }
+              ],
+    "download_status":  "first CSV request received browser challenge; no verified bytes acquired"
+}

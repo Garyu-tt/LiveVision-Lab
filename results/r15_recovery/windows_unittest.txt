@@ -1,0 +1,45 @@
+test_inventory_has_eight_copies_of_52_faces (test_cardlab.InventoryTests.test_inventory_has_eight_copies_of_52_faces) ... ok
+test_actual_png_pairs_and_separate_truth_manifest (test_cardlab.ObservationTests.test_actual_png_pairs_and_separate_truth_manifest) ... ok
+test_fixed_detector_success_and_documented_low_light_failure (test_cardlab.ObservationTests.test_fixed_detector_success_and_documented_low_light_failure) ... ok
+test_hidden_face_changes_leave_pixels_identical (test_cardlab.ObservationTests.test_hidden_face_changes_leave_pixels_identical) ... ok
+test_scene_controls_change_observation_and_replay_is_deterministic (test_cardlab.ObservationTests.test_scene_controls_change_observation_and_replay_is_deterministic) ... ok
+test_visible_face_is_a_positive_signal_control (test_cardlab.ObservationTests.test_visible_face_is_a_positive_signal_control) ... ok
+test_actual_worker_crash_recovers_after_lease_expiry (test_engine.EngineTests.test_actual_worker_crash_recovers_after_lease_expiry) ... ok
+test_actual_worker_terminates_and_resumes_saved_trials (test_engine.EngineTests.test_actual_worker_terminates_and_resumes_saved_trials) ... skipped 'Windows TerminateProcess is not POSIX SIGTERM'
+test_blind_committed_predictions_score_against_registered_truth (test_engine.EngineTests.test_blind_committed_predictions_score_against_registered_truth) ... ok
+test_blind_packet_removes_truth_and_source_names (test_engine.EngineTests.test_blind_packet_removes_truth_and_source_names) ... ok
+test_expired_worker_is_fenced_before_and_after_reassignment (test_engine.EngineTests.test_expired_worker_is_fenced_before_and_after_reassignment) ... ok
+test_hypothesis_commitment_cannot_be_rewritten (test_engine.EngineTests.test_hypothesis_commitment_cannot_be_rewritten) ... ok
+test_inbox_requires_explicit_authorized_envelopes (test_engine.EngineTests.test_inbox_requires_explicit_authorized_envelopes) ... ok
+test_prediction_commit_is_exclusive_and_rejects_answer_fields (test_engine.EngineTests.test_prediction_commit_is_exclusive_and_rejects_answer_fields) ... ok
+test_read_only_dashboard_and_consistent_backup (test_engine.EngineTests.test_read_only_dashboard_and_consistent_backup) ... ok
+test_resumed_scoring_rejects_changed_input_commitment (test_engine.EngineTests.test_resumed_scoring_rejects_changed_input_commitment) ... ok
+test_retry_limit_and_unknown_job_dispatch (test_engine.EngineTests.test_retry_limit_and_unknown_job_dispatch) ... ok
+test_session_hash_and_parent_leakage_are_rejected (test_engine.EngineTests.test_session_hash_and_parent_leakage_are_rejected) ... ok
+test_tampered_material_and_cross_dataset_leakage_rejected (test_engine.EngineTests.test_tampered_material_and_cross_dataset_leakage_rejected) ... ok
+test_two_simultaneous_connections_cannot_claim_same_job (test_engine.EngineTests.test_two_simultaneous_connections_cannot_claim_same_job) ... ok
+test_shuffle_before_copy_preserves_truth_mapping_and_hashes (test_r11_blind_order.BlindOrderTests.test_shuffle_before_copy_preserves_truth_mapping_and_hashes) ... ok
+test_all_abstentions_still_count_in_primary_result (test_statistics.StatisticsTests.test_all_abstentions_still_count_in_primary_result) ... ok
+test_binomial_large_n_does_not_overflow (test_statistics.StatisticsTests.test_binomial_large_n_does_not_overflow) ... ok
+test_cluster_bootstrap_preserves_whole_sessions_and_is_reproducible (test_statistics.StatisticsTests.test_cluster_bootstrap_preserves_whole_sessions_and_is_reproducible) ... ok
+test_correlated_frames_do_not_get_iid_significance_by_default (test_statistics.StatisticsTests.test_correlated_frames_do_not_get_iid_significance_by_default) ... ok
+test_exact_binomial_small_known_distribution (test_statistics.StatisticsTests.test_exact_binomial_small_known_distribution) ... ok
+test_holm_step_down_monotonicity_and_names (test_statistics.StatisticsTests.test_holm_step_down_monotonicity_and_names) ... ok
+test_imbalanced_majority_classifier_not_mistaken_for_discrimination (test_statistics.StatisticsTests.test_imbalanced_majority_classifier_not_mistaken_for_discrimination) ... ok
+test_invalid_predictions_and_duplicate_ids_rejected (test_statistics.StatisticsTests.test_invalid_predictions_and_duplicate_ids_rejected) ... ok
+test_mcnemar_known_discordance_and_no_default_pvalue (test_statistics.StatisticsTests.test_mcnemar_known_discordance_and_no_default_pvalue) ... ok
+test_pairing_requires_complete_matching_ids_truth_and_sessions (test_statistics.StatisticsTests.test_pairing_requires_complete_matching_ids_truth_and_sessions) ... ok
+test_repeat_probability_and_class_agreement_are_distinct (test_statistics.StatisticsTests.test_repeat_probability_and_class_agreement_are_distinct) ... ok
+test_scoring_known_fixture_and_abstention (test_statistics.StatisticsTests.test_scoring_known_fixture_and_abstention) ... ok
+test_wilson_standard_example (test_statistics.StatisticsTests.test_wilson_standard_example) ... ok
+test_detector_rejects_gray_background_and_distant_speck (test_vision.VisionTests.test_detector_rejects_gray_background_and_distant_speck) ... ok
+test_first_canonical_frame_has_no_absolute_scale_cue (test_vision.VisionTests.test_first_canonical_frame_has_no_absolute_scale_cue) ... ok
+test_frozen_frame_has_zero_motion (test_vision.VisionTests.test_frozen_frame_has_zero_motion) ... ok
+test_log_contraction_recovers_known_rate_and_scale (test_vision.VisionTests.test_log_contraction_recovers_known_rate_and_scale) ... ok
+test_missing_detection_is_not_replaced_by_guess (test_vision.VisionTests.test_missing_detection_is_not_replaced_by_guess) ... ok
+test_remote_url_and_playlist_rejected_before_decode (test_vision.VisionTests.test_remote_url_and_playlist_rejected_before_decode) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 5.109s
+
+OK (skipped=1)
