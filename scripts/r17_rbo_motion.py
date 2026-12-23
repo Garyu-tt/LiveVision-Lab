@@ -57,7 +57,7 @@ def predict(archive,out):
 def corr(a,b):
     if len(a)<3 or len(set(a))<2 or len(set(b))<2: return None
     return float(np.corrcoef(rankdata(a),rankdata(b))[0,1])
-def score(archive,out):
+def score(archive,out,header=False):
     p=json.loads((out/"predictions.json").read_text())
     assert p["source_sha256"]==SHA and digest(p["records"])==p["predictions_sha256"]
     with tarfile.open(archive) as t:
@@ -66,10 +66,21 @@ def score(archive,out):
         # publisher RGB export time in seconds. No lag fit to motion.
         raw=t.extractfile("laptop07_o/laptop_joint_states.csv").read().decode("utf-8-sig")
         rr=list(csv.DictReader(io.StringIO(raw)))
+        ci=list(csv.DictReader(io.StringIO(t.extractfile("laptop07_o/camera_rgb_camera_info.csv").read().decode("utf-8-sig"))))
+    frame_times=np.array([v[1] for v in fr])
+    camera_header=np.array([int(r["field.header.stamp"])/1e9 for r in ci])
+    camera_bag=np.array([int(r["%time"])/1e9 for r in ci])
+    assert len(frame_times)==len(camera_header)
+    camera_match=float(np.max(np.abs(frame_times-camera_header)))
+    camera_lag=float(np.median(camera_bag-camera_header))
+    if header: assert camera_match<=.00051
+    joint_bag=np.array([int(r["%time"])/1e9 for r in rr])
+    joint_header=np.array([int(r["field.header.stamp"])/1e9 for r in rr])
+    joint_lag=float(np.median(joint_bag-joint_header))
     assert len(rr)>2
     names=set(r["field.name0"] for r in rr)
     assert len(names)==1
-    time=np.array([int(r["%time"])/1e9-origin for r in rr])
+    time=(joint_header if header else joint_bag)-origin
     angle=np.array([float(r["field.position0"]) for r in rr])
     assert np.all(np.isfinite(time)) and np.all(np.isfinite(angle)) and np.all(np.diff(time)>0)
     # No interpolation across an unsupported interval. Unwrap angle once.
@@ -90,11 +101,14 @@ def score(archive,out):
         v=m.copy(); rng.shuffle(v); z=corr(v,y)
         if z is not None: random_r.append(z)
     obj=dict(scope="one public development recording, not independent blinding or confirmation",source_sha256=SHA,predictions_sha256=p["predictions_sha256"],joint_samples=len(time),joint_names=sorted(names),joint_support_s=[float(time[0]),float(time[-1])],joint_max_gap_s=float(np.diff(time).max()),valid=len(valid),total=len(result),motion_spearman=corr(m,y),static_spearman=corr(s,y),shuffled_median=float(np.median(random_r)) if random_r else None,shuffled_5_95=[float(x) for x in np.quantile(random_r,[.05,.95])] if random_r else None,records=result)
-    save(out/"score.json",obj)
+    if header:
+        obj.update(clock="publisher header stamps, no motion-based lag fitting",camera_info_samples=len(ci),camera_filename_header_max_error_ms=1000*camera_match,camera_bag_header_median_delay_ms=1000*camera_lag,joint_bag_header_median_delay_ms=1000*joint_lag)
+    save(out/("score_header.json" if header else "score.json"),obj)
     print(json.dumps({k:v for k,v in obj.items() if k!="records"},indent=2))
 if __name__=="__main__":
     a=argparse.ArgumentParser()
-    a.add_argument("mode",choices=["predict","score"])
+    a.add_argument("mode",choices=["predict","score","score_header"])
     a.add_argument("archive",type=Path); a.add_argument("out",type=Path); x=a.parse_args()
     verified(x.archive); x.out.mkdir(parents=True,exist_ok=True)
-    {"predict":predict,"score":score}[x.mode](x.archive,x.out)
+    if x.mode=="score_header": score(x.archive,x.out,header=True)
+    else: {"predict":predict,"score":score}[x.mode](x.archive,x.out)
