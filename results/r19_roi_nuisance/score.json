@@ -1,0 +1,2466 @@
+{
+  "scope": "synthetic, paired fixtures, descriptive only; no physical evidence",
+  "threshold": 8,
+  "random_expected_accuracy": 0.5,
+  "results": [
+    {
+      "condition": "clean",
+      "n": 64,
+      "counts": {
+        "full": {
+          "tp": 0,
+          "tn": 32,
+          "fp": 0,
+          "fn": 32
+        },
+        "roi": {
+          "tp": 32,
+          "tn": 32,
+          "fp": 0,
+          "fn": 0
+        },
+        "registered": {
+          "tp": 32,
+          "tn": 32,
+          "fp": 0,
+          "fn": 0
+        },
+        "registered_light": {
+          "tp": 32,
+          "tn": 32,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "static_identical_pairs": 32
+    },
+    {
+      "condition": "camera",
+      "n": 64,
+      "counts": {
+        "full": {
+          "tp": 32,
+          "tn": 0,
+          "fp": 32,
+          "fn": 0
+        },
+        "roi": {
+          "tp": 32,
+          "tn": 0,
+          "fp": 32,
+          "fn": 0
+        },
+        "registered": {
+          "tp": 32,
+          "tn": 32,
+          "fp": 0,
+          "fn": 0
+        },
+        "registered_light": {
+          "tp": 32,
+          "tn": 32,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "static_identical_pairs": 32
+    },
+    {
+      "condition": "operator_outside",
+      "n": 64,
+      "counts": {
+        "full": {
+          "tp": 32,
+          "tn": 1,
+          "fp": 31,
+          "fn": 0
+        },
+        "roi": {
+          "tp": 32,
+          "tn": 32,
+          "fp": 0,
+          "fn": 0
+        },
+        "registered": {
+          "tp": 32,
+          "tn": 32,
+          "fp": 0,
+          "fn": 0
+        },
+        "registered_light": {
+          "tp": 32,
+          "tn": 32,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "static_identical_pairs": 32
+    },
+    {
+      "condition": "combined",
+      "n": 64,
+      "counts": {
+        "full": {
+          "tp": 32,
+          "tn": 0,
+          "fp": 32,
+          "fn": 0
+        },
+        "roi": {
+          "tp": 32,
+          "tn": 0,
+          "fp": 32,
+          "fn": 0
+        },
+        "registered": {
+          "tp": 32,
+          "tn": 32,
+          "fp": 0,
+          "fn": 0
+        },
+        "registered_light": {
+          "tp": 32,
+          "tn": 32,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "static_identical_pairs": 32
+    },
+    {
+      "condition": "illumination",
+      "n": 64,
+      "counts": {
+        "full": {
+          "tp": 32,
+          "tn": 0,
+          "fp": 32,
+          "fn": 0
+        },
+        "roi": {
+          "tp": 32,
+          "tn": 0,
+          "fp": 32,
+          "fn": 0
+        },
+        "registered": {
+          "tp": 32,
+          "tn": 0,
+          "fp": 32,
+          "fn": 0
+        },
+        "registered_light": {
+          "tp": 32,
+          "tn": 32,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "static_identical_pairs": 32
+    },
+    {
+      "condition": "occlusion_inside",
+      "n": 64,
+      "counts": {
+        "full": {
+          "tp": 0,
+          "tn": 32,
+          "fp": 0,
+          "fn": 32
+        },
+        "roi": {
+          "tp": 32,
+          "tn": 0,
+          "fp": 32,
+          "fn": 0
+        },
+        "registered": {
+          "tp": 32,
+          "tn": 0,
+          "fp": 32,
+          "fn": 0
+        },
+        "registered_light": {
+          "tp": 32,
+          "tn": 0,
+          "fp": 32,
+          "fn": 0
+        }
+      },
+      "static_identical_pairs": 32
+    },
+    {
+      "condition": "local_parallax",
+      "n": 64,
+      "counts": {
+        "full": {
+          "tp": 30,
+          "tn": 32,
+          "fp": 0,
+          "fn": 2
+        },
+        "roi": {
+          "tp": 32,
+          "tn": 0,
+          "fp": 32,
+          "fn": 0
+        },
+        "registered": {
+          "tp": 32,
+          "tn": 0,
+          "fp": 32,
+          "fn": 0
+        },
+        "registered_light": {
+          "tp": 32,
+          "tn": 0,
+          "fp": 32,
+          "fn": 0
+        }
+      },
+      "static_identical_pairs": 32
+    }
+  ],
+  "truth": [
+    {
+      "id": "f000",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f001",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f002",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f003",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f004",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f005",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f006",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f007",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f008",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f009",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f010",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f011",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f012",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f013",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f014",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f015",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f016",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f017",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f018",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f019",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f020",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f021",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f022",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f023",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f024",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f025",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f026",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f027",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f028",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f029",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f030",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f031",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f032",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f033",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f034",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f035",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f036",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f037",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f038",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f039",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f040",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f041",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f042",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f043",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f044",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f045",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f046",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f047",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f048",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f049",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f050",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f051",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f052",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f053",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f054",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f055",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f056",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f057",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f058",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f059",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f060",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f061",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f062",
+      "condition": "clean",
+      "moving": false
+    },
+    {
+      "id": "f063",
+      "condition": "clean",
+      "moving": true
+    },
+    {
+      "id": "f064",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f065",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f066",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f067",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f068",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f069",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f070",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f071",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f072",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f073",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f074",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f075",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f076",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f077",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f078",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f079",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f080",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f081",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f082",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f083",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f084",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f085",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f086",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f087",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f088",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f089",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f090",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f091",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f092",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f093",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f094",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f095",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f096",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f097",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f098",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f099",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f100",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f101",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f102",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f103",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f104",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f105",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f106",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f107",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f108",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f109",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f110",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f111",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f112",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f113",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f114",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f115",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f116",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f117",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f118",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f119",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f120",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f121",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f122",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f123",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f124",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f125",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f126",
+      "condition": "camera",
+      "moving": false
+    },
+    {
+      "id": "f127",
+      "condition": "camera",
+      "moving": true
+    },
+    {
+      "id": "f128",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f129",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f130",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f131",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f132",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f133",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f134",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f135",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f136",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f137",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f138",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f139",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f140",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f141",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f142",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f143",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f144",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f145",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f146",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f147",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f148",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f149",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f150",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f151",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f152",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f153",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f154",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f155",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f156",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f157",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f158",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f159",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f160",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f161",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f162",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f163",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f164",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f165",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f166",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f167",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f168",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f169",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f170",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f171",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f172",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f173",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f174",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f175",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f176",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f177",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f178",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f179",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f180",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f181",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f182",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f183",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f184",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f185",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f186",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f187",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f188",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f189",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f190",
+      "condition": "operator_outside",
+      "moving": false
+    },
+    {
+      "id": "f191",
+      "condition": "operator_outside",
+      "moving": true
+    },
+    {
+      "id": "f192",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f193",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f194",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f195",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f196",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f197",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f198",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f199",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f200",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f201",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f202",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f203",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f204",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f205",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f206",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f207",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f208",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f209",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f210",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f211",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f212",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f213",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f214",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f215",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f216",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f217",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f218",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f219",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f220",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f221",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f222",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f223",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f224",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f225",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f226",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f227",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f228",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f229",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f230",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f231",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f232",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f233",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f234",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f235",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f236",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f237",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f238",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f239",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f240",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f241",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f242",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f243",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f244",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f245",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f246",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f247",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f248",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f249",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f250",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f251",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f252",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f253",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f254",
+      "condition": "combined",
+      "moving": false
+    },
+    {
+      "id": "f255",
+      "condition": "combined",
+      "moving": true
+    },
+    {
+      "id": "f256",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f257",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f258",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f259",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f260",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f261",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f262",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f263",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f264",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f265",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f266",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f267",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f268",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f269",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f270",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f271",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f272",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f273",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f274",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f275",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f276",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f277",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f278",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f279",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f280",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f281",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f282",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f283",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f284",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f285",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f286",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f287",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f288",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f289",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f290",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f291",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f292",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f293",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f294",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f295",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f296",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f297",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f298",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f299",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f300",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f301",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f302",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f303",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f304",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f305",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f306",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f307",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f308",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f309",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f310",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f311",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f312",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f313",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f314",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f315",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f316",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f317",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f318",
+      "condition": "illumination",
+      "moving": false
+    },
+    {
+      "id": "f319",
+      "condition": "illumination",
+      "moving": true
+    },
+    {
+      "id": "f320",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f321",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f322",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f323",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f324",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f325",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f326",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f327",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f328",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f329",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f330",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f331",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f332",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f333",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f334",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f335",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f336",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f337",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f338",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f339",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f340",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f341",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f342",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f343",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f344",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f345",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f346",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f347",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f348",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f349",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f350",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f351",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f352",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f353",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f354",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f355",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f356",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f357",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f358",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f359",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f360",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f361",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f362",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f363",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f364",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f365",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f366",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f367",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f368",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f369",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f370",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f371",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f372",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f373",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f374",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f375",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f376",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f377",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f378",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f379",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f380",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f381",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f382",
+      "condition": "occlusion_inside",
+      "moving": false
+    },
+    {
+      "id": "f383",
+      "condition": "occlusion_inside",
+      "moving": true
+    },
+    {
+      "id": "f384",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f385",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f386",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f387",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f388",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f389",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f390",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f391",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f392",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f393",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f394",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f395",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f396",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f397",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f398",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f399",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f400",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f401",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f402",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f403",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f404",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f405",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f406",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f407",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f408",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f409",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f410",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f411",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f412",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f413",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f414",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f415",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f416",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f417",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f418",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f419",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f420",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f421",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f422",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f423",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f424",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f425",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f426",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f427",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f428",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f429",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f430",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f431",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f432",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f433",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f434",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f435",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f436",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f437",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f438",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f439",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f440",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f441",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f442",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f443",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f444",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f445",
+      "condition": "local_parallax",
+      "moving": true
+    },
+    {
+      "id": "f446",
+      "condition": "local_parallax",
+      "moving": false
+    },
+    {
+      "id": "f447",
+      "condition": "local_parallax",
+      "moving": true
+    }
+  ]
+}
