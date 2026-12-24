@@ -1,0 +1,188 @@
+{
+  "n": 358,
+  "n_known_dates": 15,
+  "objects": {
+    "book": {
+      "date_counts": {
+        "2017-06-01": 20,
+        "2017-07-30": 2,
+        "2017-07-31": 1,
+        "2017-08-01": 2
+      },
+      "n": 25,
+      "one_candidate_per_date": {
+        "2017-07-30": "book23",
+        "2017-07-31": "book25",
+        "2017-08-01": "book27"
+      },
+      "outside_spent_dates": 5
+    },
+    "cabinet": {
+      "date_counts": {
+        "2017-08-21": 26
+      },
+      "n": 26,
+      "one_candidate_per_date": {
+        "2017-08-21": "cabinet19"
+      },
+      "outside_spent_dates": 26
+    },
+    "cardboardbox": {
+      "date_counts": {
+        "2017-06-01": 20,
+        "2017-08-02": 4,
+        "2017-08-03": 2
+      },
+      "n": 26,
+      "one_candidate_per_date": {
+        "2017-08-02": "cardboardbox23",
+        "2017-08-03": "cardboardbox26"
+      },
+      "outside_spent_dates": 6
+    },
+    "clamp": {
+      "date_counts": {
+        "2017-06-01": 20,
+        "2017-08-02": 4,
+        "2017-08-03": 2
+      },
+      "n": 26,
+      "one_candidate_per_date": {
+        "2017-08-02": "clamp27",
+        "2017-08-03": "clamp26"
+      },
+      "outside_spent_dates": 6
+    },
+    "foldingrule": {
+      "date_counts": {
+        "2017-06-01": 20,
+        "2017-07-26": 6
+      },
+      "n": 26,
+      "one_candidate_per_date": {
+        "2017-07-26": "foldingrule22"
+      },
+      "outside_spent_dates": 6
+    },
+    "globe": {
+      "date_counts": {
+        "2017-06-01": 20,
+        "2017-07-18": 5
+      },
+      "n": 25,
+      "one_candidate_per_date": {
+        "2017-07-18": "globe22"
+      },
+      "outside_spent_dates": 5
+    },
+    "ikea": {
+      "date_counts": {
+        "2017-06-01": 20,
+        "2017-07-21": 2,
+        "2017-07-22": 2
+      },
+      "n": 24,
+      "one_candidate_per_date": {
+        "2017-07-21": "ikea24",
+        "2017-07-22": "ikea23"
+      },
+      "outside_spent_dates": 4
+    },
+    "ikeasmall": {
+      "date_counts": {
+        "2017-08-04": 8,
+        "2017-08-05": 12,
+        "2017-08-06": 5
+      },
+      "n": 25,
+      "one_candidate_per_date": {
+        "2017-08-04": "ikeasmall06",
+        "2017-08-05": "ikeasmall21",
+        "2017-08-06": "ikeasmall19"
+      },
+      "outside_spent_dates": 25
+    },
+    "laptop": {
+      "date_counts": {
+        "2017-06-01": 20,
+        "2017-07-18": 5
+      },
+      "n": 25,
+      "one_candidate_per_date": {
+        "2017-07-18": "laptop23"
+      },
+      "outside_spent_dates": 5
+    },
+    "microwave": {
+      "date_counts": {
+        "2017-08-02": 4,
+        "2017-08-03": 1,
+        "2017-08-04": 20
+      },
+      "n": 25,
+      "one_candidate_per_date": {
+        "2017-08-02": "microwave03",
+        "2017-08-03": "microwave04",
+        "2017-08-04": "microwave24"
+      },
+      "outside_spent_dates": 25
+    },
+    "pliers": {
+      "date_counts": {
+        "2017-06-01": 20,
+        "2017-08-02": 6
+      },
+      "n": 26,
+      "one_candidate_per_date": {
+        "2017-08-02": "pliers23"
+      },
+      "outside_spent_dates": 6
+    },
+    "rubikscube": {
+      "date_counts": {
+        "2017-06-01": 20,
+        "2017-08-02": 1,
+        "2017-09-22": 6
+      },
+      "n": 27,
+      "one_candidate_per_date": {
+        "2017-08-02": "rubikscube26",
+        "2017-09-22": "rubikscube31"
+      },
+      "outside_spent_dates": 7
+    },
+    "treasurebox": {
+      "date_counts": {
+        "2017-06-01": 20,
+        "2017-08-02": 6
+      },
+      "n": 26,
+      "one_candidate_per_date": {
+        "2017-08-02": "treasurebox26"
+      },
+      "outside_spent_dates": 6
+    },
+    "tripod": {
+      "date_counts": {
+        "2017-06-01": 18,
+        "2017-08-02": 6,
+        "2017-08-03": 2
+      },
+      "n": 26,
+      "one_candidate_per_date": {
+        "2017-08-02": "tripod25",
+        "2017-08-03": "tripod20"
+      },
+      "outside_spent_dates": 8
+    }
+  },
+  "scope": "catalog metadata only; dates are grouping proxies, not verified independent sessions",
+  "source_md5": "dbfe883bf2e1ee9ade51dbd736ac5713",
+  "source_sha256": "3d702eff42469b33c616c1708e8ed7bb24ed9f6f8a08096e7e04e5be099c1db7",
+  "spent_recording_dates": {
+    "laptop04": "2017-06-01",
+    "laptop07": "2017-06-01",
+    "laptop13": "2017-06-01"
+  },
+  "unknown_date_rows": 0
+}
