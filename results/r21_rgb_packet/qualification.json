@@ -1,0 +1,53 @@
+{
+  "scope": "R21 development-only RGB packet transport; no prediction accuracy, independent blinding, new physical session or human comparison",
+  "date_utc": "2026-12-24",
+  "source": {
+    "record": "laptop07_o.tar.gz",
+    "doi": "10.5281/zenodo.1036660",
+    "license": "CC BY 4.0",
+    "authors": "Martín-Martín, Eppner, Brock",
+    "bytes": 67457470,
+    "md5": "6648f02f97cc7694e72cbf7ab8aa0ef2",
+    "sha256": "f8413a8744ae3e64b56f016839de9b6e6063e0560f6ed40768b833d51bee7030",
+    "previously_spent": true
+  },
+  "frozen_code_commit": "be37904216befa06770c2ab8c767f09264be8908",
+  "native_run": {
+    "host": "mirbi-linux",
+    "owner_health": "DEVICE_OFFLINE",
+    "owner_terminal": "DEVICE_OFFLINE",
+    "worker_used": false,
+    "packages_installed": false,
+    "paid_usd": 0
+  },
+  "selftest": {
+    "metadata_strip": 1,
+    "bad_png_rejected": 5,
+    "archive_isolation": 1,
+    "unexpected_file_rejected": 1
+  },
+  "packet": {
+    "frames": 124,
+    "verified_frames": 124,
+    "elapsed_ms": 4122,
+    "packet_files": 125,
+    "excluded_members": 133,
+    "removed_metadata_chunks": 0,
+    "packet_bytes": 53959401
+  },
+  "cross_check": {
+    "independent_scanline_byte_equal": 124,
+    "canonical_three_chunks": 124,
+    "packet_index_only_relative_ms": true,
+    "packet_regular_files": 125,
+    "private_receipt_outside_packet": true
+  },
+  "limits": [
+    "Same public spent June recording; July holdout untouched.",
+    "Archive checksum/decompression touches compressed source, but non-RGB member contents are not extracted by builder.",
+    "Private receipt and source remain accessible to a privileged local operator; no OS-separated custodian yet.",
+    "Pixels, scanline filters, relative time and known public source can identify the recording; no claim of anonymity or leakage-free physical stimulus.",
+    "No PNG full pixel decoder in builder; identical IHDR and decompressed scanlines verified independently of sanitize function, implying equal decoded RGB.",
+    "No observer, ROI annotation, sensor scoring or frozen physical predictions in R21."
+  ]
+}
