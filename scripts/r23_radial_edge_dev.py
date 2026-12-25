@@ -72,7 +72,7 @@ def score(pred,ref):
         counts={"correct":0,"wrong":0,"abstain":0}; detail=[]
         for r in ref["rows"][1:]:
             p=rows[r["frame"]]
-            q=p["confirmed_xy"] if method=="confirmed" else p["edge"]["xy" if method=="edge" else "candidate"]
+            q=p["confirmed_xy"] if method=="confirmed" else p["edge"]["xy" if method=="edge" else p["edge"]["candidate"]]
             err=None if q is None else float(np.linalg.norm(np.subtract(q,[r["x"],r["y"]])))
             k="abstain" if err is None else "correct" if err<=ref["tolerance_px"] else "wrong"
             counts[k]+=1; detail.append({"frame":r["frame"],"xy":q,"error_px":None if err is None else round(err,3),"status":k})

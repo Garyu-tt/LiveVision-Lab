@@ -1,0 +1,2573 @@
+{
+  "scope": "spent development, known approximate hinge, no sensor data",
+  "rows": [
+    {
+      "frame": 0,
+      "edge": {
+        "xy": [
+          408,
+          211
+        ],
+        "candidate": [
+          408,
+          211
+        ],
+        "score": 125.34687,
+        "margin": 8.43775,
+        "support": 0.91667,
+        "reason": "accepted"
+      },
+      "confirmed_xy": null
+    },
+    {
+      "frame": 1,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 129.84616,
+        "margin": 17.59887,
+        "support": 0.95652,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 2,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 124.13846,
+        "margin": 12.21216,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 3,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 123.92205,
+        "margin": 10.56384,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 4,
+      "edge": {
+        "xy": [
+          408,
+          211
+        ],
+        "candidate": [
+          408,
+          211
+        ],
+        "score": 125.90174,
+        "margin": 13.47497,
+        "support": 0.91667,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        211
+      ]
+    },
+    {
+      "frame": 5,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 126.01862,
+        "margin": 8.82518,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 6,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 123.04355,
+        "margin": 9.62702,
+        "support": 0.86957,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 7,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 126.56036,
+        "margin": 11.68599,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 8,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 128.33545,
+        "margin": 15.54377,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 9,
+      "edge": {
+        "xy": [
+          408,
+          211
+        ],
+        "candidate": [
+          408,
+          211
+        ],
+        "score": 125.02789,
+        "margin": 10.34031,
+        "support": 0.91667,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        211
+      ]
+    },
+    {
+      "frame": 10,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 126.87739,
+        "margin": 10.94424,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 11,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 127.16109,
+        "margin": 9.57657,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 12,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 122.95129,
+        "margin": 8.67108,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 13,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 124.95844,
+        "margin": 10.04761,
+        "support": 0.86957,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 14,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 122.56465,
+        "margin": 7.30871,
+        "support": 0.86957,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 15,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 128.58674,
+        "margin": 12.37727,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 16,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 126.77003,
+        "margin": 10.64469,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 17,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 125.89587,
+        "margin": 9.62402,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 18,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 125.21249,
+        "margin": 11.60249,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 19,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 126.13086,
+        "margin": 13.01185,
+        "support": 0.86957,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 20,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 126.64042,
+        "margin": 12.86834,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 21,
+      "edge": {
+        "xy": [
+          408,
+          211
+        ],
+        "candidate": [
+          408,
+          211
+        ],
+        "score": 128.15863,
+        "margin": 12.76289,
+        "support": 0.95833,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        211
+      ]
+    },
+    {
+      "frame": 22,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 128.45132,
+        "margin": 11.4592,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 23,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 127.93306,
+        "margin": 12.86518,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 24,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 126.20889,
+        "margin": 12.76365,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 25,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 121.88453,
+        "margin": 7.28282,
+        "support": 0.82609,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 26,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 126.72736,
+        "margin": 9.93538,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 27,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 129.56907,
+        "margin": 14.16736,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 28,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 129.13375,
+        "margin": 12.13975,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 29,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 128.03878,
+        "margin": 14.5681,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 30,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 127.2682,
+        "margin": 14.48968,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 31,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 130.73707,
+        "margin": 17.58498,
+        "support": 0.95652,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 32,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 128.31655,
+        "margin": 11.7402,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 33,
+      "edge": {
+        "xy": [
+          408,
+          211
+        ],
+        "candidate": [
+          408,
+          211
+        ],
+        "score": 129.96957,
+        "margin": 14.12774,
+        "support": 0.91667,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        211
+      ]
+    },
+    {
+      "frame": 34,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 129.84994,
+        "margin": 15.48626,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 35,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 129.7562,
+        "margin": 14.21941,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 36,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 131.1905,
+        "margin": 16.42553,
+        "support": 0.91304,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 37,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 128.81668,
+        "margin": 13.96618,
+        "support": 0.86957,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 38,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 129.12599,
+        "margin": 13.02374,
+        "support": 0.86957,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 39,
+      "edge": {
+        "xy": [
+          408,
+          211
+        ],
+        "candidate": [
+          408,
+          211
+        ],
+        "score": 129.70741,
+        "margin": 13.85406,
+        "support": 0.875,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        211
+      ]
+    },
+    {
+      "frame": 40,
+      "edge": {
+        "xy": [
+          408,
+          211
+        ],
+        "candidate": [
+          408,
+          211
+        ],
+        "score": 132.86349,
+        "margin": 18.50721,
+        "support": 0.875,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        211
+      ]
+    },
+    {
+      "frame": 41,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 131.40078,
+        "margin": 16.14234,
+        "support": 0.86957,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 42,
+      "edge": {
+        "xy": [
+          409,
+          212
+        ],
+        "candidate": [
+          409,
+          212
+        ],
+        "score": 133.52572,
+        "margin": 18.57402,
+        "support": 0.95652,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        409,
+        212
+      ]
+    },
+    {
+      "frame": 43,
+      "edge": {
+        "xy": [
+          408,
+          212
+        ],
+        "candidate": [
+          408,
+          212
+        ],
+        "score": 142.61787,
+        "margin": 12.32891,
+        "support": 0.86957,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        212
+      ]
+    },
+    {
+      "frame": 44,
+      "edge": {
+        "xy": [
+          408,
+          211
+        ],
+        "candidate": [
+          408,
+          211
+        ],
+        "score": 137.45359,
+        "margin": 17.52821,
+        "support": 0.875,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        211
+      ]
+    },
+    {
+      "frame": 45,
+      "edge": {
+        "xy": [
+          407,
+          211
+        ],
+        "candidate": [
+          407,
+          211
+        ],
+        "score": 133.82883,
+        "margin": 17.0473,
+        "support": 0.875,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        407,
+        211
+      ]
+    },
+    {
+      "frame": 46,
+      "edge": {
+        "xy": [
+          408,
+          211
+        ],
+        "candidate": [
+          408,
+          211
+        ],
+        "score": 135.1802,
+        "margin": 19.50938,
+        "support": 0.875,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        211
+      ]
+    },
+    {
+      "frame": 47,
+      "edge": {
+        "xy": [
+          408,
+          211
+        ],
+        "candidate": [
+          408,
+          211
+        ],
+        "score": 136.4842,
+        "margin": 23.70117,
+        "support": 0.875,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        211
+      ]
+    },
+    {
+      "frame": 48,
+      "edge": {
+        "xy": [
+          407,
+          211
+        ],
+        "candidate": [
+          407,
+          211
+        ],
+        "score": 130.73472,
+        "margin": 6.38404,
+        "support": 0.83333,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        407,
+        211
+      ]
+    },
+    {
+      "frame": 49,
+      "edge": {
+        "xy": [
+          404,
+          178
+        ],
+        "candidate": [
+          404,
+          178
+        ],
+        "score": 153.92624,
+        "margin": 2.03797,
+        "support": 0.92982,
+        "reason": "accepted"
+      },
+      "confirmed_xy": null
+    },
+    {
+      "frame": 50,
+      "edge": {
+        "xy": [
+          408,
+          180
+        ],
+        "candidate": [
+          408,
+          180
+        ],
+        "score": 166.31997,
+        "margin": 13.52788,
+        "support": 0.94545,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        408,
+        180
+      ]
+    },
+    {
+      "frame": 51,
+      "edge": {
+        "xy": [
+          403,
+          186
+        ],
+        "candidate": [
+          403,
+          186
+        ],
+        "score": 153.12443,
+        "margin": 2.08706,
+        "support": 0.96,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        403,
+        186
+      ]
+    },
+    {
+      "frame": 52,
+      "edge": {
+        "xy": [
+          383,
+          174
+        ],
+        "candidate": [
+          383,
+          174
+        ],
+        "score": 150.20249,
+        "margin": 4.17024,
+        "support": 0.69697,
+        "reason": "accepted"
+      },
+      "confirmed_xy": null
+    },
+    {
+      "frame": 53,
+      "edge": {
+        "xy": [
+          379,
+          173
+        ],
+        "candidate": [
+          379,
+          173
+        ],
+        "score": 162.52194,
+        "margin": 9.91326,
+        "support": 0.67647,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        379,
+        173
+      ]
+    },
+    {
+      "frame": 54,
+      "edge": {
+        "xy": [
+          380,
+          174
+        ],
+        "candidate": [
+          380,
+          174
+        ],
+        "score": 166.07747,
+        "margin": 24.40598,
+        "support": 0.73134,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        380,
+        174
+      ]
+    },
+    {
+      "frame": 55,
+      "edge": {
+        "xy": [
+          376,
+          173
+        ],
+        "candidate": [
+          376,
+          173
+        ],
+        "score": 162.64192,
+        "margin": 19.486,
+        "support": 0.71014,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        376,
+        173
+      ]
+    },
+    {
+      "frame": 56,
+      "edge": {
+        "xy": [
+          374,
+          172
+        ],
+        "candidate": [
+          374,
+          172
+        ],
+        "score": 171.00987,
+        "margin": 17.84452,
+        "support": 0.78873,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        374,
+        172
+      ]
+    },
+    {
+      "frame": 57,
+      "edge": {
+        "xy": [
+          370,
+          173
+        ],
+        "candidate": [
+          370,
+          173
+        ],
+        "score": 182.4632,
+        "margin": 10.51977,
+        "support": 0.84722,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        370,
+        173
+      ]
+    },
+    {
+      "frame": 58,
+      "edge": {
+        "xy": [
+          365,
+          173
+        ],
+        "candidate": [
+          365,
+          173
+        ],
+        "score": 192.78271,
+        "margin": 25.47245,
+        "support": 0.87838,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        365,
+        173
+      ]
+    },
+    {
+      "frame": 59,
+      "edge": {
+        "xy": [
+          359,
+          173
+        ],
+        "candidate": [
+          359,
+          173
+        ],
+        "score": 194.30903,
+        "margin": 28.89833,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        359,
+        173
+      ]
+    },
+    {
+      "frame": 60,
+      "edge": {
+        "xy": [
+          355,
+          173
+        ],
+        "candidate": [
+          355,
+          173
+        ],
+        "score": 192.00204,
+        "margin": 9.46941,
+        "support": 0.91139,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        355,
+        173
+      ]
+    },
+    {
+      "frame": 61,
+      "edge": {
+        "xy": [
+          349,
+          171
+        ],
+        "candidate": [
+          349,
+          171
+        ],
+        "score": 191.95768,
+        "margin": 7.54197,
+        "support": 0.95238,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        349,
+        171
+      ]
+    },
+    {
+      "frame": 62,
+      "edge": {
+        "xy": [
+          383,
+          209
+        ],
+        "candidate": [
+          383,
+          209
+        ],
+        "score": 182.73607,
+        "margin": 13.40663,
+        "support": 0.85294,
+        "reason": "accepted"
+      },
+      "confirmed_xy": null
+    },
+    {
+      "frame": 63,
+      "edge": {
+        "xy": [
+          374,
+          209
+        ],
+        "candidate": [
+          374,
+          209
+        ],
+        "score": 193.16112,
+        "margin": 20.31276,
+        "support": 0.82051,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        374,
+        209
+      ]
+    },
+    {
+      "frame": 64,
+      "edge": {
+        "xy": [
+          363,
+          209
+        ],
+        "candidate": [
+          363,
+          209
+        ],
+        "score": 191.79829,
+        "margin": 12.71567,
+        "support": 0.69565,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        363,
+        209
+      ]
+    },
+    {
+      "frame": 65,
+      "edge": {
+        "xy": [
+          355,
+          210
+        ],
+        "candidate": [
+          355,
+          210
+        ],
+        "score": 198.45933,
+        "margin": 17.66192,
+        "support": 0.75,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        355,
+        210
+      ]
+    },
+    {
+      "frame": 66,
+      "edge": {
+        "xy": [
+          343,
+          212
+        ],
+        "candidate": [
+          343,
+          212
+        ],
+        "score": 187.4811,
+        "margin": 24.85134,
+        "support": 0.65,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        343,
+        212
+      ]
+    },
+    {
+      "frame": 67,
+      "edge": {
+        "xy": [
+          357,
+          246
+        ],
+        "candidate": [
+          357,
+          246
+        ],
+        "score": 149.80657,
+        "margin": 6.08018,
+        "support": 0.75758,
+        "reason": "accepted"
+      },
+      "confirmed_xy": null
+    },
+    {
+      "frame": 68,
+      "edge": {
+        "xy": [
+          351,
+          247
+        ],
+        "candidate": [
+          351,
+          247
+        ],
+        "score": 142.34858,
+        "margin": 12.02854,
+        "support": 0.66667,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        351,
+        247
+      ]
+    },
+    {
+      "frame": 69,
+      "edge": {
+        "xy": [
+          335,
+          243
+        ],
+        "candidate": [
+          335,
+          243
+        ],
+        "score": 113.94385,
+        "margin": 18.34957,
+        "support": 0.65455,
+        "reason": "accepted"
+      },
+      "confirmed_xy": null
+    },
+    {
+      "frame": 70,
+      "edge": {
+        "xy": null,
+        "candidate": [
+          384,
+          223
+        ],
+        "score": 87.6891,
+        "margin": 1.88519,
+        "support": 1.0,
+        "reason": "weak_or_ambiguous"
+      },
+      "confirmed_xy": null
+    },
+    {
+      "frame": 71,
+      "edge": {
+        "xy": [
+          382,
+          224
+        ],
+        "candidate": [
+          382,
+          224
+        ],
+        "score": 87.72818,
+        "margin": 15.03756,
+        "support": 1.0,
+        "reason": "accepted"
+      },
+      "confirmed_xy": null
+    },
+    {
+      "frame": 72,
+      "edge": {
+        "xy": [
+          380,
+          226
+        ],
+        "candidate": [
+          380,
+          226
+        ],
+        "score": 87.23099,
+        "margin": 15.55367,
+        "support": 1.0,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        380,
+        226
+      ]
+    },
+    {
+      "frame": 73,
+      "edge": {
+        "xy": [
+          378,
+          228
+        ],
+        "candidate": [
+          378,
+          228
+        ],
+        "score": 86.40534,
+        "margin": 16.96499,
+        "support": 1.0,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        378,
+        228
+      ]
+    },
+    {
+      "frame": 74,
+      "edge": {
+        "xy": [
+          376,
+          232
+        ],
+        "candidate": [
+          376,
+          232
+        ],
+        "score": 83.38939,
+        "margin": 15.82245,
+        "support": 1.0,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        376,
+        232
+      ]
+    },
+    {
+      "frame": 75,
+      "edge": {
+        "xy": [
+          373,
+          235
+        ],
+        "candidate": [
+          373,
+          235
+        ],
+        "score": 78.71926,
+        "margin": 14.11908,
+        "support": 1.0,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        373,
+        235
+      ]
+    },
+    {
+      "frame": 76,
+      "edge": {
+        "xy": [
+          372,
+          238
+        ],
+        "candidate": [
+          372,
+          238
+        ],
+        "score": 73.22437,
+        "margin": 14.91679,
+        "support": 1.0,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        372,
+        238
+      ]
+    },
+    {
+      "frame": 77,
+      "edge": {
+        "xy": [
+          370,
+          242
+        ],
+        "candidate": [
+          370,
+          242
+        ],
+        "score": 69.41296,
+        "margin": 16.58469,
+        "support": 1.0,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        370,
+        242
+      ]
+    },
+    {
+      "frame": 78,
+      "edge": {
+        "xy": [
+          369,
+          246
+        ],
+        "candidate": [
+          369,
+          246
+        ],
+        "score": 66.30884,
+        "margin": 15.24685,
+        "support": 1.0,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        369,
+        246
+      ]
+    },
+    {
+      "frame": 79,
+      "edge": {
+        "xy": [
+          368,
+          249
+        ],
+        "candidate": [
+          368,
+          249
+        ],
+        "score": 55.42627,
+        "margin": 11.03603,
+        "support": 0.95455,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        368,
+        249
+      ]
+    },
+    {
+      "frame": 80,
+      "edge": {
+        "xy": [
+          367,
+          253
+        ],
+        "candidate": [
+          367,
+          253
+        ],
+        "score": 52.06715,
+        "margin": 13.08461,
+        "support": 1.0,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        253
+      ]
+    },
+    {
+      "frame": 81,
+      "edge": {
+        "xy": [
+          363,
+          253
+        ],
+        "candidate": [
+          363,
+          253
+        ],
+        "score": 44.92059,
+        "margin": 9.69323,
+        "support": 1.0,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        363,
+        253
+      ]
+    },
+    {
+      "frame": 82,
+      "edge": {
+        "xy": [
+          366,
+          247
+        ],
+        "candidate": [
+          366,
+          247
+        ],
+        "score": 30.47552,
+        "margin": 3.23608,
+        "support": 0.875,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        366,
+        247
+      ]
+    },
+    {
+      "frame": 83,
+      "edge": {
+        "xy": [
+          358,
+          256
+        ],
+        "candidate": [
+          358,
+          256
+        ],
+        "score": 41.65217,
+        "margin": 9.2024,
+        "support": 0.93548,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        358,
+        256
+      ]
+    },
+    {
+      "frame": 84,
+      "edge": {
+        "xy": [
+          351,
+          256
+        ],
+        "candidate": [
+          351,
+          256
+        ],
+        "score": 49.14315,
+        "margin": 8.76416,
+        "support": 0.94737,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        351,
+        256
+      ]
+    },
+    {
+      "frame": 85,
+      "edge": {
+        "xy": null,
+        "candidate": [
+          349,
+          258
+        ],
+        "score": 47.55463,
+        "margin": 0.4661,
+        "support": 1.0,
+        "reason": "weak_or_ambiguous"
+      },
+      "confirmed_xy": null
+    },
+    {
+      "frame": 86,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 62.17687,
+        "margin": 15.06998,
+        "support": 0.81818,
+        "reason": "accepted"
+      },
+      "confirmed_xy": null
+    },
+    {
+      "frame": 87,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 79.67986,
+        "margin": 36.76461,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 88,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 77.69726,
+        "margin": 32.26498,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 89,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 79.57282,
+        "margin": 35.80407,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 90,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 78.54999,
+        "margin": 36.34745,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 91,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 78.3851,
+        "margin": 30.31498,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 92,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 77.79122,
+        "margin": 33.06331,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 93,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 76.96318,
+        "margin": 32.95745,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 94,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 78.52568,
+        "margin": 33.89212,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 95,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 76.05659,
+        "margin": 33.83446,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 96,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 79.63438,
+        "margin": 37.93448,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 97,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 78.07721,
+        "margin": 29.10245,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 98,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 77.70458,
+        "margin": 30.62961,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 99,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 78.92185,
+        "margin": 30.73497,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 100,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 77.64174,
+        "margin": 30.42221,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 101,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 77.26415,
+        "margin": 31.76942,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 102,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 77.63935,
+        "margin": 30.04115,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 103,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 79.77665,
+        "margin": 33.08498,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 104,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 78.74648,
+        "margin": 32.54581,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 105,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 76.47546,
+        "margin": 29.35678,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 106,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 80.65534,
+        "margin": 33.77444,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 107,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 78.76383,
+        "margin": 31.81742,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 108,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 80.32272,
+        "margin": 35.50472,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 109,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 78.22307,
+        "margin": 31.92909,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 110,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 78.43574,
+        "margin": 34.24784,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 111,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 79.53889,
+        "margin": 32.01307,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 112,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 79.62833,
+        "margin": 36.83558,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 113,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 76.76311,
+        "margin": 29.5821,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 114,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 78.13439,
+        "margin": 32.19713,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 115,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 77.90063,
+        "margin": 30.39688,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 116,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 79.19494,
+        "margin": 38.88331,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 117,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 73.9654,
+        "margin": 31.17315,
+        "support": 0.86364,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 118,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 79.64907,
+        "margin": 32.85082,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 119,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 77.9731,
+        "margin": 36.90306,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 120,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 78.67522,
+        "margin": 29.45678,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 121,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 78.30413,
+        "margin": 33.76068,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 122,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 79.34523,
+        "margin": 32.17226,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    },
+    {
+      "frame": 123,
+      "edge": {
+        "xy": [
+          367,
+          257
+        ],
+        "candidate": [
+          367,
+          257
+        ],
+        "score": 77.83786,
+        "margin": 28.65417,
+        "support": 0.90909,
+        "reason": "accepted"
+      },
+      "confirmed_xy": [
+        367,
+        257
+      ]
+    }
+  ]
+}
