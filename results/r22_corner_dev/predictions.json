@@ -1,0 +1,6150 @@
+{
+  "scope": "spent June RGB-only development, no independent blinding",
+  "rows": [
+    {
+      "frame": 0,
+      "elapsed_ms": 0,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "seed"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "seed"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 1.0,
+          "margin": 0.326744,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 1.0,
+          "margin": 0.432267,
+          "accepted": true
+        }
+      ]
+    },
+    {
+      "frame": 1,
+      "elapsed_ms": 34,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994431,
+          "margin": 0.437198,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994431,
+          "margin": 0.437198,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994412,
+          "margin": 0.320327,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999023,
+          "margin": 0.429729,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.023136,
+      "roi_mad": 2.171071
+    },
+    {
+      "frame": 2,
+      "elapsed_ms": 67,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994643,
+          "margin": 0.440224,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.995319,
+          "margin": 0.441988,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994732,
+          "margin": 0.321975,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999024,
+          "margin": 0.430454,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.026195,
+      "roi_mad": 2.146788
+    },
+    {
+      "frame": 3,
+      "elapsed_ms": 101,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.993651,
+          "margin": 0.439722,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.996468,
+          "margin": 0.448674,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993914,
+          "margin": 0.313831,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998793,
+          "margin": 0.429687,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.020079,
+      "roi_mad": 2.139939
+    },
+    {
+      "frame": 4,
+      "elapsed_ms": 134,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994361,
+          "margin": 0.44708,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.99338,
+          "margin": 0.452436,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994551,
+          "margin": 0.318046,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99911,
+          "margin": 0.42785,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.018066,
+      "roi_mad": 2.166781
+    },
+    {
+      "frame": 5,
+      "elapsed_ms": 168,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.988749,
+          "margin": 0.41263,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.989103,
+          "margin": 0.417676,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99477,
+          "margin": 0.322903,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999012,
+          "margin": 0.430557,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.079407,
+      "roi_mad": 2.219852
+    },
+    {
+      "frame": 6,
+      "elapsed_ms": 201,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994341,
+          "margin": 0.428532,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.991772,
+          "margin": 0.407304,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994904,
+          "margin": 0.317765,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999025,
+          "margin": 0.429791,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.074442,
+      "roi_mad": 2.216498
+    },
+    {
+      "frame": 7,
+      "elapsed_ms": 235,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.99295,
+          "margin": 0.427705,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.992621,
+          "margin": 0.420129,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994054,
+          "margin": 0.31064,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999108,
+          "margin": 0.430837,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.084447,
+      "roi_mad": 2.22002
+    },
+    {
+      "frame": 8,
+      "elapsed_ms": 268,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.992447,
+          "margin": 0.441658,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994522,
+          "margin": 0.443433,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.995078,
+          "margin": 0.321616,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999262,
+          "margin": 0.431742,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.02466,
+      "roi_mad": 2.152727
+    },
+    {
+      "frame": 9,
+      "elapsed_ms": 302,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994659,
+          "margin": 0.430579,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.991153,
+          "margin": 0.434882,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993682,
+          "margin": 0.319401,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998863,
+          "margin": 0.431718,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.032773,
+      "roi_mad": 2.173286
+    },
+    {
+      "frame": 10,
+      "elapsed_ms": 335,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994012,
+          "margin": 0.4373,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.995012,
+          "margin": 0.428279,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99326,
+          "margin": 0.313105,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998968,
+          "margin": 0.428835,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.034091,
+      "roi_mad": 2.193077
+    },
+    {
+      "frame": 11,
+      "elapsed_ms": 369,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.991072,
+          "margin": 0.422332,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.992353,
+          "margin": 0.421632,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.995175,
+          "margin": 0.321081,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998937,
+          "margin": 0.42979,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.105454,
+      "roi_mad": 2.245791
+    },
+    {
+      "frame": 12,
+      "elapsed_ms": 403,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.993848,
+          "margin": 0.443156,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.990408,
+          "margin": 0.418978,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.9943,
+          "margin": 0.320966,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999159,
+          "margin": 0.429253,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.102955,
+      "roi_mad": 2.252876
+    },
+    {
+      "frame": 13,
+      "elapsed_ms": 436,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.986478,
+          "margin": 0.400058,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.985615,
+          "margin": 0.394131,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99328,
+          "margin": 0.319572,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999128,
+          "margin": 0.433109,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.101696,
+      "roi_mad": 2.255394
+    },
+    {
+      "frame": 14,
+      "elapsed_ms": 470,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.99488,
+          "margin": 0.433906,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.987916,
+          "margin": 0.397356,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993524,
+          "margin": 0.31524,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999031,
+          "margin": 0.431693,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.032669,
+      "roi_mad": 2.158613
+    },
+    {
+      "frame": 15,
+      "elapsed_ms": 503,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.99578,
+          "margin": 0.452801,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994007,
+          "margin": 0.44912,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99467,
+          "margin": 0.319231,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998835,
+          "margin": 0.434247,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.035876,
+      "roi_mad": 2.168606
+    },
+    {
+      "frame": 16,
+      "elapsed_ms": 537,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994339,
+          "margin": 0.430861,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.993591,
+          "margin": 0.434975,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994816,
+          "margin": 0.320043,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999248,
+          "margin": 0.431322,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.117584,
+      "roi_mad": 2.275057
+    },
+    {
+      "frame": 17,
+      "elapsed_ms": 570,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.993567,
+          "margin": 0.429974,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.996197,
+          "margin": 0.428412,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.995228,
+          "margin": 0.318752,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998997,
+          "margin": 0.430486,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.118168,
+      "roi_mad": 2.257636
+    },
+    {
+      "frame": 18,
+      "elapsed_ms": 604,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.987726,
+          "margin": 0.408499,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.989471,
+          "margin": 0.405322,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993821,
+          "margin": 0.322153,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998917,
+          "margin": 0.431717,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.033345,
+      "roi_mad": 2.158943
+    },
+    {
+      "frame": 19,
+      "elapsed_ms": 637,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994607,
+          "margin": 0.432466,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.990107,
+          "margin": 0.406254,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992773,
+          "margin": 0.310447,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999134,
+          "margin": 0.430503,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.027574,
+      "roi_mad": 2.158451
+    },
+    {
+      "frame": 20,
+      "elapsed_ms": 670,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.995107,
+          "margin": 0.430318,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994979,
+          "margin": 0.430208,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994867,
+          "margin": 0.315529,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999007,
+          "margin": 0.43242,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.030364,
+      "roi_mad": 2.159703
+    },
+    {
+      "frame": 21,
+      "elapsed_ms": 704,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.993441,
+          "margin": 0.44351,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.993338,
+          "margin": 0.439532,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994458,
+          "margin": 0.316736,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998976,
+          "margin": 0.429525,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.031434,
+      "roi_mad": 2.183407
+    },
+    {
+      "frame": 22,
+      "elapsed_ms": 737,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.993905,
+          "margin": 0.448554,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994431,
+          "margin": 0.455621,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993373,
+          "margin": 0.318429,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998881,
+          "margin": 0.429662,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.024751,
+      "roi_mad": 2.158101
+    },
+    {
+      "frame": 23,
+      "elapsed_ms": 771,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.989226,
+          "margin": 0.414755,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.99219,
+          "margin": 0.421302,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993732,
+          "margin": 0.311389,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998932,
+          "margin": 0.431792,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.033335,
+      "roi_mad": 2.161879
+    },
+    {
+      "frame": 24,
+      "elapsed_ms": 804,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.993056,
+          "margin": 0.431895,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.988393,
+          "margin": 0.402444,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.995018,
+          "margin": 0.318672,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999136,
+          "margin": 0.429856,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.118308,
+      "roi_mad": 2.27369
+    },
+    {
+      "frame": 25,
+      "elapsed_ms": 838,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.993998,
+          "margin": 0.437009,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.993144,
+          "margin": 0.4409,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994467,
+          "margin": 0.317463,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998704,
+          "margin": 0.428165,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.105178,
+      "roi_mad": 2.254283
+    },
+    {
+      "frame": 26,
+      "elapsed_ms": 871,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.995056,
+          "margin": 0.435484,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.993347,
+          "margin": 0.438062,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994462,
+          "margin": 0.311879,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998944,
+          "margin": 0.432294,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.030516,
+      "roi_mad": 2.161313
+    },
+    {
+      "frame": 27,
+      "elapsed_ms": 905,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.993585,
+          "margin": 0.429021,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.991669,
+          "margin": 0.430091,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993971,
+          "margin": 0.319916,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999027,
+          "margin": 0.433464,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.029167,
+      "roi_mad": 2.160121
+    },
+    {
+      "frame": 28,
+      "elapsed_ms": 939,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.995125,
+          "margin": 0.43667,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.992894,
+          "margin": 0.425906,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994332,
+          "margin": 0.31707,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999126,
+          "margin": 0.430462,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.122669,
+      "roi_mad": 2.254525
+    },
+    {
+      "frame": 29,
+      "elapsed_ms": 972,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.995602,
+          "margin": 0.44412,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994065,
+          "margin": 0.44991,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992273,
+          "margin": 0.312034,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998969,
+          "margin": 0.431114,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.113754,
+      "roi_mad": 2.2853
+    },
+    {
+      "frame": 30,
+      "elapsed_ms": 1006,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.992775,
+          "margin": 0.435294,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.993331,
+          "margin": 0.439497,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994471,
+          "margin": 0.314808,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999053,
+          "margin": 0.431675,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.126722,
+      "roi_mad": 2.281239
+    },
+    {
+      "frame": 31,
+      "elapsed_ms": 1039,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994019,
+          "margin": 0.43195,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994768,
+          "margin": 0.436325,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.9938,
+          "margin": 0.32168,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99891,
+          "margin": 0.433084,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.077352,
+      "roi_mad": 2.162424
+    },
+    {
+      "frame": 32,
+      "elapsed_ms": 1073,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.996111,
+          "margin": 0.430189,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994085,
+          "margin": 0.439149,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994026,
+          "margin": 0.316648,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999095,
+          "margin": 0.430236,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.329058,
+      "roi_mad": 2.181461
+    },
+    {
+      "frame": 33,
+      "elapsed_ms": 1107,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.987945,
+          "margin": 0.403837,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.98855,
+          "margin": 0.414121,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992584,
+          "margin": 0.314536,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998995,
+          "margin": 0.429127,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.625638,
+      "roi_mad": 2.230781
+    },
+    {
+      "frame": 34,
+      "elapsed_ms": 1140,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.98917,
+          "margin": 0.420328,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994824,
+          "margin": 0.399427,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.995292,
+          "margin": 0.316319,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999091,
+          "margin": 0.427742,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.839962,
+      "roi_mad": 2.239549
+    },
+    {
+      "frame": 35,
+      "elapsed_ms": 1174,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.993062,
+          "margin": 0.432072,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.989358,
+          "margin": 0.409898,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.995,
+          "margin": 0.318114,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998992,
+          "margin": 0.432596,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.957248,
+      "roi_mad": 2.264707
+    },
+    {
+      "frame": 36,
+      "elapsed_ms": 1207,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.989626,
+          "margin": 0.41255,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.990092,
+          "margin": 0.417365,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994875,
+          "margin": 0.31615,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999069,
+          "margin": 0.431626,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.181913,
+      "roi_mad": 2.16404
+    },
+    {
+      "frame": 37,
+      "elapsed_ms": 1241,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994057,
+          "margin": 0.430579,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.992039,
+          "margin": 0.411063,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993685,
+          "margin": 0.317929,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99906,
+          "margin": 0.430329,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.454424,
+      "roi_mad": 2.147239
+    },
+    {
+      "frame": 38,
+      "elapsed_ms": 1274,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994884,
+          "margin": 0.441527,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994207,
+          "margin": 0.445199,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994273,
+          "margin": 0.317573,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999254,
+          "margin": 0.42998,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.79278,
+      "roi_mad": 2.295791
+    },
+    {
+      "frame": 39,
+      "elapsed_ms": 1308,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.995383,
+          "margin": 0.445752,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994842,
+          "margin": 0.447952,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993248,
+          "margin": 0.310736,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999162,
+          "margin": 0.430509,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.955618,
+      "roi_mad": 3.577091
+    },
+    {
+      "frame": 40,
+      "elapsed_ms": 1342,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.993956,
+          "margin": 0.445197,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994522,
+          "margin": 0.445343,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993668,
+          "margin": 0.318965,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999073,
+          "margin": 0.430348,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.094833,
+      "roi_mad": 5.073286
+    },
+    {
+      "frame": 41,
+      "elapsed_ms": 1375,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.992908,
+          "margin": 0.43083,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.992662,
+          "margin": 0.428358,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.9938,
+          "margin": 0.310432,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998883,
+          "margin": 0.433136,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.332147,
+      "roi_mad": 6.801367
+    },
+    {
+      "frame": 42,
+      "elapsed_ms": 1409,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.995219,
+          "margin": 0.439596,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994002,
+          "margin": 0.443467,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992841,
+          "margin": 0.318607,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.999048,
+          "margin": 0.430191,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.456029,
+      "roi_mad": 7.744653
+    },
+    {
+      "frame": 43,
+      "elapsed_ms": 1442,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.989405,
+          "margin": 0.416295,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.9894,
+          "margin": 0.411204,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992679,
+          "margin": 0.316226,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.995685,
+          "margin": 0.437853,
+          "accepted": true
+        }
+      ],
+      "full_mad": 14.163894,
+      "roi_mad": 17.969379
+    },
+    {
+      "frame": 44,
+      "elapsed_ms": 1475,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994606,
+          "margin": 0.437175,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.990411,
+          "margin": 0.414661,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992564,
+          "margin": 0.313513,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.997578,
+          "margin": 0.437622,
+          "accepted": true
+        }
+      ],
+      "full_mad": 8.987261,
+      "roi_mad": 13.704154
+    },
+    {
+      "frame": 45,
+      "elapsed_ms": 1509,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.995236,
+          "margin": 0.431041,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994713,
+          "margin": 0.42424,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.991955,
+          "margin": 0.315434,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998316,
+          "margin": 0.432258,
+          "accepted": true
+        }
+      ],
+      "full_mad": 6.574061,
+      "roi_mad": 11.236781
+    },
+    {
+      "frame": 46,
+      "elapsed_ms": 1543,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.995081,
+          "margin": 0.446473,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.99439,
+          "margin": 0.44474,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993772,
+          "margin": 0.315452,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998604,
+          "margin": 0.430378,
+          "accepted": true
+        }
+      ],
+      "full_mad": 5.749702,
+      "roi_mad": 10.016613
+    },
+    {
+      "frame": 47,
+      "elapsed_ms": 1576,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.992759,
+          "margin": 0.413186,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.992877,
+          "margin": 0.414753,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.991832,
+          "margin": 0.316818,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998822,
+          "margin": 0.433646,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.638956,
+      "roi_mad": 8.422667
+    },
+    {
+      "frame": 48,
+      "elapsed_ms": 1610,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.989238,
+          "margin": 0.423503,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.990472,
+          "margin": 0.40972,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.990396,
+          "margin": 0.305541,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998769,
+          "margin": 0.430471,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.583394,
+      "roi_mad": 7.846081
+    },
+    {
+      "frame": 49,
+      "elapsed_ms": 1643,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.989276,
+          "margin": 0.416406,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994733,
+          "margin": 0.408997,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.922915,
+          "margin": 0.237154,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998504,
+          "margin": 0.432247,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.13672,
+      "roi_mad": 6.796593
+    },
+    {
+      "frame": 50,
+      "elapsed_ms": 1676,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.988219,
+          "margin": 0.422851,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994666,
+          "margin": 0.414323,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            -1
+          ],
+          "ncc": 0.818761,
+          "margin": 0.169789,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998638,
+          "margin": 0.430431,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.760414,
+      "roi_mad": 5.976997
+    },
+    {
+      "frame": 51,
+      "elapsed_ms": 1709,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.994424,
+          "margin": 0.442046,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.989058,
+          "margin": 0.40913,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            -2
+          ],
+          "ncc": 0.727232,
+          "margin": 0.114093,
+          "accepted": false
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998781,
+          "margin": 0.432176,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.195057,
+      "roi_mad": 4.74091
+    },
+    {
+      "frame": 52,
+      "elapsed_ms": 1743,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.993802,
+          "margin": 0.44587,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.992896,
+          "margin": 0.438245,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            -2
+          ],
+          "ncc": 0.698872,
+          "margin": 0.070256,
+          "accepted": false
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998669,
+          "margin": 0.43386,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.043539,
+      "roi_mad": 4.634808
+    },
+    {
+      "frame": 53,
+      "elapsed_ms": 1777,
+      "methods": {
+        "fixed": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.935456,
+          "margin": 0.354478,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            438,
+            159
+          ],
+          "ncc": 0.949214,
+          "margin": 0.371271,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            -2
+          ],
+          "ncc": 0.756757,
+          "margin": 0.123161,
+          "accepted": false
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998609,
+          "margin": 0.43017,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.932277,
+      "roi_mad": 5.353078
+    },
+    {
+      "frame": 54,
+      "elapsed_ms": 1810,
+      "methods": {
+        "fixed": {
+          "xy": [
+            436,
+            159
+          ],
+          "ncc": 0.977078,
+          "margin": 0.38823,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            437,
+            159
+          ],
+          "ncc": 0.930835,
+          "margin": 0.33429,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.822462,
+          "margin": 0.148906,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998647,
+          "margin": 0.435217,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.17736,
+      "roi_mad": 6.561165
+    },
+    {
+      "frame": 55,
+      "elapsed_ms": 1844,
+      "methods": {
+        "fixed": {
+          "xy": [
+            434,
+            159
+          ],
+          "ncc": 0.927187,
+          "margin": 0.285021,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            435,
+            159
+          ],
+          "ncc": 0.970105,
+          "margin": 0.313841,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.905883,
+          "margin": 0.223761,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998707,
+          "margin": 0.434,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.459977,
+      "roi_mad": 7.377394
+    },
+    {
+      "frame": 56,
+      "elapsed_ms": 1877,
+      "methods": {
+        "fixed": {
+          "xy": [
+            432,
+            158
+          ],
+          "ncc": 0.916848,
+          "margin": 0.309424,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            432,
+            159
+          ],
+          "ncc": 0.932332,
+          "margin": 0.248466,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.97506,
+          "margin": 0.293086,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998575,
+          "margin": 0.431206,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.772627,
+      "roi_mad": 8.365447
+    },
+    {
+      "frame": 57,
+      "elapsed_ms": 1911,
+      "methods": {
+        "fixed": {
+          "xy": [
+            429,
+            157
+          ],
+          "ncc": 0.925554,
+          "margin": 0.319303,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            429,
+            159
+          ],
+          "ncc": 0.936808,
+          "margin": 0.276705,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.991172,
+          "margin": 0.304488,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998919,
+          "margin": 0.435938,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.009723,
+      "roi_mad": 9.195517
+    },
+    {
+      "frame": 58,
+      "elapsed_ms": 1944,
+      "methods": {
+        "fixed": {
+          "xy": [
+            426,
+            157
+          ],
+          "ncc": 0.963036,
+          "margin": 0.371648,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            426,
+            159
+          ],
+          "ncc": 0.94137,
+          "margin": 0.281061,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.990058,
+          "margin": 0.311365,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998547,
+          "margin": 0.432687,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.23405,
+      "roi_mad": 10.055549
+    },
+    {
+      "frame": 59,
+      "elapsed_ms": 1978,
+      "methods": {
+        "fixed": {
+          "xy": [
+            422,
+            157
+          ],
+          "ncc": 0.929068,
+          "margin": 0.302996,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            422,
+            159
+          ],
+          "ncc": 0.935486,
+          "margin": 0.260281,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992478,
+          "margin": 0.313994,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998534,
+          "margin": 0.43233,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.354555,
+      "roi_mad": 10.471649
+    },
+    {
+      "frame": 60,
+      "elapsed_ms": 2011,
+      "methods": {
+        "fixed": {
+          "xy": [
+            418,
+            157
+          ],
+          "ncc": 0.874218,
+          "margin": 0.205204,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            418,
+            159
+          ],
+          "ncc": 0.946131,
+          "margin": 0.209201,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992398,
+          "margin": 0.322156,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99873,
+          "margin": 0.437108,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.434034,
+      "roi_mad": 10.565482
+    },
+    {
+      "frame": 61,
+      "elapsed_ms": 2045,
+      "methods": {
+        "fixed": {
+          "xy": [
+            413,
+            156
+          ],
+          "ncc": 0.838479,
+          "margin": 0.195771,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            412,
+            159
+          ],
+          "ncc": 0.971211,
+          "margin": 0.199002,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.991571,
+          "margin": 0.323903,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998446,
+          "margin": 0.433605,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.420772,
+      "roi_mad": 10.391207
+    },
+    {
+      "frame": 62,
+      "elapsed_ms": 2078,
+      "methods": {
+        "fixed": {
+          "xy": [
+            406,
+            157
+          ],
+          "ncc": 0.79561,
+          "margin": 0.063068,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            406,
+            159
+          ],
+          "ncc": 0.978379,
+          "margin": 0.173598,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993171,
+          "margin": 0.311521,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99862,
+          "margin": 0.434746,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.452507,
+      "roi_mad": 10.722154
+    },
+    {
+      "frame": 63,
+      "elapsed_ms": 2112,
+      "methods": {
+        "fixed": {
+          "xy": [
+            400,
+            156
+          ],
+          "ncc": 0.793779,
+          "margin": 0.140626,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            400,
+            159
+          ],
+          "ncc": 0.95685,
+          "margin": 0.113029,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992871,
+          "margin": 0.316787,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99853,
+          "margin": 0.431641,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.49573,
+      "roi_mad": 11.554545
+    },
+    {
+      "frame": 64,
+      "elapsed_ms": 2145,
+      "methods": {
+        "fixed": {
+          "xy": [
+            392,
+            157
+          ],
+          "ncc": 0.744831,
+          "margin": 0.06732,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            392,
+            160
+          ],
+          "ncc": 0.964114,
+          "margin": 0.120512,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99197,
+          "margin": 0.320522,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998621,
+          "margin": 0.431408,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.530334,
+      "roi_mad": 12.103318
+    },
+    {
+      "frame": 65,
+      "elapsed_ms": 2179,
+      "methods": {
+        "fixed": {
+          "xy": [
+            386,
+            157
+          ],
+          "ncc": 0.7203,
+          "margin": 0.087615,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            384,
+            161
+          ],
+          "ncc": 0.966859,
+          "margin": 0.077405,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992506,
+          "margin": 0.316333,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998278,
+          "margin": 0.429625,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.504185,
+      "roi_mad": 12.176451
+    },
+    {
+      "frame": 66,
+      "elapsed_ms": 2212,
+      "methods": {
+        "fixed": {
+          "xy": [
+            378,
+            159
+          ],
+          "ncc": 0.718164,
+          "margin": 0.094079,
+          "reason": "accepted"
+        },
+        "adaptive": {
+          "xy": [
+            376,
+            163
+          ],
+          "ncc": 0.97902,
+          "margin": 0.08616,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99299,
+          "margin": 0.311885,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998648,
+          "margin": 0.435064,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.458817,
+      "roi_mad": 12.222566
+    },
+    {
+      "frame": 67,
+      "elapsed_ms": 2246,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "ncc": 0.68728,
+          "margin": 0.075188,
+          "reason": "weak_or_ambiguous"
+        },
+        "adaptive": {
+          "xy": [
+            369,
+            165
+          ],
+          "ncc": 0.969656,
+          "margin": 0.060654,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993327,
+          "margin": 0.316366,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99884,
+          "margin": 0.43348,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.436906,
+      "roi_mad": 12.266633
+    },
+    {
+      "frame": 68,
+      "elapsed_ms": 2280,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": [
+            363,
+            167
+          ],
+          "ncc": 0.972189,
+          "margin": 0.055003,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992302,
+          "margin": 0.316623,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998918,
+          "margin": 0.429503,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.395798,
+      "roi_mad": 12.074869
+    },
+    {
+      "frame": 69,
+      "elapsed_ms": 2313,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": [
+            357,
+            169
+          ],
+          "ncc": 0.974151,
+          "margin": 0.053596,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992546,
+          "margin": 0.317916,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99887,
+          "margin": 0.431383,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.536675,
+      "roi_mad": 12.075705
+    },
+    {
+      "frame": 70,
+      "elapsed_ms": 2347,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": [
+            351,
+            172
+          ],
+          "ncc": 0.974917,
+          "margin": 0.078572,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992265,
+          "margin": 0.315954,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998778,
+          "margin": 0.430486,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.322919,
+      "roi_mad": 11.599334
+    },
+    {
+      "frame": 71,
+      "elapsed_ms": 2380,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": [
+            345,
+            175
+          ],
+          "ncc": 0.954869,
+          "margin": 0.027335,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992043,
+          "margin": 0.312338,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998624,
+          "margin": 0.432666,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.313263,
+      "roi_mad": 11.507058
+    },
+    {
+      "frame": 72,
+      "elapsed_ms": 2414,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": [
+            339,
+            179
+          ],
+          "ncc": 0.98308,
+          "margin": 0.064528,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.991673,
+          "margin": 0.312531,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998676,
+          "margin": 0.433194,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.251534,
+      "roi_mad": 11.330834
+    },
+    {
+      "frame": 73,
+      "elapsed_ms": 2448,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": [
+            333,
+            183
+          ],
+          "ncc": 0.981902,
+          "margin": 0.073914,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992345,
+          "margin": 0.312485,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998636,
+          "margin": 0.43038,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.246377,
+      "roi_mad": 11.262383
+    },
+    {
+      "frame": 74,
+      "elapsed_ms": 2481,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": [
+            327,
+            188
+          ],
+          "ncc": 0.95082,
+          "margin": 0.040009,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993671,
+          "margin": 0.312649,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998711,
+          "margin": 0.432753,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.278875,
+      "roi_mad": 11.266404
+    },
+    {
+      "frame": 75,
+      "elapsed_ms": 2515,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": [
+            321,
+            193
+          ],
+          "ncc": 0.936036,
+          "margin": 0.028255,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.991224,
+          "margin": 0.310796,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998563,
+          "margin": 0.429978,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.437247,
+      "roi_mad": 11.220726
+    },
+    {
+      "frame": 76,
+      "elapsed_ms": 2548,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": [
+            315,
+            199
+          ],
+          "ncc": 0.958446,
+          "margin": 0.052453,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.991852,
+          "margin": 0.311746,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998738,
+          "margin": 0.430508,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.331735,
+      "roi_mad": 11.089045
+    },
+    {
+      "frame": 77,
+      "elapsed_ms": 2582,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": [
+            309,
+            207
+          ],
+          "ncc": 0.928165,
+          "margin": 0.052523,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.991802,
+          "margin": 0.30692,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998848,
+          "margin": 0.43193,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.290246,
+      "roi_mad": 10.580943
+    },
+    {
+      "frame": 78,
+      "elapsed_ms": 2615,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": [
+            303,
+            216
+          ],
+          "ncc": 0.908653,
+          "margin": 0.078806,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992057,
+          "margin": 0.321764,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998644,
+          "margin": 0.432367,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.177488,
+      "roi_mad": 9.652477
+    },
+    {
+      "frame": 79,
+      "elapsed_ms": 2649,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": [
+            299,
+            223
+          ],
+          "ncc": 0.896861,
+          "margin": 0.114709,
+          "back_error": 0.0,
+          "reason": "accepted"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.991815,
+          "margin": 0.310084,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998252,
+          "margin": 0.432423,
+          "accepted": true
+        }
+      ],
+      "full_mad": 4.129243,
+      "roi_mad": 8.616498
+    },
+    {
+      "frame": 80,
+      "elapsed_ms": 2682,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "ncc": 0.808983,
+          "margin": 0.060924,
+          "back_error": 2.828427,
+          "reason": "forward_backward"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992369,
+          "margin": 0.310139,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998512,
+          "margin": 0.43181,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.903362,
+      "roi_mad": 8.078714
+    },
+    {
+      "frame": 81,
+      "elapsed_ms": 2716,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.991372,
+          "margin": 0.312651,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998223,
+          "margin": 0.429474,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.758103,
+      "roi_mad": 7.644424
+    },
+    {
+      "frame": 82,
+      "elapsed_ms": 2749,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992697,
+          "margin": 0.315559,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998741,
+          "margin": 0.430334,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.688366,
+      "roi_mad": 7.419731
+    },
+    {
+      "frame": 83,
+      "elapsed_ms": 2783,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992503,
+          "margin": 0.319296,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998624,
+          "margin": 0.432579,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.560256,
+      "roi_mad": 6.511757
+    },
+    {
+      "frame": 84,
+      "elapsed_ms": 2816,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992601,
+          "margin": 0.315847,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998599,
+          "margin": 0.432949,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.395734,
+      "roi_mad": 6.238989
+    },
+    {
+      "frame": 85,
+      "elapsed_ms": 2850,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993169,
+          "margin": 0.311957,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998531,
+          "margin": 0.430412,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.304228,
+      "roi_mad": 5.535151
+    },
+    {
+      "frame": 86,
+      "elapsed_ms": 2883,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.991855,
+          "margin": 0.318406,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998649,
+          "margin": 0.431273,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.116167,
+      "roi_mad": 5.075919
+    },
+    {
+      "frame": 87,
+      "elapsed_ms": 2916,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992122,
+          "margin": 0.314644,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998705,
+          "margin": 0.430198,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.921364,
+      "roi_mad": 3.948289
+    },
+    {
+      "frame": 88,
+      "elapsed_ms": 2950,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992785,
+          "margin": 0.318771,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998385,
+          "margin": 0.42979,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.622939,
+      "roi_mad": 2.523623
+    },
+    {
+      "frame": 89,
+      "elapsed_ms": 2984,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.991135,
+          "margin": 0.315316,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998758,
+          "margin": 0.432856,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.408368,
+      "roi_mad": 2.268283
+    },
+    {
+      "frame": 90,
+      "elapsed_ms": 3017,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993244,
+          "margin": 0.315548,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998631,
+          "margin": 0.433026,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.268939,
+      "roi_mad": 2.019912
+    },
+    {
+      "frame": 91,
+      "elapsed_ms": 3050,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992233,
+          "margin": 0.310303,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998384,
+          "margin": 0.430839,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.228068,
+      "roi_mad": 2.087434
+    },
+    {
+      "frame": 92,
+      "elapsed_ms": 3084,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993288,
+          "margin": 0.319033,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998732,
+          "margin": 0.431335,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.17896,
+      "roi_mad": 2.190781
+    },
+    {
+      "frame": 93,
+      "elapsed_ms": 3117,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992187,
+          "margin": 0.30854,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998614,
+          "margin": 0.432573,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.095639,
+      "roi_mad": 2.013131
+    },
+    {
+      "frame": 94,
+      "elapsed_ms": 3151,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.991781,
+          "margin": 0.311681,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998819,
+          "margin": 0.429709,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.227951,
+      "roi_mad": 2.259064
+    },
+    {
+      "frame": 95,
+      "elapsed_ms": 3184,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993064,
+          "margin": 0.315572,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998452,
+          "margin": 0.4321,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.296858,
+      "roi_mad": 2.368276
+    },
+    {
+      "frame": 96,
+      "elapsed_ms": 3218,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993272,
+          "margin": 0.317789,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998931,
+          "margin": 0.432474,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.431807,
+      "roi_mad": 2.243987
+    },
+    {
+      "frame": 97,
+      "elapsed_ms": 3251,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993311,
+          "margin": 0.320721,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998711,
+          "margin": 0.430254,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.586561,
+      "roi_mad": 2.180512
+    },
+    {
+      "frame": 98,
+      "elapsed_ms": 3285,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99254,
+          "margin": 0.316224,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998837,
+          "margin": 0.431835,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.868227,
+      "roi_mad": 2.219529
+    },
+    {
+      "frame": 99,
+      "elapsed_ms": 3318,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992419,
+          "margin": 0.313084,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998834,
+          "margin": 0.430827,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.142159,
+      "roi_mad": 2.280916
+    },
+    {
+      "frame": 100,
+      "elapsed_ms": 3352,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993303,
+          "margin": 0.322487,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998339,
+          "margin": 0.430471,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.37084,
+      "roi_mad": 2.174902
+    },
+    {
+      "frame": 101,
+      "elapsed_ms": 3385,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992336,
+          "margin": 0.311399,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998806,
+          "margin": 0.430067,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.518162,
+      "roi_mad": 2.043582
+    },
+    {
+      "frame": 102,
+      "elapsed_ms": 3419,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.991653,
+          "margin": 0.31396,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998552,
+          "margin": 0.43293,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.631481,
+      "roi_mad": 2.011482
+    },
+    {
+      "frame": 103,
+      "elapsed_ms": 3452,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992804,
+          "margin": 0.30973,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998673,
+          "margin": 0.431125,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.691125,
+      "roi_mad": 2.002027
+    },
+    {
+      "frame": 104,
+      "elapsed_ms": 3486,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993155,
+          "margin": 0.317436,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998977,
+          "margin": 0.433328,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.745171,
+      "roi_mad": 2.031353
+    },
+    {
+      "frame": 105,
+      "elapsed_ms": 3519,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992645,
+          "margin": 0.313543,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998867,
+          "margin": 0.431069,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.734348,
+      "roi_mad": 1.981327
+    },
+    {
+      "frame": 106,
+      "elapsed_ms": 3553,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99399,
+          "margin": 0.319849,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998633,
+          "margin": 0.43281,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.930032,
+      "roi_mad": 2.366997
+    },
+    {
+      "frame": 107,
+      "elapsed_ms": 3586,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992269,
+          "margin": 0.310815,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998715,
+          "margin": 0.433024,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.629785,
+      "roi_mad": 2.238855
+    },
+    {
+      "frame": 108,
+      "elapsed_ms": 3620,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993043,
+          "margin": 0.307318,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998704,
+          "margin": 0.430254,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.438331,
+      "roi_mad": 2.323812
+    },
+    {
+      "frame": 109,
+      "elapsed_ms": 3653,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994298,
+          "margin": 0.318784,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998541,
+          "margin": 0.43362,
+          "accepted": true
+        }
+      ],
+      "full_mad": 3.060162,
+      "roi_mad": 2.227839
+    },
+    {
+      "frame": 110,
+      "elapsed_ms": 3687,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994215,
+          "margin": 0.317885,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998633,
+          "margin": 0.434798,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.824329,
+      "roi_mad": 2.336249
+    },
+    {
+      "frame": 111,
+      "elapsed_ms": 3720,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.992702,
+          "margin": 0.318467,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998901,
+          "margin": 0.43222,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.618039,
+      "roi_mad": 2.230303
+    },
+    {
+      "frame": 112,
+      "elapsed_ms": 3754,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993815,
+          "margin": 0.320375,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998782,
+          "margin": 0.432203,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.629914,
+      "roi_mad": 2.408061
+    },
+    {
+      "frame": 113,
+      "elapsed_ms": 3787,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994367,
+          "margin": 0.315592,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998682,
+          "margin": 0.433899,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.039701,
+      "roi_mad": 1.922491
+    },
+    {
+      "frame": 114,
+      "elapsed_ms": 3821,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994034,
+          "margin": 0.318467,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998486,
+          "margin": 0.431853,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.051618,
+      "roi_mad": 1.945515
+    },
+    {
+      "frame": 115,
+      "elapsed_ms": 3855,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993177,
+          "margin": 0.313742,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998602,
+          "margin": 0.432,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.046884,
+      "roi_mad": 1.949185
+    },
+    {
+      "frame": 116,
+      "elapsed_ms": 3888,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993971,
+          "margin": 0.316846,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998543,
+          "margin": 0.432214,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.051954,
+      "roi_mad": 1.950128
+    },
+    {
+      "frame": 117,
+      "elapsed_ms": 3922,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.9953,
+          "margin": 0.316279,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998534,
+          "margin": 0.431001,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.04173,
+      "roi_mad": 1.95237
+    },
+    {
+      "frame": 118,
+      "elapsed_ms": 3955,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994616,
+          "margin": 0.317943,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998328,
+          "margin": 0.436467,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.038292,
+      "roi_mad": 1.942647
+    },
+    {
+      "frame": 119,
+      "elapsed_ms": 3988,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994233,
+          "margin": 0.325864,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998609,
+          "margin": 0.433146,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.03437,
+      "roi_mad": 1.918465
+    },
+    {
+      "frame": 120,
+      "elapsed_ms": 4022,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993137,
+          "margin": 0.313651,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998735,
+          "margin": 0.433284,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.046452,
+      "roi_mad": 1.953165
+    },
+    {
+      "frame": 121,
+      "elapsed_ms": 4055,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.993633,
+          "margin": 0.317789,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.99879,
+          "margin": 0.434547,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.034059,
+      "roi_mad": 1.946633
+    },
+    {
+      "frame": 122,
+      "elapsed_ms": 4089,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.995325,
+          "margin": 0.322231,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998652,
+          "margin": 0.43292,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.037592,
+      "roi_mad": 1.944148
+    },
+    {
+      "frame": 123,
+      "elapsed_ms": 4122,
+      "methods": {
+        "fixed": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "adaptive": {
+          "xy": null,
+          "reason": "lost_no_reacquisition"
+        },
+        "static_seed": {
+          "xy": [
+            438,
+            159
+          ],
+          "reason": "constant"
+        }
+      },
+      "anchors": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.994456,
+          "margin": 0.323871,
+          "accepted": true
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "ncc": 0.998824,
+          "margin": 0.432482,
+          "accepted": true
+        }
+      ],
+      "full_mad": 2.036391,
+      "roi_mad": 1.938909
+    }
+  ]
+}
