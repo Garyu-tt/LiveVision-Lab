@@ -1,0 +1,90 @@
+{
+  "scope": "Approximate single-observer RGB annotations on spent June laptop07; no sensor truth. Native pixel coordinates of far free corner of lid, distinct from hand-side corner. Hand relation is descriptive; not a full visibility mask. Selected frames 0,11,...110,123 before tracker execution. Reference 0 is seed, not scored.",
+  "tolerance_px": 10,
+  "rows": [
+    {
+      "frame": 0,
+      "x": 438,
+      "y": 159,
+      "corner_visibility": "visible_approximate",
+      "hand": "clear"
+    },
+    {
+      "frame": 11,
+      "x": 438,
+      "y": 159,
+      "corner_visibility": "visible_approximate",
+      "hand": "clear"
+    },
+    {
+      "frame": 22,
+      "x": 438,
+      "y": 159,
+      "corner_visibility": "visible_approximate",
+      "hand": "clear"
+    },
+    {
+      "frame": 33,
+      "x": 438,
+      "y": 159,
+      "corner_visibility": "visible_approximate",
+      "hand": "clear"
+    },
+    {
+      "frame": 44,
+      "x": 438,
+      "y": 159,
+      "corner_visibility": "visible_approximate",
+      "hand": "approach"
+    },
+    {
+      "frame": 55,
+      "x": 435,
+      "y": 159,
+      "corner_visibility": "visible_approximate",
+      "hand": "hand_on_lid"
+    },
+    {
+      "frame": 66,
+      "x": 380,
+      "y": 160,
+      "corner_visibility": "visible_approximate",
+      "hand": "hand_on_lid"
+    },
+    {
+      "frame": 77,
+      "x": 318,
+      "y": 201,
+      "corner_visibility": "visible_approximate",
+      "hand": "hand_on_lid"
+    },
+    {
+      "frame": 88,
+      "x": 300,
+      "y": 250,
+      "corner_visibility": "visible_approximate",
+      "hand": "hand_near_lid"
+    },
+    {
+      "frame": 99,
+      "x": 300,
+      "y": 250,
+      "corner_visibility": "visible_approximate",
+      "hand": "hand_near_lid"
+    },
+    {
+      "frame": 110,
+      "x": 300,
+      "y": 250,
+      "corner_visibility": "visible_approximate",
+      "hand": "clear"
+    },
+    {
+      "frame": 123,
+      "x": 300,
+      "y": 250,
+      "corner_visibility": "visible_approximate",
+      "hand": "clear"
+    }
+  ]
+}
