@@ -1,0 +1,176 @@
+{
+  "scope": "retrospective oracle audit, not model predictions",
+  "checks_passed": 4,
+  "input_sha256": {
+    "predictions.json": "40fd24d18c5800a346f4f97145f218aa32e57336bf1fa47922c10e142b6d19ee",
+    "visual_reference.json": "a3e9547b7f392b5e1b3634df16914e81ac950e55e02ad06525d8b49ed8342912"
+  },
+  "n": 11,
+  "metrics": {
+    "candidate_error": {
+      "within_10px": 0,
+      "median_px": 63.82,
+      "max_px": 67.365
+    },
+    "radius_oracle_error": {
+      "within_10px": 4,
+      "median_px": 34.059,
+      "max_px": 62.801
+    },
+    "angle_oracle_error": {
+      "within_10px": 1,
+      "median_px": 56.045,
+      "max_px": 67.03
+    },
+    "full_grid_oracle_error": {
+      "within_10px": 11,
+      "median_px": 0.0,
+      "max_px": 0.0
+    }
+  },
+  "rows": [
+    {
+      "frame": 11,
+      "candidate_error": 60.90155991434045,
+      "radius_oracle_error": 34.058772731852805,
+      "angle_oracle_error": 56.04462507680822,
+      "full_grid_oracle_error": 0.0,
+      "compatible_angles": [
+        -95
+      ],
+      "compatible_radii": [
+        46
+      ]
+    },
+    {
+      "frame": 22,
+      "candidate_error": 60.90155991434045,
+      "radius_oracle_error": 34.058772731852805,
+      "angle_oracle_error": 56.04462507680822,
+      "full_grid_oracle_error": 0.0,
+      "compatible_angles": [
+        -95
+      ],
+      "compatible_radii": [
+        46
+      ]
+    },
+    {
+      "frame": 33,
+      "candidate_error": 60.03332407921454,
+      "radius_oracle_error": 34.058772731852805,
+      "angle_oracle_error": 55.08175741568164,
+      "full_grid_oracle_error": 0.0,
+      "compatible_angles": [
+        -95
+      ],
+      "compatible_radii": [
+        47
+      ]
+    },
+    {
+      "frame": 44,
+      "candidate_error": 60.03332407921454,
+      "radius_oracle_error": 34.058772731852805,
+      "angle_oracle_error": 55.08175741568164,
+      "full_grid_oracle_error": 0.0,
+      "compatible_angles": [
+        -95
+      ],
+      "compatible_radii": [
+        47
+      ]
+    },
+    {
+      "frame": 55,
+      "candidate_error": 60.63827174318213,
+      "radius_oracle_error": 59.481089431852205,
+      "angle_oracle_error": 9.219544457292887,
+      "full_grid_oracle_error": 0.0,
+      "compatible_angles": [
+        -113
+      ],
+      "compatible_radii": [
+        92
+      ]
+    },
+    {
+      "frame": 66,
+      "candidate_error": 63.8200595424354,
+      "radius_oracle_error": 62.80127387243033,
+      "angle_oracle_error": 19.924858845171276,
+      "full_grid_oracle_error": 0.0,
+      "compatible_angles": [
+        -146
+      ],
+      "compatible_radii": [
+        83
+      ]
+    },
+    {
+      "frame": 77,
+      "candidate_error": 66.21933252457322,
+      "radius_oracle_error": 19.313207915827967,
+      "angle_oracle_error": 64.4980619863884,
+      "full_grid_oracle_error": 0.0,
+      "compatible_angles": [
+        -159
+      ],
+      "compatible_radii": [
+        45
+      ]
+    },
+    {
+      "frame": 88,
+      "candidate_error": 67.36467917239716,
+      "radius_oracle_error": 6.0,
+      "angle_oracle_error": 67.02984409947557,
+      "full_grid_oracle_error": 0.0,
+      "compatible_angles": [
+        -179
+      ],
+      "compatible_radii": [
+        45
+      ]
+    },
+    {
+      "frame": 99,
+      "candidate_error": 67.36467917239716,
+      "radius_oracle_error": 6.0,
+      "angle_oracle_error": 67.02984409947557,
+      "full_grid_oracle_error": 0.0,
+      "compatible_angles": [
+        -179
+      ],
+      "compatible_radii": [
+        45
+      ]
+    },
+    {
+      "frame": 110,
+      "candidate_error": 67.36467917239716,
+      "radius_oracle_error": 6.0,
+      "angle_oracle_error": 67.02984409947557,
+      "full_grid_oracle_error": 0.0,
+      "compatible_angles": [
+        -179
+      ],
+      "compatible_radii": [
+        45
+      ]
+    },
+    {
+      "frame": 123,
+      "candidate_error": 67.36467917239716,
+      "radius_oracle_error": 6.0,
+      "angle_oracle_error": 67.02984409947557,
+      "full_grid_oracle_error": 0.0,
+      "compatible_angles": [
+        -179
+      ],
+      "compatible_radii": [
+        45
+      ]
+    }
+  ]
+}
