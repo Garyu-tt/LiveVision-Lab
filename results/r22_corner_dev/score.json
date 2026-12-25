@@ -1,0 +1,239 @@
+{
+  "scope": "approximate single-observer visual reference, not instrumented truth",
+  "n_scored": 11,
+  "tolerance_px": 10,
+  "methods": {
+    "static_seed": {
+      "correct": 5,
+      "wrong": 6,
+      "abstain": 0,
+      "detail": [
+        {
+          "frame": 11,
+          "hand": "clear",
+          "error_px": 0.0,
+          "status": "correct"
+        },
+        {
+          "frame": 22,
+          "hand": "clear",
+          "error_px": 0.0,
+          "status": "correct"
+        },
+        {
+          "frame": 33,
+          "hand": "clear",
+          "error_px": 0.0,
+          "status": "correct"
+        },
+        {
+          "frame": 44,
+          "hand": "approach",
+          "error_px": 0.0,
+          "status": "correct"
+        },
+        {
+          "frame": 55,
+          "hand": "hand_on_lid",
+          "error_px": 3.0,
+          "status": "correct"
+        },
+        {
+          "frame": 66,
+          "hand": "hand_on_lid",
+          "error_px": 58.009,
+          "status": "wrong"
+        },
+        {
+          "frame": 77,
+          "hand": "hand_on_lid",
+          "error_px": 127.138,
+          "status": "wrong"
+        },
+        {
+          "frame": 88,
+          "hand": "hand_near_lid",
+          "error_px": 165.303,
+          "status": "wrong"
+        },
+        {
+          "frame": 99,
+          "hand": "hand_near_lid",
+          "error_px": 165.303,
+          "status": "wrong"
+        },
+        {
+          "frame": 110,
+          "hand": "clear",
+          "error_px": 165.303,
+          "status": "wrong"
+        },
+        {
+          "frame": 123,
+          "hand": "clear",
+          "error_px": 165.303,
+          "status": "wrong"
+        }
+      ],
+      "accepted_all_frames": 124
+    },
+    "fixed": {
+      "correct": 6,
+      "wrong": 0,
+      "abstain": 5,
+      "detail": [
+        {
+          "frame": 11,
+          "hand": "clear",
+          "error_px": 0.0,
+          "status": "correct"
+        },
+        {
+          "frame": 22,
+          "hand": "clear",
+          "error_px": 0.0,
+          "status": "correct"
+        },
+        {
+          "frame": 33,
+          "hand": "clear",
+          "error_px": 0.0,
+          "status": "correct"
+        },
+        {
+          "frame": 44,
+          "hand": "approach",
+          "error_px": 0.0,
+          "status": "correct"
+        },
+        {
+          "frame": 55,
+          "hand": "hand_on_lid",
+          "error_px": 1.0,
+          "status": "correct"
+        },
+        {
+          "frame": 66,
+          "hand": "hand_on_lid",
+          "error_px": 2.236,
+          "status": "correct"
+        },
+        {
+          "frame": 77,
+          "hand": "hand_on_lid",
+          "error_px": null,
+          "status": "abstain"
+        },
+        {
+          "frame": 88,
+          "hand": "hand_near_lid",
+          "error_px": null,
+          "status": "abstain"
+        },
+        {
+          "frame": 99,
+          "hand": "hand_near_lid",
+          "error_px": null,
+          "status": "abstain"
+        },
+        {
+          "frame": 110,
+          "hand": "clear",
+          "error_px": null,
+          "status": "abstain"
+        },
+        {
+          "frame": 123,
+          "hand": "clear",
+          "error_px": null,
+          "status": "abstain"
+        }
+      ],
+      "accepted_all_frames": 67
+    },
+    "adaptive": {
+      "correct": 6,
+      "wrong": 1,
+      "abstain": 4,
+      "detail": [
+        {
+          "frame": 11,
+          "hand": "clear",
+          "error_px": 0.0,
+          "status": "correct"
+        },
+        {
+          "frame": 22,
+          "hand": "clear",
+          "error_px": 0.0,
+          "status": "correct"
+        },
+        {
+          "frame": 33,
+          "hand": "clear",
+          "error_px": 0.0,
+          "status": "correct"
+        },
+        {
+          "frame": 44,
+          "hand": "approach",
+          "error_px": 0.0,
+          "status": "correct"
+        },
+        {
+          "frame": 55,
+          "hand": "hand_on_lid",
+          "error_px": 0.0,
+          "status": "correct"
+        },
+        {
+          "frame": 66,
+          "hand": "hand_on_lid",
+          "error_px": 5.0,
+          "status": "correct"
+        },
+        {
+          "frame": 77,
+          "hand": "hand_on_lid",
+          "error_px": 10.817,
+          "status": "wrong"
+        },
+        {
+          "frame": 88,
+          "hand": "hand_near_lid",
+          "error_px": null,
+          "status": "abstain"
+        },
+        {
+          "frame": 99,
+          "hand": "hand_near_lid",
+          "error_px": null,
+          "status": "abstain"
+        },
+        {
+          "frame": 110,
+          "hand": "clear",
+          "error_px": null,
+          "status": "abstain"
+        },
+        {
+          "frame": 123,
+          "hand": "clear",
+          "error_px": null,
+          "status": "abstain"
+        }
+      ],
+      "accepted_all_frames": 80
+    }
+  },
+  "anchors": [
+    {
+      "accepted": 121,
+      "max_accepted_displacement_px": 1.0
+    },
+    {
+      "accepted": 124,
+      "max_accepted_displacement_px": 0.0
+    }
+  ]
+}
