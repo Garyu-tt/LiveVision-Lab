@@ -1,0 +1,64 @@
+{
+  "run": "R25",
+  "date": "2026-12-25",
+  "purpose": "external point-tracking dataset qualification",
+  "owner_host": {
+    "device": "DESKTOP-PUHG2PP",
+    "online": true,
+    "installed_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "working_tree_clean": true,
+    "worker_task": "Running",
+    "dashboard_task": "Running",
+    "worker_state": "waiting",
+    "active_job": null,
+    "heartbeat": "2026-12-25T19:16:13.930+00:00",
+    "sqlite_quick_check": "ok",
+    "inbox_items": 0,
+    "data_roots": ["iris"]
+  },
+  "candidates": [
+    {
+      "name": "RoboMoCap",
+      "license": "CC-BY-4.0",
+      "reported_size_tb": 5.21,
+      "participants": 14,
+      "reported_hours": "200+",
+      "modalities": ["head_cameras", "wrist_cameras", "external_video", "120Hz_optical_mocap", "object_markers", "object_geometry"],
+      "participant_heldout_split": true,
+      "decision": "defer_bounded_sample_acquisition",
+      "bytes_acquired": 0,
+      "use": "future cross-participant instrumented motion audit"
+    },
+    {
+      "name": "TAP-Vid-DAVIS",
+      "videos": 30,
+      "annotations_license": "CC-BY",
+      "source_video_license": "creator-specific; must verify per video",
+      "decision": "no_bulk_acquisition_until_source_license_review",
+      "use": "point visibility/reacquisition engineering only"
+    },
+    {
+      "name": "RoboTAP",
+      "videos": 265,
+      "videos_and_annotations_license": "CC-BY per official TAP repository",
+      "decision": "preferred bounded tracker qualification candidate",
+      "bytes_acquired": 0,
+      "use": "point identity, occlusion and reacquisition engineering only"
+    }
+  ],
+  "frozen_rules": [
+    "single query point per inference; no cross-query context",
+    "group splits by source video and session where available",
+    "wrong-identity reacquisition is an error",
+    "report visibility precision/recall, recovery delay, identity errors and abstention separately",
+    "do not use these tracking datasets as hidden-physical-state confirmation"
+  ],
+  "new_physical_sessions": 0,
+  "new_predictions": 0,
+  "human_comparison": false,
+  "chance_comparison": false,
+  "july_rbo_holdout_opened": false,
+  "iris_holdouts_reused": false,
+  "paid_spend_usd": 0,
+  "budget_usd": 300
+}
