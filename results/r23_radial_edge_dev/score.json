@@ -1,0 +1,324 @@
+{
+  "scope": "retrospective approximate single-observer references, not independent truth",
+  "n": 11,
+  "methods": {
+    "candidate": {
+      "correct": 0,
+      "wrong": 11,
+      "abstain": 0,
+      "detail": [
+        {
+          "frame": 11,
+          "xy": [
+            408,
+            212
+          ],
+          "error_px": 60.902,
+          "status": "wrong"
+        },
+        {
+          "frame": 22,
+          "xy": [
+            408,
+            212
+          ],
+          "error_px": 60.902,
+          "status": "wrong"
+        },
+        {
+          "frame": 33,
+          "xy": [
+            408,
+            211
+          ],
+          "error_px": 60.033,
+          "status": "wrong"
+        },
+        {
+          "frame": 44,
+          "xy": [
+            408,
+            211
+          ],
+          "error_px": 60.033,
+          "status": "wrong"
+        },
+        {
+          "frame": 55,
+          "xy": [
+            376,
+            173
+          ],
+          "error_px": 60.638,
+          "status": "wrong"
+        },
+        {
+          "frame": 66,
+          "xy": [
+            343,
+            212
+          ],
+          "error_px": 63.82,
+          "status": "wrong"
+        },
+        {
+          "frame": 77,
+          "xy": [
+            370,
+            242
+          ],
+          "error_px": 66.219,
+          "status": "wrong"
+        },
+        {
+          "frame": 88,
+          "xy": [
+            367,
+            257
+          ],
+          "error_px": 67.365,
+          "status": "wrong"
+        },
+        {
+          "frame": 99,
+          "xy": [
+            367,
+            257
+          ],
+          "error_px": 67.365,
+          "status": "wrong"
+        },
+        {
+          "frame": 110,
+          "xy": [
+            367,
+            257
+          ],
+          "error_px": 67.365,
+          "status": "wrong"
+        },
+        {
+          "frame": 123,
+          "xy": [
+            367,
+            257
+          ],
+          "error_px": 67.365,
+          "status": "wrong"
+        }
+      ]
+    },
+    "edge": {
+      "correct": 0,
+      "wrong": 11,
+      "abstain": 0,
+      "detail": [
+        {
+          "frame": 11,
+          "xy": [
+            408,
+            212
+          ],
+          "error_px": 60.902,
+          "status": "wrong"
+        },
+        {
+          "frame": 22,
+          "xy": [
+            408,
+            212
+          ],
+          "error_px": 60.902,
+          "status": "wrong"
+        },
+        {
+          "frame": 33,
+          "xy": [
+            408,
+            211
+          ],
+          "error_px": 60.033,
+          "status": "wrong"
+        },
+        {
+          "frame": 44,
+          "xy": [
+            408,
+            211
+          ],
+          "error_px": 60.033,
+          "status": "wrong"
+        },
+        {
+          "frame": 55,
+          "xy": [
+            376,
+            173
+          ],
+          "error_px": 60.638,
+          "status": "wrong"
+        },
+        {
+          "frame": 66,
+          "xy": [
+            343,
+            212
+          ],
+          "error_px": 63.82,
+          "status": "wrong"
+        },
+        {
+          "frame": 77,
+          "xy": [
+            370,
+            242
+          ],
+          "error_px": 66.219,
+          "status": "wrong"
+        },
+        {
+          "frame": 88,
+          "xy": [
+            367,
+            257
+          ],
+          "error_px": 67.365,
+          "status": "wrong"
+        },
+        {
+          "frame": 99,
+          "xy": [
+            367,
+            257
+          ],
+          "error_px": 67.365,
+          "status": "wrong"
+        },
+        {
+          "frame": 110,
+          "xy": [
+            367,
+            257
+          ],
+          "error_px": 67.365,
+          "status": "wrong"
+        },
+        {
+          "frame": 123,
+          "xy": [
+            367,
+            257
+          ],
+          "error_px": 67.365,
+          "status": "wrong"
+        }
+      ]
+    },
+    "confirmed": {
+      "correct": 0,
+      "wrong": 11,
+      "abstain": 0,
+      "detail": [
+        {
+          "frame": 11,
+          "xy": [
+            408,
+            212
+          ],
+          "error_px": 60.902,
+          "status": "wrong"
+        },
+        {
+          "frame": 22,
+          "xy": [
+            408,
+            212
+          ],
+          "error_px": 60.902,
+          "status": "wrong"
+        },
+        {
+          "frame": 33,
+          "xy": [
+            408,
+            211
+          ],
+          "error_px": 60.033,
+          "status": "wrong"
+        },
+        {
+          "frame": 44,
+          "xy": [
+            408,
+            211
+          ],
+          "error_px": 60.033,
+          "status": "wrong"
+        },
+        {
+          "frame": 55,
+          "xy": [
+            376,
+            173
+          ],
+          "error_px": 60.638,
+          "status": "wrong"
+        },
+        {
+          "frame": 66,
+          "xy": [
+            343,
+            212
+          ],
+          "error_px": 63.82,
+          "status": "wrong"
+        },
+        {
+          "frame": 77,
+          "xy": [
+            370,
+            242
+          ],
+          "error_px": 66.219,
+          "status": "wrong"
+        },
+        {
+          "frame": 88,
+          "xy": [
+            367,
+            257
+          ],
+          "error_px": 67.365,
+          "status": "wrong"
+        },
+        {
+          "frame": 99,
+          "xy": [
+            367,
+            257
+          ],
+          "error_px": 67.365,
+          "status": "wrong"
+        },
+        {
+          "frame": 110,
+          "xy": [
+            367,
+            257
+          ],
+          "error_px": 67.365,
+          "status": "wrong"
+        },
+        {
+          "frame": 123,
+          "xy": [
+            367,
+            257
+          ],
+          "error_px": 67.365,
+          "status": "wrong"
+        }
+      ]
+    }
+  }
+}
