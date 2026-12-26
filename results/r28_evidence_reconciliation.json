@@ -1,0 +1,51 @@
+{
+  "run": "R28",
+  "date": "2026-12-26",
+  "purpose": "evidence hierarchy reconciliation and official synchronized-source metadata access gate",
+  "repository": {
+    "installed_sha": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "live_main_sha": "b2b042765447af0a2500d67067eff1d393cb0b41",
+    "ahead_by": 109,
+    "behind_by": 0,
+    "local_origin_tracking_stale": true,
+    "automatic_pull": false
+  },
+  "owner_host": {
+    "online": true,
+    "worker_task": "Running",
+    "dashboard_task": "Running",
+    "sqlite_quick_check": "ok",
+    "jobs": {"completed": 2, "queued": 0, "running": 0, "failed": 0, "blocked": 0},
+    "worker_state": "waiting",
+    "active_job": null,
+    "heartbeat": "2026-12-26T13:16:44.621+00:00",
+    "inbox_items": 0
+  },
+  "mendeley_api": {
+    "endpoint": "https://api.data.mendeley.com/datasets/zn5mpn79v3?version=1",
+    "http_status": 401,
+    "www_authenticate": "Bearer invalid_token",
+    "oauth2_required_per_documentation": true,
+    "oai_pmh_documented_unauthenticated": true,
+    "manifest_verified": false,
+    "payload_downloaded_bytes": 0
+  },
+  "prior_evidence_reconciliation": {
+    "R10": {"correct": 153, "wrong": 58, "abstained": 59, "scope": "one physical pulley recording; image point references"},
+    "R12": {"n": 11, "correct": 10, "wrong": 0, "abstained": 1, "balanced_accuracy": 0.75, "majority_accuracy": 0.8181818182, "scope": "derived angle/time traces, public filename labels"},
+    "R13": {"n": 44, "correct": 43, "wrong": 0, "abstained": 1, "balanced_accuracy": 0.9375, "majority_accuracy": 0.8181818182, "scope": "rotary sensor CSV, public nominal labels, one apparatus family, positive bias"},
+    "R14": {"n": 44, "all_corrected_errors_lower": true, "median_abs_error_reduction_fraction": 0.7121, "scope": "mechanically expected finite-amplitude formula audit on same spent traces"},
+    "R16": {"valid_affine_accepted": 40, "invalid_fixtures_rejected": 280, "valid_median_max_timestamp_error_ms": 1.742931, "scope": "synthetic timing fixture only"}
+  },
+  "scientific_status": {
+    "new_physical_sessions": 0,
+    "new_frozen_predictions": 0,
+    "human_comparison": false,
+    "chance_comparison": false,
+    "iris_holdouts_reused": false,
+    "rbo_july_holdout_opened": false,
+    "lv_p01_confirmation": false
+  },
+  "paid_spend_usd": 0,
+  "budget_usd": 300
+}
