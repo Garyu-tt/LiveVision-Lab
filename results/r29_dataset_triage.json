@@ -1,0 +1,67 @@
+{
+  "run":"R29",
+  "date":"2026-12-26",
+  "purpose":"fresh public physical-dataset triage",
+  "owner_host":{
+    "online":true,
+    "worker_task":"Running",
+    "dashboard_task":"Running",
+    "sqlite_quick_check":"ok",
+    "jobs":{"completed":2,"queued":0,"running":0,"failed":0,"blocked":0},
+    "job_kinds":{"feature_extract":1,"synthetic_smoke":1},
+    "inbox_items":0,
+    "data_roots":["iris"],
+    "installed_sha":"5864035686e3efb0e8427bd5f100d6d058df0821",
+    "live_main_sha":"see current GitHub main",
+    "ahead_by":115,
+    "behind_by":0,
+    "deployment_updated":false
+  },
+  "candidates":{
+    "trifilar_pendulum_v6":{
+      "doi":"10.17632/zww548rfbn.6",
+      "published":"2026-07-08",
+      "license":"CC BY 4.0",
+      "video":true,
+      "analytical_moi_reference_described":true,
+      "repeated_measurements_described":true,
+      "imaging_configurations_described":true,
+      "file_manifest_verified":false,
+      "independent_session_count_verified":false,
+      "payload_downloaded_bytes":0,
+      "decision":"priority metadata qualification candidate for RGB period/MoI audit; not LV-P01 confirmation"
+    },
+    "energy_harvester_v3":{
+      "doi":"10.17632/y4cmrsdv9f.3",
+      "published":"2024-10-07",
+      "license":"CC BY 4.0",
+      "video_fps":240,
+      "synchronized_acquisition_described":true,
+      "angle_reference_derived_from_video":true,
+      "independent_angle_ground_truth":false,
+      "payload_downloaded_bytes":0,
+      "decision":"secondary timing/system-response candidate; not independent angle truth"
+    },
+    "double_pendulum_v2":{
+      "doi":"10.17632/z4hvxjgtbz.2",
+      "published":"2020-05-30",
+      "license":"CC BY 4.0",
+      "video_fps":1000,
+      "encoder_data_described":true,
+      "provenance_overlap_with_prior_myers_family":"possible; do not count as new independent apparatus",
+      "payload_downloaded_bytes":0,
+      "decision":"secondary candidate; provenance comparison required"
+    }
+  },
+  "scientific_status":{
+    "new_physical_sessions":0,
+    "new_frozen_predictions":0,
+    "human_comparison":false,
+    "chance_comparison":false,
+    "lv_p01_confirmation":false,
+    "iris_holdouts_reused":false,
+    "rbo_july_holdout_opened":false
+  },
+  "paid_spend_usd":0,
+  "budget_usd":300
+}
