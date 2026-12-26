@@ -1,0 +1,95 @@
+{
+  "run": "R26",
+  "date": "2026-12-26",
+  "purpose": "metadata-only acquisition feasibility audit of official RoboTAP archive",
+  "owner_host": {
+    "device": "DESKTOP-PUHG2PP",
+    "online": true,
+    "installed_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "working_tree_clean": true,
+    "worker_task": "Running",
+    "dashboard_task": "Running",
+    "sqlite_quick_check": "ok",
+    "job_counts": {
+      "queued": 0,
+      "running": 0,
+      "completed": 2,
+      "failed": 0,
+      "blocked": 0
+    },
+    "inbox_items": 0,
+    "data_roots": [
+      "iris"
+    ],
+    "active_job": null
+  },
+  "archive": {
+    "url": "https://storage.googleapis.com/dm-tapnet/robotap/robotap.zip",
+    "http_head_status": 200,
+    "content_length_bytes": 13558087507,
+    "zip64_members": 7,
+    "pickle_shards": 5,
+    "pickle_compressed_bytes": 13558085663,
+    "pickle_uncompressed_bytes": 38207133004,
+    "shards": [
+      {
+        "name": "robotap_split0.pkl",
+        "compressed_bytes": 1838970159,
+        "uncompressed_bytes": 6204610710
+      },
+      {
+        "name": "robotap_split1.pkl",
+        "compressed_bytes": 2344713857,
+        "uncompressed_bytes": 6835282828
+      },
+      {
+        "name": "robotap_split2.pkl",
+        "compressed_bytes": 2671723426,
+        "uncompressed_bytes": 7971820026
+      },
+      {
+        "name": "robotap_split3.pkl",
+        "compressed_bytes": 3504417686,
+        "uncompressed_bytes": 8625803948
+      },
+      {
+        "name": "robotap_split4.pkl",
+        "compressed_bytes": 3198260535,
+        "uncompressed_bytes": 8569614880
+      }
+    ],
+    "metadata_bytes_fetched": 66340,
+    "payload_bytes_downloaded": 0,
+    "extraction_or_unpickle": false,
+    "decision": "defer_bulk_acquisition; archive is evaluation-only and not needed for current LV-P01 confirmation"
+  },
+  "local": {
+    "available_disk_bytes": 185390530560,
+    "git_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "git_status": "clean",
+    "task_states": "both Running",
+    "sqlite_quick_check": "ok",
+    "job_counts": {
+      "completed": 2,
+      "queued": 0,
+      "running": 0,
+      "failed": 0,
+      "blocked": 0
+    },
+    "inbox_items": 0,
+    "data_roots": [
+      "iris"
+    ]
+  },
+  "scientific_status": {
+    "new_physical_sessions": 0,
+    "new_predictions": 0,
+    "human_comparison": false,
+    "chance_comparison": false,
+    "july_rbo_holdout_opened": false,
+    "iris_holdouts_reused": false,
+    "lv_p01_confirmatory_progress": false
+  },
+  "paid_spend_usd": 0,
+  "budget_usd": 300
+}
