@@ -15,7 +15,13 @@
     "worker_task": "Running",
     "dashboard_task": "Running",
     "sqlite_quick_check": "ok",
-    "jobs": {"completed": 2, "queued": 0, "running": 0, "failed": 0, "blocked": 0},
+    "jobs": {
+      "completed": 2,
+      "queued": 0,
+      "running": 0,
+      "failed": 0,
+      "blocked": 0
+    },
     "worker_state": "waiting",
     "active_job": null,
     "heartbeat": "2026-12-26T13:16:44.621+00:00",
@@ -28,14 +34,53 @@
     "oauth2_required_per_documentation": true,
     "oai_pmh_documented_unauthenticated": true,
     "manifest_verified": false,
-    "payload_downloaded_bytes": 0
+    "payload_downloaded_bytes": 0,
+    "oai_pmh_identify": {
+      "http_status": 200,
+      "protocol_version": "2.0",
+      "repository_name": "Mendeley Data",
+      "response_date": "2026-12-26T13:18:29Z",
+      "dataset_file_manifest_returned": false,
+      "bulk_harvest_started": false
+    }
   },
   "prior_evidence_reconciliation": {
-    "R10": {"correct": 153, "wrong": 58, "abstained": 59, "scope": "one physical pulley recording; image point references"},
-    "R12": {"n": 11, "correct": 10, "wrong": 0, "abstained": 1, "balanced_accuracy": 0.75, "majority_accuracy": 0.8181818182, "scope": "derived angle/time traces, public filename labels"},
-    "R13": {"n": 44, "correct": 43, "wrong": 0, "abstained": 1, "balanced_accuracy": 0.9375, "majority_accuracy": 0.8181818182, "scope": "rotary sensor CSV, public nominal labels, one apparatus family, positive bias"},
-    "R14": {"n": 44, "all_corrected_errors_lower": true, "median_abs_error_reduction_fraction": 0.7121, "scope": "mechanically expected finite-amplitude formula audit on same spent traces"},
-    "R16": {"valid_affine_accepted": 40, "invalid_fixtures_rejected": 280, "valid_median_max_timestamp_error_ms": 1.742931, "scope": "synthetic timing fixture only"}
+    "R10": {
+      "correct": 153,
+      "wrong": 58,
+      "abstained": 59,
+      "scope": "one physical pulley recording; image point references"
+    },
+    "R12": {
+      "n": 11,
+      "correct": 10,
+      "wrong": 0,
+      "abstained": 1,
+      "balanced_accuracy": 0.75,
+      "majority_accuracy": 0.8181818182,
+      "scope": "derived angle/time traces, public filename labels"
+    },
+    "R13": {
+      "n": 44,
+      "correct": 43,
+      "wrong": 0,
+      "abstained": 1,
+      "balanced_accuracy": 0.9375,
+      "majority_accuracy": 0.8181818182,
+      "scope": "rotary sensor CSV, public nominal labels, one apparatus family, positive bias"
+    },
+    "R14": {
+      "n": 44,
+      "all_corrected_errors_lower": true,
+      "median_abs_error_reduction_fraction": 0.7121,
+      "scope": "mechanically expected finite-amplitude formula audit on same spent traces"
+    },
+    "R16": {
+      "valid_affine_accepted": 40,
+      "invalid_fixtures_rejected": 280,
+      "valid_median_max_timestamp_error_ms": 1.742931,
+      "scope": "synthetic timing fixture only"
+    }
   },
   "scientific_status": {
     "new_physical_sessions": 0,
