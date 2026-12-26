@@ -58,7 +58,7 @@
         "uncompressed_bytes": 8569614880
       }
     ],
-    "metadata_bytes_fetched": 66340,
+    "metadata_bytes_fetched": 66342,
     "payload_bytes_downloaded": 0,
     "extraction_or_unpickle": false,
     "decision": "defer_bulk_acquisition; archive is evaluation-only and not needed for current LV-P01 confirmation"
