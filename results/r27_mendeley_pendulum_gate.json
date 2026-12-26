@@ -1,0 +1,79 @@
+{
+  "run": "R27",
+  "date": "2026-12-26",
+  "purpose": "public-source qualification for synchronized pendulum video/IMU cross-apparatus validation",
+  "source": {
+    "doi": "10.17632/zn5mpn79v3.1",
+    "version": 1,
+    "published": "2026-01-30",
+    "license": "CC BY 4.0",
+    "apparatus": "single-plane one-degree-of-freedom mechanical goniometer",
+    "sensors": 2,
+    "video": {
+      "camera": "Nikon Z50",
+      "resolution": "1920x1080",
+      "sampling_hz": 120
+    },
+    "groups": [
+      "Data_100Hz_0908_R",
+      "Data_200Hz_0908_R"
+    ]
+  },
+  "suitability": {
+    "rgb_to_angle_validation": true,
+    "clock_alignment_validation": true,
+    "hidden_length_lv_p01_confirmation": false,
+    "independent_session_generalization": false,
+    "human_comparison": false,
+    "reason": "Public description does not establish randomized concealed pendulum lengths, independent session count, repeated apparatus rebuilds, matched equilibrium, or blinded human responses."
+  },
+  "acquisition": {
+    "file_manifest_observed": false,
+    "per_file_sizes_observed": false,
+    "payload_bytes_downloaded": 0,
+    "extracted": false,
+    "labels_opened": false,
+    "decision": "defer until official per-file manifest/sizes and smallest complete paired unit are verified"
+  },
+  "owner_host": {
+    "device": "DESKTOP-PUHG2PP",
+    "online": true,
+    "installed_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "working_tree_clean": true,
+    "worker_task": "Running",
+    "dashboard_task": "Running",
+    "worker_state": "waiting",
+    "active_job": null,
+    "heartbeat": "2026-12-26T07:16:31.913+00:00",
+    "sqlite_quick_check": "ok",
+    "jobs": {
+      "queued": 0,
+      "running": 0,
+      "completed": 2,
+      "failed": 0,
+      "blocked": 0
+    },
+    "inbox_items": 0,
+    "data_roots": [
+      "iris"
+    ]
+  },
+  "deployment_drift": {
+    "installed_sha": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "public_sha": "d1c3db1efa786332112d24c736ca730c1b064632",
+    "ahead_by": 106,
+    "behind_by": 0,
+    "automatic_pull": false
+  },
+  "scientific_status": {
+    "new_physical_sessions": 0,
+    "new_predictions": 0,
+    "human_comparison": false,
+    "chance_comparison": false,
+    "july_rbo_holdout_opened": false,
+    "iris_holdouts_reused": false,
+    "lv_p01_confirmatory_progress": false
+  },
+  "paid_spend_usd": 0,
+  "budget_usd": 300
+}
