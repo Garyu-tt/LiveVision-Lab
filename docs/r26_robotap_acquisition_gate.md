@@ -22,7 +22,7 @@ The local reproducibility script is `scripts/r26_robotap_archive_audit.py`. It r
 - Total archive length: **13,558,087,507 bytes** (about 12.63 GiB).
 - ZIP64 directory: 7 members, including README and five pickle shards.
 - Five pickle shards: **13,558,085,663 compressed bytes** and **38,207,133,004 uncompressed bytes**.
-- Metadata transferred: 66,340 bytes across tail and directory requests.
+- Metadata transferred: 66,342 bytes across tail and directory requests.
 - Payload downloaded: **0 bytes**.
 
 | Shard | Compressed bytes | Uncompressed bytes |
