@@ -8,7 +8,9 @@
   "tests": {
     "defined": 5,
     "validated_by_independent_arithmetic_review": true,
-    "executed_on_owner_windows": false
+    "executed_on_owner_windows": true,
+    "execution_scope": "The published R31 script and test logic were copied to an isolated temporary directory on DESKTOP-PUHG2PP and executed with the existing project virtualenv; the installed project tree and services were not modified.",
+    "passed": 5
   },
   "sensitivities": {
     "video_moi": {
@@ -51,7 +53,8 @@
     "inbox_items": 0,
     "data_roots": [
       "iris"
-    ]
+    ],
+    "task_last_result_code": 267009
   },
   "mendeley": {
     "dataset_doi": "10.17632/zww548rfbn.6",
@@ -59,7 +62,8 @@
     "oai_identify_available": true,
     "oai_listrecords_date_scoped_match": false,
     "manifest_verified": false,
-    "payload_downloaded_bytes": 0
+    "payload_downloaded_bytes": 0,
+    "oai_listrecords": "date-scoped 2026-07-08 query returned no matching identifier; OAI Identify confirms endpoint only"
   },
   "science": {
     "new_physical_sessions": 0,
