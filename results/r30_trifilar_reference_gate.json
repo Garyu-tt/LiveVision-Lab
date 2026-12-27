@@ -1,0 +1,9 @@
+{
+  "run":"R30","date_utc":"2026-12-27","purpose":"trifilar independent-reference and uncertainty gate",
+  "source":{"doi":"10.17632/zww548rfbn.6","published":"2026-07-08","license":"CC BY 4.0","raw_video_described":true,"analytic_object_moi_described":true,"complete_trial_manifest_verified":false,"paired_video_reference_verified":false,"independent_session_count_verified":false,"payload_downloaded_bytes":0},
+  "method":{"video_derived_moi":"M*g*r^2*T_video^2/(4*pi^2*L)","analytic_reference_period":"2*pi*sqrt(I_analytic*L/(M*g*r^2))","eligible_reference":"CAD/geometry-derived MoI independent of evaluated video/tracker","excluded_references":["authors' video-derived period","authors' video-derived MoI","same-recording tracker output"],"session_unit":"physical rebuild/calibration/acquisition session"},
+  "engineering":{"script":"scripts/r30_trifilar_reference.py","tests":"tests/test_r30_trifilar_reference.py","tests_defined":3,"physical_data_used":false,"no_predictions_created":true},
+  "owner_host":{"online":true,"worker_task":"Running","dashboard_task":"Running","sqlite_quick_check":"ok","jobs":{"completed":2,"queued":0,"running":0,"failed":0,"blocked":0},"inbox_items":0,"data_roots":["iris"],"installed_sha":"5864035686e3efb0e8427bd5f100d6d058df0821","live_main_sha":"98c9567f9797343c34b18d2775b4f3f88d5adb6d","ahead_by":118,"behind_by":0,"deployment_updated":false},
+  "scientific_status":{"new_physical_sessions":0,"new_frozen_predictions":0,"human_comparison":false,"chance_comparison":false,"lv_p01_confirmation":false,"iris_holdouts_reused":false,"rbo_july_holdout_opened":false},
+  "paid_spend_usd":0,"budget_usd":300
+}
