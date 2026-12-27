@@ -27,7 +27,10 @@
     "worker": "Running",
     "dashboard": "Running",
     "inbox_items": 0,
-    "sqlite_check": "not verified; diagnostic quoting failed"
+    "sqlite_check": "ok",
+    "job_states": {
+      "completed": 2
+    }
   },
   "paid_spend_usd": 0,
   "budget_usd": 300
