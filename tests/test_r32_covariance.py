@@ -1,4 +1,5 @@
 import unittest
+import math
 from r32_covariance import propagate_covariance, object_moi_uncertainty
 
 class CovarianceTests(unittest.TestCase):
@@ -23,5 +24,4 @@ class CovarianceTests(unittest.TestCase):
         with self.assertRaises(ValueError): object_moi_uncertainty(1,1,1.1)
 
 if __name__=="__main__":
-    import math
     unittest.main()
