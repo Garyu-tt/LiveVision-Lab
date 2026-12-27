@@ -7,10 +7,10 @@
   "predictions_created": false,
   "tests": {
     "defined": 5,
-    "validated_by_independent_arithmetic_review": true,
+    "passed": 5,
+    "failed": 0,
     "executed_on_owner_windows": true,
-    "execution_scope": "The published R31 script and test logic were copied to an isolated temporary directory on DESKTOP-PUHG2PP and executed with the existing project virtualenv; the installed project tree and services were not modified.",
-    "passed": 5
+    "execution_scope": "Exact R31 script and test contents were copied via authorized file transfer to an isolated %TEMP% directory and run with the existing LiveVision-Lab .venv Python. The installed project tree, SQLite, worker and dashboard were not modified."
   },
   "sensitivities": {
     "video_moi": {
