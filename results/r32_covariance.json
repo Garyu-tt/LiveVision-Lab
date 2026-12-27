@@ -1,13 +1,34 @@
 {
-  "run":"R32",
-  "date_utc":"2026-12-27",
-  "purpose":"covariance-aware uncertainty propagation for object MoI subtraction",
-  "source_data_used":false,
-  "physical_data_used":false,
-  "predictions_created":false,
-  "tests":{"defined":6,"passed":6,"failed":0,"execution_pending":true},
-  "key_equation":"Var(I_object)=Var(I_total)+Var(I_platform)-2*Cov(I_total,I_platform)",
-  "limitations":["No dataset covariance values obtained","No physical sessions or frozen predictions","No human/chance comparison"],
-  "paid_spend_usd":0,
-  "budget_usd":300
+  "run": "R32",
+  "date_utc": "2026-12-27",
+  "purpose": "covariance-aware uncertainty propagation for object MoI subtraction",
+  "source_data_used": false,
+  "physical_data_used": false,
+  "predictions_created": false,
+  "tests": {
+    "defined": 6,
+    "passed": 6,
+    "failed": 0,
+    "executed_on_owner_windows": true,
+    "scope": "Exact source and test files copied to %TEMP%; existing project .venv Python; no installed project files modified.",
+    "initial_harness_failure": "NameError in test module because math import was guarded by __main__; fixed and rerun successfully."
+  },
+  "key_equation": "Var(I_object)=Var(I_total)+Var(I_platform)-2*Cov(I_total,I_platform)",
+  "limitations": [
+    "No dataset covariance values obtained",
+    "No physical sessions or frozen predictions",
+    "No human/chance comparison"
+  ],
+  "host": {
+    "online": true,
+    "installed_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "remote_main": "674ceb21c60575da683ba0b75795f247efffd655",
+    "remote_ahead": 130,
+    "worker": "Running",
+    "dashboard": "Running",
+    "inbox_items": 0,
+    "sqlite_check": "not verified; diagnostic quoting failed"
+  },
+  "paid_spend_usd": 0,
+  "budget_usd": 300
 }
