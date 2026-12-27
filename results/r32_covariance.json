@@ -1,0 +1,13 @@
+{
+  "run":"R32",
+  "date_utc":"2026-12-27",
+  "purpose":"covariance-aware uncertainty propagation for object MoI subtraction",
+  "source_data_used":false,
+  "physical_data_used":false,
+  "predictions_created":false,
+  "tests":{"defined":6,"passed":6,"failed":0,"execution_pending":true},
+  "key_equation":"Var(I_object)=Var(I_total)+Var(I_platform)-2*Cov(I_total,I_platform)",
+  "limitations":["No dataset covariance values obtained","No physical sessions or frozen predictions","No human/chance comparison"],
+  "paid_spend_usd":0,
+  "budget_usd":300
+}
