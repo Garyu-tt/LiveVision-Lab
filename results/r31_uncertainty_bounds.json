@@ -1,0 +1,75 @@
+{
+  "run": "R31",
+  "date_utc": "2026-12-27",
+  "purpose": "conservative uncertainty propagation correction",
+  "source_data_used": false,
+  "physical_data_used": false,
+  "predictions_created": false,
+  "tests": {
+    "defined": 5,
+    "validated_by_independent_arithmetic_review": true,
+    "executed_on_owner_windows": false
+  },
+  "sensitivities": {
+    "video_moi": {
+      "mass": 1,
+      "gravity": 1,
+      "radius": 2,
+      "length": -1,
+      "period": 2
+    },
+    "analytic_period": {
+      "moi": 0.5,
+      "length": 0.5,
+      "mass": -0.5,
+      "gravity": -0.5,
+      "radius": -1
+    }
+  },
+  "methods": [
+    "independent RSS conditional on mutually independent inputs",
+    "conservative linear first-order bound when covariance is unknown"
+  ],
+  "limitations": [
+    "No full covariance-matrix propagation",
+    "No physical dataset qualification",
+    "No new physical sessions or human/chance comparison"
+  ],
+  "host": {
+    "online": true,
+    "installed_sha": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "worker_task": "Running",
+    "dashboard_task": "Running",
+    "sqlite_quick_check": "ok",
+    "jobs": {
+      "completed": 2,
+      "queued": 0,
+      "running": 0,
+      "failed": 0,
+      "blocked": 0
+    },
+    "inbox_items": 0,
+    "data_roots": [
+      "iris"
+    ]
+  },
+  "mendeley": {
+    "dataset_doi": "10.17632/zww548rfbn.6",
+    "public_api_files_endpoint_http": 401,
+    "oai_identify_available": true,
+    "oai_listrecords_date_scoped_match": false,
+    "manifest_verified": false,
+    "payload_downloaded_bytes": 0
+  },
+  "science": {
+    "new_physical_sessions": 0,
+    "new_frozen_predictions": 0,
+    "human_comparison": false,
+    "chance_comparison": false,
+    "lv_p01_confirmation": false,
+    "iris_holdouts_reused": false,
+    "rbo_july_holdout_opened": false
+  },
+  "paid_spend_usd": 0,
+  "budget_usd": 300
+}
