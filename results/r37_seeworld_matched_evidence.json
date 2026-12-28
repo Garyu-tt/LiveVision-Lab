@@ -1,0 +1,59 @@
+{
+  "run": "R37",
+  "date_utc": "2026-12-28",
+  "purpose": "matched-evidence diagnostic design audit based on SeeWorld",
+  "source": {
+    "title": "SeeWorld: From Solving Physics to Seeing Physics",
+    "arxiv": "2612.14728v1",
+    "submitted": "2026-12-09",
+    "reported_triplets": 551,
+    "questions": 1653,
+    "paired_scenes": 57,
+    "videos": 114,
+    "levels": ["paper", "simulated_video", "real_world_video"]
+  },
+  "decision": "adopt diagnostic structure only; do not import scores or test data",
+  "lv_p01_layers": [
+    {"id":"S0","name":"symbolic_calculation_control","counts_toward_h1":false},
+    {"id":"S1","name":"synthetic_video_diagnostic","counts_toward_h1":false},
+    {"id":"S2","name":"real_video_primary","counts_toward_h1":true},
+    {"id":"S3","name":"measurement_oracle_ablation","counts_toward_h1":false}
+  ],
+  "failure_attribution": {
+    "primary_stage_rule": "assign earliest supported failure stage only",
+    "stages": ["visual_localization_or_timing","event_or_cycle_selection","physical_model_mismatch","numerical_or_calibration_conversion","answer_format_or_abstention"],
+    "automated_llm_judge_is_ground_truth": false
+  },
+  "protocol_changes": false,
+  "predictions_created": false,
+  "physical_data_used": false,
+  "human_data_used": false,
+  "test_media_accessed": false,
+  "worker_job_enqueued": false,
+  "paid_spend_usd": 0,
+  "budget_usd": 300,
+  "scientific_status": {
+    "new_physical_sessions": 0,
+    "new_frozen_predictions": 0,
+    "human_comparison": false,
+    "chance_comparison": false,
+    "iris_holdouts_reused": false,
+    "rbo_july_holdout_opened": false
+  },
+  "host_audit": {
+    "device_online": true,
+    "installed_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "public_main": "9266a93eecf98a0798d9279f0ee0b34c138e87ce",
+    "behind_commits": 154,
+    "ahead_commits": 0,
+    "working_tree_clean": true,
+    "sqlite_quick_check": "ok",
+    "jobs_by_state": {"completed": 2},
+    "reports": 13,
+    "hypotheses": 3,
+    "datasets": 1,
+    "inbox_count": 0,
+    "worker_task": "Running",
+    "dashboard_task": "Running"
+  }
+}
