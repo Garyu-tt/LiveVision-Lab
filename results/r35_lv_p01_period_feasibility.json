@@ -1,0 +1,101 @@
+{
+  "run": "R35",
+  "date_utc": "2026-12-28",
+  "purpose": "analytic feasibility check for proposed LV-P01 period signal",
+  "model": "exact finite-amplitude ideal simple pendulum; complete elliptic integral via AGM",
+  "assumptions": {
+    "lengths_m": [
+      0.2,
+      0.4
+    ],
+    "horizontal_displacements_m": [
+      0.02,
+      0.03
+    ],
+    "g_m_s2": 9.80665,
+    "analysis_window_s": 6,
+    "fps": 30,
+    "point_bob": true,
+    "rigid_pivot": true,
+    "planar": true,
+    "no_damping": true
+  },
+  "rows": [
+    {
+      "length_m": 0.2,
+      "displacement_m": 0.02,
+      "theta_deg": 5.739170477266786,
+      "period_s": 0.8978565252917701,
+      "cycles_in_capture": 6.682582162055594,
+      "samples_per_period": 26.935695758753102
+    },
+    {
+      "length_m": 0.2,
+      "displacement_m": 0.03,
+      "theta_deg": 8.626926558678639,
+      "period_s": 0.8985665654728702,
+      "cycles_in_capture": 6.677301638574214,
+      "samples_per_period": 26.956996964186104
+    },
+    {
+      "length_m": 0.4,
+      "displacement_m": 0.02,
+      "theta_deg": 2.865983982598862,
+      "period_s": 1.2691631262506908,
+      "cycles_in_capture": 4.727524678190858,
+      "samples_per_period": 38.07489378752072
+    },
+    {
+      "length_m": 0.4,
+      "displacement_m": 0.03,
+      "theta_deg": 4.301222304670365,
+      "period_s": 1.2694117603669184,
+      "cycles_in_capture": 4.726598718658258,
+      "samples_per_period": 38.08235281100755
+    }
+  ],
+  "short_period_range_s": [
+    0.8978565252917701,
+    0.8985665654728702
+  ],
+  "long_period_range_s": [
+    1.2691631262506908,
+    1.2694117603669184
+  ],
+  "minimum_period_gap_s": 0.37059656077782066,
+  "minimum_cycles_in_capture": 4.726598718190858,
+  "tests": {
+    "defined": 6,
+    "passed": 6,
+    "failed": 0,
+    "host": "DESKTOP-PUHG2PP",
+    "python": "existing project .venv",
+    "location": "%TEMP% isolated copy"
+  },
+  "physical_data_used": false,
+  "predictions_created": false,
+  "protocol_changed": false,
+  "host_audit": {
+    "online": true,
+    "installed_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "working_tree_clean": true,
+    "sqlite_quick_check": "ok",
+    "jobs_by_state": {
+      "completed": 2
+    },
+    "inbox_count": 0,
+    "worker_task": "Running",
+    "dashboard_task": "Running",
+    "origin_ls_remote": "failed: github.com:443 unreachable"
+  },
+  "scientific_status": {
+    "new_physical_sessions": 0,
+    "new_frozen_predictions": 0,
+    "human_comparison": false,
+    "chance_comparison": false,
+    "iris_holdouts": "spent; not reused",
+    "rbo_july_holdout": "unopened"
+  },
+  "paid_spend_usd": 0,
+  "budget_usd": 300
+}
