@@ -1,0 +1,39 @@
+{
+  "run": "R34",
+  "date_utc": "2026-12-28",
+  "dataset": "PaulineLi/QuantiPhy-validation",
+  "pinned_revision": "9fd2487c163b4cdb25984a98f6ae7754d3c40f65",
+  "official_viewer_rows": 158,
+  "reported_search_index_rows": 159,
+  "unique_video_ids": 24,
+  "csv_page_size_kb": 44.1,
+  "ground_truth_column": "ground_truth_posterior",
+  "ground_truth_values_visible_during_public_viewer_audit": true,
+  "ground_truth_used_for_model_selection": false,
+  "ground_truth_copied_to_project": false,
+  "validation_status_for_this_project": "exposed_development_only",
+  "video_payload_downloaded": false,
+  "per_video_license_verified": false,
+  "physical_session_lineage_verified": false,
+  "inference_unit": "source_video_or_physical_session_not_QA_row",
+  "official_test_ground_truth_accessed": false,
+  "local_host": {
+    "online": true,
+    "installed_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "working_tree_clean": true,
+    "sqlite_quick_check": "ok",
+    "jobs_by_state": {
+      "completed": 2
+    },
+    "inbox_count": 0,
+    "worker_task": "Running",
+    "dashboard_task": "Running",
+    "last_task_result": 267009
+  },
+  "physical_sessions_new": 0,
+  "frozen_predictions_new": 0,
+  "human_comparison": false,
+  "chance_comparison": false,
+  "paid_spend_usd": 0,
+  "budget_usd": 300
+}
