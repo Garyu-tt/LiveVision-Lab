@@ -1,0 +1,11 @@
+{
+ "run":"R40","date_utc":"2026-12-29","purpose":"Deterministic temporal-control manifest utility qualification",
+ "host":{"device_online":true,"installed_head":"5864035686e3efb0e8427bd5f100d6d058df0821","origin_main":"9266a93eecf98a0798d9279f0ee0b34c138e87ce","behind_commits":154,"working_tree_clean":true,"sqlite_quick_check":"ok","jobs_by_state":{"completed":2},"reports":13,"hypotheses":3,"datasets":1,"inbox_files":0,"worker_state":"waiting","active_job":null,"heartbeat_utc":"2026-12-29T13:16:10.718Z","worker_task":"Running","dashboard_task":"Running"},
+ "implementation":{"files":["scripts/temporal_controls.py","tests/test_temporal_controls.py"],"tests_passed":9,"tests_total":9,"source_media_used":false,"model_inference":false,"predictions_created":false,"queue_mutated":false},
+ "controls":["ordered","final_frame_only","deterministically_shuffled"],
+ "leakage_guards":["model-visible manifest omits source timestamps, source indices, session ID, class labels and seed","sealed mapping preserves original frame/time alignment","same frame multiset across ordered and shuffled","final frame condition uses last eligible frame"],
+ "limitations":["utility-level validation only; no image decoding, resizing, codec, container timestamp validation or actual VLM adapter integration","operational access controls still required","shuffled-order effect is not proof of causal understanding"],
+ "retained_failures":["initial test invocation import-name mismatch","first test assertion searched disclosure prose rather than model-visible keys; corrected and rerun"],
+ "scientific_status":{"new_physical_sessions":0,"new_frozen_predictions":0,"human_comparison":false,"chance_comparison":false,"iris_holdouts_reused":false,"rbo_july_holdout_opened":false},
+ "paid_spend_usd":0,"budget_usd":300
+}
