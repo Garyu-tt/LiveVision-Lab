@@ -1,0 +1,43 @@
+{
+  "run":"R38",
+  "date_utc":"2026-12-29",
+  "purpose":"H2 estimand and participant/session dependence audit",
+  "protocol_changed":false,
+  "predictions_created":false,
+  "physical_data_accessed":false,
+  "human_data_accessed":false,
+  "main_finding":"R02 power simulation models one fixed paired binary human comparator, not the proposed panel of at least five repeated-measures observers.",
+  "recommended_h2_target":"Treat five observers as a fixed panel unless a larger participant sample and design-matched inference are preregistered.",
+  "dependence_structure":["physical session cluster","participant repeated-measures factor","trial pairing between AI and each observer"],
+  "inference_warning":"Five participant clusters are insufficient for routine asymptotic participant-cluster robust inference to a broad human population.",
+  "literature":[
+    {"name":"HumanPhys","arxiv":"2610.14679","date":"2026-10-10","use":"label provenance principles only","data_accessed":false},
+    {"name":"PhysVidBench","venue":"Findings of EMNLP 2026","date":"2026-10","use":"separate visual evidence extraction from downstream reasoning","data_accessed":false}
+  ],
+  "host":{
+    "device_online":true,
+    "installed_head":"5864035686e3efb0e8427bd5f100d6d058df0821",
+    "public_main":"9266a93eecf98a0798d9279f0ee0b34c138e87ce",
+    "behind_commits":154,
+    "working_tree_clean":true,
+    "sqlite_quick_check":"ok",
+    "jobs_by_state":{"completed":2},
+    "reports":13,
+    "hypotheses":3,
+    "datasets":1,
+    "inbox_count":0,
+    "worker_state":"waiting",
+    "active_job":null,
+    "worker_heartbeat":"2026-12-29T01:16:21.679+00:00",
+    "worker_task":"Running",
+    "dashboard_task":"Running",
+    "gpu":"NVIDIA GeForce RTX 3050 Laptop GPU",
+    "vram_mib":4096,
+    "free_vram_mib":3962,
+    "gpu_utilization_percent":0,
+    "visible_hf_cache":["models--Systran--faster-whisper-base"]
+  },
+  "scientific_status":{"new_physical_sessions":0,"new_frozen_predictions":0,"human_comparison":false,"chance_comparison":false,"iris_holdouts_reused":false,"rbo_july_holdout_opened":false},
+  "paid_spend_usd":0,
+  "budget_usd":300
+}
