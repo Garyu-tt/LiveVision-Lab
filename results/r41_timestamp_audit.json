@@ -1,0 +1,34 @@
+{
+  "run":"R41",
+  "date_utc":"2026-12-29",
+  "purpose":"Synthetic qualification of decoded presentation timestamp integrity preflight",
+  "host":{
+    "device_online":true,
+    "installed_head":"5864035686e3efb0e8427bd5f100d6d058df0821",
+    "origin_main":"9266a93eecf98a0798d9279f0ee0b34c138e87ce",
+    "behind_commits":154,
+    "working_tree_clean":true,
+    "sqlite_quick_check":"ok",
+    "jobs_by_state":{"completed":2},
+    "reports":13,"hypotheses":3,"datasets":1,"ledger":0,
+    "inbox_files":0,"worker_state":"waiting","active_job":null,
+    "pid":22288,"heartbeat_utc":"2026-12-29T19:16:03Z",
+    "worker_task":"Running","dashboard_task":"Running",
+    "ffprobe_available":true,"ffmpeg_available":true
+  },
+  "implementation":{
+    "files":["scripts/timestamp_audit.py","tests/test_timestamp_audit.py"],
+    "tests_passed":10,"tests_total":10,
+    "test_data":"synthetic timestamp fixtures only",
+    "source_media_opened":false,"model_inference":false,
+    "predictions_created":false,"queue_mutated":false
+  },
+  "checks":["rational time_base conversion","missing PTS rejection","duplicate PTS rejection","non-monotonic PTS rejection","single irregular interval detection","large gap detection","nominal versus median-PTS rate warning","multiple video stream rejection"],
+  "retained_failures":["initial median-absolute-deviation-only detector missed one isolated long interval; maximum relative interval deviation added","follow-up test initially expected the pre-revision cadence label; test expectation corrected"],
+  "scientific_status":{
+    "new_physical_sessions":0,"new_frozen_predictions":0,
+    "human_comparison":false,"chance_comparison":false,
+    "iris_holdouts_reused":false,"rbo_july_holdout_opened":false
+  },
+  "paid_spend_usd":0,"budget_usd":300
+}
