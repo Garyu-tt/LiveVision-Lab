@@ -1,0 +1,56 @@
+{
+  "run": "R42",
+  "date_utc": "2026-12-30",
+  "scope": "public-literature methodology audit; no benchmark payload or labels accessed",
+  "grip_v_human_baseline": {
+    "questions": 7720,
+    "clips": 772,
+    "annotators": 3,
+    "annotators_per_clip": 1,
+    "median_seconds_per_clip": 8.9,
+    "annotator_accuracy_percent": [
+      88.1,
+      88.8,
+      97
+    ],
+    "aggregate_human_accuracy_percent": 91.2,
+    "best_model_same_questions_percent": 61.1
+  },
+  "lv_p01_decision": "retain R38 fixed-panel versus population estimand distinction; no protocol or frozen commitment changes",
+  "host": {
+    "device_online": true,
+    "installed_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "working_tree_clean": true,
+    "worker_task": "Running",
+    "dashboard_task": "Running",
+    "sqlite_quick_check": "ok",
+    "jobs": {
+      "completed": 2,
+      "queued": 0,
+      "running": 0,
+      "failed": 0,
+      "blocked": 0
+    },
+    "inbox_files": 0,
+    "data_root": [
+      "iris"
+    ],
+    "heartbeat_utc": "2026-12-30T01:15:48.460+00:00",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "vram_total_mib": 4096,
+    "vram_free_mib": 3776,
+    "utilization_percent": 77,
+    "inference_started": false,
+    "reason": "GPU already substantially utilized"
+  },
+  "scientific_status": {
+    "new_physical_sessions": 0,
+    "new_frozen_predictions": 0,
+    "human_comparison": false,
+    "chance_comparison": false,
+    "iris_holdouts_reused": false,
+    "rbo_july_holdout_opened": false
+  },
+  "paid_spend_usd": 0,
+  "budget_usd": 300
+}
