@@ -1,0 +1,43 @@
+{
+  "run": "R45",
+  "date_utc": "2026-12-30",
+  "status": "design_only",
+  "new_physical_recordings": 0,
+  "camera_calibrations": 0,
+  "model_inferences": 0,
+  "frozen_predictions": 0,
+  "human_observations": 0,
+  "chance_comparisons": 0,
+  "lv_p01_protocol_changed": false,
+  "ir is_holdout_reused": false,
+  "rbo_holdout_opened": false,
+  "paid_spend_usd": 0,
+  "budget_usd": 300,
+  "qualification_status": "UNKNOWN until independently calibrated optical reference is recorded and evaluated",
+  "decisions": [
+    "PTS audit remains container/decoder integrity only",
+    "Require traceable independent optical time reference for camera qualification",
+    "Estimate offset and drift on an initial segment; evaluate on a held-back end segment without refitting",
+    "Assess rolling-shutter row dependence",
+    "Do not invent a numeric pass threshold; derive it from the frozen estimator uncertainty budget before acquisition"
+  ],
+  "host": {
+    "device": "DESKTOP-PUHG2PP",
+    "installed_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "public_main": "e2e170a22263bd172eab0e2e98d234bd51da5a98",
+    "behind_commits": 178,
+    "working_tree": "clean",
+    "sqlite_quick_check": "ok",
+    "jobs": {"completed": 2, "queued": 0, "running": 0, "failed": 0},
+    "worker_state": "waiting",
+    "active_job": null,
+    "inbox_items": 0,
+    "worker_task": "running",
+    "dashboard_task": "running"
+  },
+  "limitations": [
+    "No optical reference or physical camera was tested in this cycle",
+    "Host heartbeat is fresh but this run did not launch a worker job",
+    "R45 is metrology design, not empirical qualification"
+  ]
+}
