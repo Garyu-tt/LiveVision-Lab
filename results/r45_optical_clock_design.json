@@ -9,7 +9,7 @@
   "human_observations": 0,
   "chance_comparisons": 0,
   "lv_p01_protocol_changed": false,
-  "ir is_holdout_reused": false,
+  "iris_holdout_reused": false,
   "rbo_holdout_opened": false,
   "paid_spend_usd": 0,
   "budget_usd": 300,
