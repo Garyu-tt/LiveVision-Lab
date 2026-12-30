@@ -1,0 +1,49 @@
+{
+  "run": "R43",
+  "date_utc": "2026-12-30",
+  "scope": "conceptual physical-model audit; no video or labels accessed",
+  "literature": {
+    "title": "Which Way Does Time Flow? A Psychophysics-Grounded Evaluation for Vision-Language Models",
+    "venue": "LREC-COLING 2026",
+    "url": "https://aclanthology.org/2026.lrec-1.742/",
+    "relevance": "arrow-of-time tests are most diagnostic for physically irreversible processes"
+  },
+  "pendulum_analysis": {
+    "ideal_conservative_equation": "theta'' + (g/L) sin(theta) = 0",
+    "time_reversal_invariant": true,
+    "damped_equation": "theta'' + 2 beta theta' + (g/L) sin(theta) = 0",
+    "time_reversal_invariant_when_beta_positive": false,
+    "interpretation": "reverse playback of an ideal pendulum is physically valid; for a damped pendulum it produces apparent anti-damping, whose detectability depends on measured damping and observation conditions"
+  },
+  "decision": {
+    "keep_existing_ordered_final_shuffled_controls": true,
+    "reverse_playback_primary_negative_control": false,
+    "reverse_playback_future_use": "development-only diagnostic after independent damping measurement and frozen envelope criteria",
+    "lv_p01_protocol_changed": false
+  },
+  "scientific_status": {
+    "new_physical_sessions": 0,
+    "new_frozen_predictions": 0,
+    "human_observations": 0,
+    "chance_comparison": false,
+    "confirmatory_result": false,
+    "iris_r01_holdouts_reused": false,
+    "rbo_july_holdout_opened": false
+  },
+  "host": {
+    "device_online": true,
+    "installed_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "working_tree_clean": true,
+    "behind_public_main": 172,
+    "ahead_of_public_main": 0,
+    "sqlite_quick_check": "ok",
+    "jobs_completed": 2,
+    "active_job": null,
+    "worker_state": "waiting",
+    "inbox_files": 0,
+    "worker_task": "Running",
+    "dashboard_task": "Running"
+  },
+  "paid_spend_usd": 0,
+  "budget_usd": 300
+}
