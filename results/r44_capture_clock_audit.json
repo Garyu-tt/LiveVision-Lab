@@ -1,0 +1,59 @@
+{
+  "run": "R44",
+  "date_utc": "2026-12-30",
+  "question": "Does higher nominal frame rate guarantee better pendulum period measurement, and does a clean PTS audit certify capture timing?",
+  "external_evidence": {
+    "arxiv_2609_16243": {
+      "pendulum_realisations": 8,
+      "nominal_fps": [120, 60, 30, 10],
+      "mean_g_m_s2": [9.9257, 9.9251, 9.9248, 9.9247],
+      "sd_g_m_s2": [0.0348, 0.0348, 0.0349, 0.0368],
+      "design": "same 120-fps source recordings uniformly decimated; original timestamps retained",
+      "interpretation": "descriptive small-study evidence; not an LV-P01 qualification"
+    },
+    "teeple_2009_doi_10.1016_j.gaitpost.2008.09.008": {
+      "finding": "nominal frame rate near 29.97 fps did not prevent frame-duplication artefacts in some camera systems",
+      "reported_rms_discrepancy_percent": {
+        "angular_position": [3, 5],
+        "angular_speed": [5, 15]
+      }
+    }
+  },
+  "decisions": [
+    "retain draft 720p/30-fps LV-P01 acquisition setting",
+    "treat R41 PTS audit as container/decoder integrity only",
+    "require independent capture-time reference or validated camera timing record before confirmatory acquisition",
+    "keep temporal downsampling derivatives paired to source trial/session",
+    "do not change protocol, endpoint, thresholds, or frozen predictions"
+  ],
+  "local_host": {
+    "online": true,
+    "installed_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "origin_main_after_fetch": "e2e170a22263bd172eab0e2e98d234bd51da5a98",
+    "behind": 178,
+    "ahead": 0,
+    "working_tree_clean": true,
+    "sqlite_quick_check": "ok",
+    "jobs": {"completed": 2, "other_states": 0},
+    "worker_state": "waiting",
+    "active_job": null,
+    "worker_pid": 22288,
+    "heartbeat_utc": "2026-12-30T13:15:58.282Z",
+    "worker_task": "Running",
+    "dashboard_task": "Running",
+    "inbox_files": 0,
+    "data_root": ["iris/"]
+  },
+  "research_evidence": {
+    "new_physical_sessions": 0,
+    "new_frozen_predictions": 0,
+    "human_observations": 0,
+    "chance_comparison": false,
+    "model_inference": false,
+    "source_media_accessed": false,
+    "iris_holdouts_reused": false,
+    "rbo_july_holdout_opened": false
+  },
+  "paid_spend_usd": 0,
+  "budget_usd": 300
+}
