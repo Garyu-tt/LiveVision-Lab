@@ -1,0 +1,74 @@
+{
+  "run": "R47",
+  "date": "2026-12-31",
+  "scope": "literature_and_analysis_design_only",
+  "physical_evidence": false,
+  "human_data_accessed": false,
+  "protocol_changed": false,
+  "frozen_predictions_changed": false,
+  "sources": [
+    {
+      "title": "Human-Level Accuracy, Non-Human Strategies: Revealing Model-Human Divergence in Video Physical Reasoning",
+      "url": "https://arxiv.org/abs/2609.22788",
+      "published": "2026-09-19",
+      "reported_model_accuracy": 0.732,
+      "reported_human_accuracy": 0.742,
+      "model_human_disagreement": 0.264,
+      "human_human_disagreement": 0.048,
+      "reported_model_human_kappa": 0.48,
+      "reported_human_human_kappa": 0.91
+    },
+    {
+      "title": "ViSTR-Bench: Can MLLMs Reason from Continuous Visual Cues in Dynamic Scenes?",
+      "url": "https://arxiv.org/abs/2607.20868",
+      "published": "2026-07-23",
+      "videos_questions": 1340,
+      "subtasks": 15
+    },
+    {
+      "title": "GRIP-V",
+      "url": "https://arxiv.org/abs/2611.38033",
+      "version": "v1"
+    }
+  ],
+  "decisions": [
+    "Retain R38 fixed-panel versus population estimand distinction.",
+    "Treat model-human disagreement and strategy fingerprints as secondary outcomes, not replacements for primary accuracy.",
+    "Do not infer latent strategy from an incorrect response alone.",
+    "Use session-aware uncertainty and preserve participant-by-session repeated measures.",
+    "No protocol or frozen commitment changed."
+  ],
+  "operational": {
+    "device": "DESKTOP-PUHG2PP",
+    "installed_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "live_main": "9eb95749f03b9cdf463713f41e4f97722b74adc2",
+    "behind": 189,
+    "ahead": 0,
+    "worker": "Running",
+    "dashboard": "Running",
+    "worker_state": "waiting",
+    "active_job": null,
+    "heartbeat": "2026-12-31T07:15:50.046Z",
+    "sqlite_quick_check": "ok",
+    "jobs": {
+      "completed": 2,
+      "queued": 0,
+      "running": 0,
+      "failed": 0,
+      "blocked": 0
+    },
+    "inbox_files": 0,
+    "data_roots": [
+      "iris"
+    ]
+  },
+  "limitations": [
+    "No new physical sessions",
+    "No frozen predictions",
+    "No human observations",
+    "No chance comparison",
+    "No confirmatory result"
+  ],
+  "paid_spend_usd": 0,
+  "budget_usd": 300
+}
