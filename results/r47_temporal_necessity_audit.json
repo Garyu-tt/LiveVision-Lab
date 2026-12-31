@@ -1,0 +1,27 @@
+{
+  "run": "R47",
+  "status": "design_only_literature_synthesis",
+  "source": {
+    "title": "Watch, Don't Glance: A Procedurally Generated Video Benchmark for Temporal Geometric and Physical Reasoning",
+    "arxiv": "2611.38033",
+    "published": "2026-11-24",
+    "reported_motion_flagged_questions_pct": 81.1,
+    "reported_final_frame_ablation_pp_for_three_of_five_models": [14, 15],
+    "reported_best_model_accuracy_pct": 55.6,
+    "reported_constant_answer_baseline_pct": 28.1
+  },
+  "lv_p01_implications": [
+    "paired full-sequence versus preregistered single-frame comparison",
+    "ordered versus frame-multiset-preserving shuffled sequence",
+    "metadata-only nuisance baseline",
+    "session-clustered uncertainty; variants are not independent trials"
+  ],
+  "physical_evidence": false,
+  "new_sessions": 0,
+  "frozen_predictions": 0,
+  "human_observations": 0,
+  "chance_comparison": false,
+  "protocol_changed": false,
+  "iris_holdouts_reused": false,
+  "paid_spend_usd": 0
+}
