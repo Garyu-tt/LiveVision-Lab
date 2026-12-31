@@ -1,0 +1,52 @@
+{
+  "run": "R46",
+  "date_utc": "2026-12-31",
+  "status": "analytic_design_only",
+  "physical_evidence": false,
+  "parameters": {
+    "gravity_m_s2": 9.81,
+    "length_boundary_m": 0.3,
+    "frequency_min_hz": 0.6,
+    "frequency_max_hz": 1.6,
+    "frequency_steps": 201,
+    "grid_spacing_hz": 0.005,
+    "analysis_window_s": 6
+  },
+  "rows": [
+    {
+      "length_m": 0.2,
+      "ideal_period_s": 0.8971402930932747,
+      "ideal_frequency_hz": 1.1146528672255622,
+      "cycles_in_6s": 6.687917203353374,
+      "media_time_scale_at_boundary": 0.8164965809277261,
+      "scale_change_percent_to_boundary": -18.350341907227385,
+      "grid_bins_to_boundary": 40.908522442920805
+    },
+    {
+      "length_m": 0.3,
+      "ideal_period_s": 1.0987679728847353,
+      "ideal_frequency_hz": 0.9101102550109582,
+      "cycles_in_6s": 5.4606615300657495,
+      "media_time_scale_at_boundary": 1,
+      "scale_change_percent_to_boundary": 0,
+      "grid_bins_to_boundary": 0
+    },
+    {
+      "length_m": 0.4,
+      "ideal_period_s": 1.2687479698438826,
+      "ideal_frequency_hz": 0.7881786010842236,
+      "cycles_in_6s": 4.729071606505341,
+      "media_time_scale_at_boundary": 1.1547005383792515,
+      "scale_change_percent_to_boundary": 15.470053837925146,
+      "grid_bins_to_boundary": 24.38633078534693
+    }
+  ],
+  "interpretation": "The nearest ideal class boundary is crossed by +15.47% media-time scale for the 40 cm case. This is not a permissible calibration error or a camera qualification threshold.",
+  "limitations": [
+    "Ideal small-angle undamped pendulum only",
+    "No camera, exposure, rolling-shutter or tracking measurement",
+    "No empirical timing acceptance threshold derived",
+    "No LV-P01 protocol change",
+    "No new physical or human data"
+  ]
+}
