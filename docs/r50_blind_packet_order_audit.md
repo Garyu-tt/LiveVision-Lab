@@ -9,7 +9,7 @@ The installed Windows checkout is at `5864035686e3efb0e8427bd5f100d6d058df0821`.
 
 ## Reproduction
 
-A read-only synthetic test imported the installed module and generated six disposable byte fixtures with labels `[0,0,0,1,1,1]`, all in the same split and with distinct trial/session/parent IDs. Calling the installed `blind_packet` produced private mapping label order `[0,0,0,1,1,1]`; the class-sorted ordering was preserved. No owner media, IRIS material, answer key, production manifest, or database row was read or modified by this test.
+A read-only synthetic test imported the installed module and generated six disposable byte fixtures with labels `[0,0,0,1,1,1]`, all in the same split and with distinct trial/session/parent IDs. Calling the installed `blind_packet` produced private mapping label order `[0,0,0,1,1,1]`; the class-correlated input ordering was preserved in the private mapping. This demonstrates that source order is not randomized; it does not by itself disclose y_true to a model that cannot see the private mapping or otherwise know the relationship between row position and class. Exploitability depends on additional knowledge or correlated side information. No owner media, IRIS material, answer key, production manifest, or database row was read or modified by this test.
 
 ## Upstream mitigation
 
