@@ -233,9 +233,10 @@ def blind_packet(manifest_path, destination, *, split="test", exploratory_sessio
             suffix = ".media"
         relative = "assets/" + opaque + suffix
         shutil.copyfile(row["resolved_path"], destination / relative)
-        public.append({"trial_id": opaque, "media_ref": relative, "sha256": row["sha256"]})
+        public.append({"trial_id": opaque, "media_ref": relative})
         private.append({"trial_id": opaque, "source_trial_id": row["trial_id"],
-                        "session_id": row["session_id"], "y_true": row.get("y_true")})
+                        "session_id": row["session_id"], "y_true": row.get("y_true"),
+                        "sha256": row["sha256"]})
     packet = {"schema_version": 1, "trials": public,
               "metadata_review_required": True,
               "notice": "Source names and truth removed from manifest; media bytes still require clue/metadata review."}
