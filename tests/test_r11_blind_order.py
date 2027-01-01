@@ -28,9 +28,10 @@ class BlindOrderTests(unittest.TestCase):
             mapping = result["private_mapping"]
             self.assertEqual([r["source_trial_id"] for r in mapping], [r["trial_id"] for r in reversed(rows)])
             self.assertEqual([r["trial_id"] for r in mapping], [r["trial_id"] for r in public["trials"]])
-            for item, original in zip(public["trials"], reversed(rows)):
-                self.assertEqual(set(item), {"trial_id", "media_ref", "sha256"})
-                self.assertEqual(sha256_file(root / "packet" / item["media_ref"]), original["sha256"])
+            for item, original, private_row in zip(public["trials"], reversed(rows), mapping):
+                self.assertEqual(set(item), {"trial_id", "media_ref"})
+                self.assertEqual(private_row["sha256"], original["sha256"])
+                self.assertEqual(sha256_file(root / "packet" / item["media_ref"]), private_row["sha256"])
             self.assertTrue(public["metadata_review_required"])
             self.assertEqual(sha256_file(result["packet_path"]), result["packet_sha256"])
 
