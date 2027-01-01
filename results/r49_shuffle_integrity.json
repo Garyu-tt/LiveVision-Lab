@@ -1,0 +1,40 @@
+{
+  "run": "R49",
+  "date": "2027-01-01",
+  "status": "synthetic_integrity_qualification",
+  "implementation": "scripts/r49_shuffle_integrity.py",
+  "test": {
+    "cases": 1020,
+    "n_range": [
+      2,
+      256
+    ],
+    "seeds_per_n": 4,
+    "repeated_frame_hashes": true,
+    "single_frame_guard": "PASS",
+    "result": "PASS",
+    "py_compile": "PASS"
+  },
+  "contract": {
+    "permutation": "seeded Fisher-Yates with rejection until derangement",
+    "source_pts": "discarded",
+    "output_timestamps": "new monotonic rational-rate slot timeline",
+    "frame_multiset": "exactly preserved"
+  },
+  "evidence": {
+    "physical_sessions": 0,
+    "frozen_predictions": 0,
+    "human_observations": 0,
+    "chance_comparison": false,
+    "confirmatory": false,
+    "iris_holdouts_reused": false
+  },
+  "operational": {
+    "existing_venv": true,
+    "packages_installed": 0,
+    "worker_job_enqueued": false,
+    "services_restarted": false,
+    "paid_spend_usd": 0,
+    "budget_usd": 300
+  }
+}
