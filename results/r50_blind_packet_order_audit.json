@@ -1,0 +1,46 @@
+{
+  "run": "R50",
+  "date": "2027-01-01",
+  "status": "confirmed_local_blind_packet_order_leakage",
+  "local_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+  "public_main_at_audit_start": "e9f3507f4bea8dc1cbf1b0257f049d5a0597050d",
+  "compare": {"public_ahead_by": 200, "local_ahead_by": 0, "changed_files": 300},
+  "tracked_tree_differences": ["CONTINUITY.md", "DATA_LICENSES.md", "livevision/dataset.py"],
+  "local_dataset_py": {"blind_packet_preserves_input_order": true, "secrets_random_shuffle_present": false},
+  "synthetic_reproduction": {
+    "n": 6,
+    "input_label_order": [0,0,0,1,1,1],
+    "output_private_mapping_label_order": [0,0,0,1,1,1],
+    "class_sorted_order_preserved": true,
+    "owner_media_accessed": false,
+    "production_data_modified": false
+  },
+  "public_mitigation": {
+    "file": "livevision/dataset.py",
+    "change": "import secrets; secrets.SystemRandom().shuffle(selected)",
+    "present_on_public_main": true,
+    "deployed_locally": false
+  },
+  "local_state": {
+    "sqlite_quick_check": "ok",
+    "jobs_total": 2,
+    "jobs_completed": 2,
+    "inbox_files": 0,
+    "worker_state": "waiting",
+    "active_job": null,
+    "worker_pid": 22288,
+    "worker_task": "running",
+    "dashboard_task": "running",
+    "untracked_local_file": "scripts/r49_shuffle_integrity.py"
+  },
+  "scientific_evidence": {
+    "new_physical_sessions": 0,
+    "new_frozen_predictions": 0,
+    "new_human_observations": 0,
+    "chance_comparison": false,
+    "confirmatory": false,
+    "iris_holdouts_reused": false,
+    "rbo_july_opened": false
+  },
+  "operations": {"services_restarted": false, "migration": false, "pull": false, "packages_installed": 0, "paid_spend_usd": 0, "budget_usd": 300}
+}
