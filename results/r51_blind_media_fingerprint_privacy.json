@@ -1,0 +1,68 @@
+{
+  "run": "R51",
+  "date": "2027-01-01",
+  "status": "isolated_candidate_pass",
+  "finding": "raw per-media SHA-256 in public blind packet permits exact candidate-source linkability",
+  "candidate": {
+    "branch": "research/r51-private-media-fingerprints",
+    "public_manifest_fields": [
+      "trial_id",
+      "media_ref"
+    ],
+    "private_mapping_fields": [
+      "trial_id",
+      "source_trial_id",
+      "session_id",
+      "y_true",
+      "sha256"
+    ]
+  },
+  "synthetic_test": {
+    "n": 6,
+    "reverse_order": true,
+    "copied_asset_hashes_verified": 6,
+    "public_media_hashes": 0,
+    "private_hashes_verified": 6,
+    "truth_mapping_preserved": true,
+    "packet_manifest_hash_verified": true,
+    "status": "PASS"
+  },
+  "limits": [
+    "not a complete blinding guarantee",
+    "visual and embedded metadata side channels remain",
+    "requires separate candidate branch review before merge"
+  ],
+  "local": {
+    "installed_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "sqlite_quick_check": "ok",
+    "jobs_total": 2,
+    "jobs_completed": 2,
+    "inbox_files": 0,
+    "worker_pid": 22288,
+    "worker_state": "waiting",
+    "active_job": null,
+    "worker_task": "running",
+    "dashboard_task": "running",
+    "preexisting_untracked": [
+      "scripts/r49_shuffle_integrity.py"
+    ]
+  },
+  "science": {
+    "new_physical_sessions": 0,
+    "new_frozen_predictions": 0,
+    "new_human_observations": 0,
+    "chance_comparison": false,
+    "confirmatory": false,
+    "iris_holdouts_reused": false,
+    "rbo_july_opened": false
+  },
+  "operations": {
+    "production_changed": false,
+    "services_restarted": false,
+    "migration": false,
+    "pull": false,
+    "packages_installed": 0,
+    "paid_spend_usd": 0,
+    "budget_usd": 300
+  }
+}
