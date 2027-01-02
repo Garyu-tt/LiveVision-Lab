@@ -1,0 +1,51 @@
+{
+  "run": "R53",
+  "date": "2027-01-02",
+  "status": "partial_engineering_gate_pass_custody_blocked",
+  "branch": "research/r51-private-media-fingerprints",
+  "code_commit": "714c90caffebd3d8a19533b5578eca7619e2b79b",
+  "tests": {
+    "r11_unit": {"passed": 1, "failed": 0},
+    "standalone_audit": {
+      "packets": 100,
+      "trials_per_packet": 20,
+      "opportunities": 2000,
+      "fixed_order_predictor_correct": 1022,
+      "accuracy": 0.511,
+      "unique_private_orders": 100,
+      "min_correct_per_packet": 4,
+      "max_correct_per_packet": 16,
+      "asset_hash_checks": "all_pass"
+    },
+    "initial_test_harness_error": "unittest was invoked with a filesystem path as a module name; direct script invocation passed"
+  },
+  "public_trial_fields": ["trial_id", "media_ref"],
+  "private_media_hash_verification": true,
+  "custody_acl_gate": "NOT_IMPLEMENTED",
+  "evaluator_identity_test": "NOT_RUN",
+  "deployment_allowed": false,
+  "scientific_evidence": {
+    "new_physical_sessions": 0,
+    "new_frozen_predictions": 0,
+    "new_human_observations": 0,
+    "chance_comparison": false,
+    "confirmatory": false,
+    "iris_holdouts_reused": false,
+    "rbo_july_opened": false
+  },
+  "operations": {
+    "installed_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "sqlite_quick_check": "ok",
+    "jobs": {"completed": 2, "other_states": 0},
+    "worker_pid": 22288,
+    "worker_state": "waiting",
+    "active_job": null,
+    "inbox_items": 0,
+    "worker_task": "running",
+    "dashboard_task": "running",
+    "project_modified": false,
+    "services_restarted": false,
+    "paid_spend_usd": 0,
+    "budget_usd": 300
+  }
+}
