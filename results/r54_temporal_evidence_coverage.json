@@ -1,0 +1,41 @@
+{
+  "run": "R54",
+  "date": "2027-01-02",
+  "status": "prospective_methodological_diagnostic_only",
+  "sources": [
+    {
+      "name": "TOC-Bench",
+      "url": "https://arxiv.org/abs/2605.09904",
+      "reported_best_model_accuracy": 0.471,
+      "human_average_three_people": 0.893,
+      "random_baseline": 0.304
+    },
+    {
+      "name": "TempCloze",
+      "url": "https://aclanthology.org/2026.findings-emnlp.651/",
+      "videos": 1521,
+      "proprietary_models": 10,
+      "open_source_models": 21,
+      "reported_primary_bottleneck": "temporal_alignment",
+      "reported_candidate_order_instability": true
+    }
+  ],
+  "proposed_diagnostics": [
+    "evidence_coverage",
+    "semantic_event_recognition",
+    "temporal_alignment",
+    "state_progression"
+  ],
+  "protocol_changed": false,
+  "new_physical_media": 0,
+  "answer_keys_opened": 0,
+  "frozen_predictions": 0,
+  "human_observations": 0,
+  "confirmatory": false,
+  "custody_gate": "BLOCKED_PENDING_R52_R53_ACL_AND_EVALUATOR_IDENTITY_TESTS",
+  "iris_r01_holdouts_reused": false,
+  "rbo_july_opened": false,
+  "local_project_modified": false,
+  "paid_spend_usd": 0,
+  "budget_usd": 300
+}
