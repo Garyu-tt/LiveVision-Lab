@@ -1,0 +1,66 @@
+{
+  "checkpoint": "R52",
+  "date": "2027-01-02",
+  "branch": "research/r51-private-media-fingerprints",
+  "reviewed_commit": "b83591794edc2e501b60388a1a834a6ff573fb4e",
+  "findings": [
+    {
+      "id": "R52-F1",
+      "severity": "pass",
+      "detail": "Public R51 manifest trial entries contain trial_id and media_ref only; per-media hashes remain in private_mapping."
+    },
+    {
+      "id": "R52-F2",
+      "severity": "blocker",
+      "detail": "CLI accepts arbitrary --truth-file outside packet path but does not verify custodian-only ACLs or protected storage boundary."
+    },
+    {
+      "id": "R52-F3",
+      "severity": "test-debt",
+      "detail": "scripts/r11_order_audit.py still expects public sha256 and will fail against the R51 schema."
+    },
+    {
+      "id": "R52-F4",
+      "severity": "test-debt",
+      "detail": "R11 unit test does not exercise CLI truth-file persistence or Windows ACL enforcement."
+    }
+  ],
+  "disposition": "Do not deploy R51 or create new blind packets until R53 custody gate passes.",
+  "local": {
+    "device": "DESKTOP-PUHG2PP",
+    "installed_head": "5864035686e3efb0e8427bd5f100d6d058df0821",
+    "working_tree": "one pre-existing untracked scripts/r49_shuffle_integrity.py",
+    "sqlite_quick_check": "ok",
+    "jobs": [
+      {
+        "kind": "synthetic_smoke",
+        "state": "completed"
+      },
+      {
+        "kind": "feature_extract",
+        "state": "completed"
+      }
+    ],
+    "worker": {
+      "pid": 22288,
+      "state": "waiting",
+      "active_job": null,
+      "heartbeat": "2027-01-02T01:16:51.434Z"
+    },
+    "inbox_files": 0,
+    "scheduled_tasks": "LiveVisionLab-worker and LiveVisionLab-dashboard Running"
+  },
+  "science": {
+    "new_physical_sessions": 0,
+    "frozen_predictions": 0,
+    "human_observations": 0,
+    "chance_comparison": false,
+    "confirmatory_result": false
+  },
+  "constraints": {
+    "iris_r01_holdouts": "spent; not reused",
+    "rbo_july": "unopened",
+    "paid_spend_usd": 0,
+    "budget_usd": 300
+  }
+}
