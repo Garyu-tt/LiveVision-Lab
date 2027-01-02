@@ -34,10 +34,11 @@ def run(repeats=100):
             lookup = {r["trial_id"]:r for r in trials}
             labels = []
             for row in public["trials"]:
-                assert set(row) == {"trial_id", "media_ref", "sha256"}
-                original = lookup[private[row["trial_id"]]["source_trial_id"]]
-                assert row["sha256"] == original["sha256"]
-                assert sha256_file(Path(packet["packet_path"]).parent / row["media_ref"]) == original["sha256"]
+                assert set(row) == {"trial_id", "media_ref"}
+                private_row = private[row["trial_id"]]
+                original = lookup[private_row["source_trial_id"]]
+                assert private_row["sha256"] == original["sha256"]
+                assert sha256_file(Path(packet["packet_path"]).parent / row["media_ref"]) == private_row["sha256"]
                 labels.append(str(private[row["trial_id"]]["y_true"]))
             assert sorted(labels) == ["0"]*10 + ["1"]*10
             truth = "".join(labels)
